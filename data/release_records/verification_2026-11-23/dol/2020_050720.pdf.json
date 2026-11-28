@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/050720.pdf",
+  "filename": "dol/2020_050720.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:24.730728+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/050720.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 748001,
+  "response_sha256": "30bef5364c08166ebae1afb5ecf665d30f1a3cb84fead4185f274ad4456c4f81",
+  "page_count": 10,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 7, 2020  \nCOVID-19 Impact \nThe COVID-19 virus continues to impact the number of initial claims and insured unemployment.  \nThis report now includes information on claimants filing Pandemic Unemployment Assistance and \nPandemic Emergency Unemployment Compensation claims. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending May 2, the advance figure for seasonally adjusted initial claims was 3,169,000, a decrease of 677,000 \nfrom the previous week's revised level. The previous week's level was revised up by 7,000 from 3,839,000 to 3,846,000. The \n4-week moving average was 4,173,500, a decrease of 861,500 from the previous week's revised average. The previous \nweek's average was revised up by 1,750 from 5,033,250 to 5,035,000.  \nThe advance seasonally adjusted insured unemployment rate was 15.5 percent for the week ending April 25, an increase of \n3.1 percentage points from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending April 25 was 22,647,000, an increase of 4,636,000 from the previous week's revised \nlevel. The previous week's level was revised up 19,000 from 17,992,000 to 18,011,000. The 4-week moving average was \n17,097,750, an increase of 3,800,250 from the previous week's revised average. The previous week's average was revised up \nby 5,000 from 13,292,500 to 13,297,500.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,42 @@
+{
+  "dataset_role": "historical_vintages",
+  "created_at_utc": "2026-11-24T20:56:24.489181+00:00",
+  "rows": 5630,
+  "series_rows": {
+    "PAYEMS": 1372,
+    "UNRATE": 286,
+    "ICSA": 3802,
+    "CPIAUCNS": 170
+  },
+  "source_files": {
+    "data/manifests/release_calendar.csv": "d6d84e394d365e39d28df84e9c38654e274a6bb67c76cd311e98eb9594f1b394",
+    "data/manifests/series_metadata_verified.csv": "f8705a38ba593429e90d905e8ac1f560036d914234f323b0e346f5c24b4530e7",
+    "data/manifests/origin_information_coverage.csv": "69f823c775a7b7897b5af0de8eb122ca04c5e147a74b9c65426dc2e6b9b8753c",
+    "data/release_records/dol/icsa_source_exceptions.csv": "3c4e9a709e490152885de675141a2467886c77cc4de646b9a7042fc680c3e6d9",
+    "data/vintages/PAYEMS_vintages.csv": "0ee50b76f46e04e895b231a40ff495ae329f1eaa5bbbe86bb4a488d599402680",
+    "data/vintages/UNRATE_vintages.csv": "73af71d2747ece5a7050f342dc9107da98dd662ea0f67021d3c0c9348f8efda0",
+    "data/vintages/ICSA_vintages.csv": "f7adc536ff1a55290f4514c8ebd7a1f86f7a043e17fba8c1b04c511eb0473efa",
+    "data/vintages/CPIAUCNS_vintages.csv": "1d122234f37918f85f92161ad7760363973b503411be94285fe553819f2ede0c"
+  },
+  "output_sha256": "1a78ff0de5427d05c674961cc00b58e594db4a511c5b4e9c9428e6dea5da996c",
+  "cutoff_audit": {
+    "cutoff_count": 237,
+    "nonmissing_same_day_unknown_time_rows": 0,
+    "missing_same_day_unknown_time_rows": 1,
+    "scope": "Existing audited cutoffs only; rerun for all cutoffs created by build_realtime_data.py."
+  },
+  "source_exception_notes": [
+    "ICSA 2017-03-18: official archived first value differs from the ALFRED first value; official release 2017-03-23 value 261000; first exported version 2017-03-23 value 258000; affected interval 2017-03-23 through 2017-03-29; audited cutoff dates in that interval: 0; first employment reference cutoff 2017-04-07T09:00:00-04:00; source status remains PARTIAL.",
+    "ICSA 2018-03-17: official first release absent from the ALFRED export; official release 2018-03-22 value 229000; first exported version 2018-03-29 value 227000; affected interval 2018-03-22 through 2018-03-28; audited cutoff dates in that interval: 0; first employment reference cutoff 2018-04-06T09:00:00-04:00; source status remains PARTIAL."
+  ],
+  "missing_reason_policy": {
+    "": "Numeric value present",
+    "NOT_PUBLISHED": "Official observation not published",
+    "ALFRED_TEMPORARY_BLANK": "Documented temporary blank bounded by numeric versions"
+  },
+  "interval_policy": "Inclusive date intervals; next start equals previous end plus one day; exactly one final open interval per observation.",
+  "release_time_policy": "Preserve original offset-bearing ET strings and unknown times. Date-only availability requires separate cutoff checks.",
+  "pandas_version": "2.3.3",
+  "numpy_version": "2.0.2",
+  "notes": "No filling, feature calculation or information-set selection. Official supplemental events remain outside ALFRED intervals."
+}

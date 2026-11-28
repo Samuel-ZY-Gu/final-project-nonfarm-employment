@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/092018.pdf",
+  "filename": "dol/2018_092018.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:11.284797+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/092018.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 478773,
+  "response_sha256": "5d044e1b99b98e524a7a4f29aa4001fe6b9ca256957491585c9576ae11e23865",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 20, 2018  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending September 15, the advance figure for seasonally adjusted initial claims was 201,000, a decrease of \n3,000 from the previous week's unrevised level of 204,000. This is the lowest level for initial claims since November 15, \n1969 when it was 197,000. The 4-week moving average was 205,750, a decrease of 2,250 from the previous week's \nunrevised average of 208,000. This is the lowest level for this average since December 6, 1969 when it was 204,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending September 8, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending September 8 was 1,645,000, a decrease of 55,000 from the previous week's \nrevised level. This is the lowest level for insured unemployment since August 4, 1973 when it was 1,633,000. The \nprevious week's level was revised up 4,000 from 1,696,000 to 1,700,000. The 4-week moving average was 1,691,500, a \ndecrease of 20,750 from the previous week's revised average. This is the lowest level for this average since November \n17, 1973 when it was 1,686,000. The previous week's average was revised up by 1,000 from 1,711,250 to 1,712,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/050318.pdf",
+  "filename": "dol/2018_050318.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:08.201323+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/050318.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 340885,
+  "response_sha256": "f74d556535a4acdd411087c3f8de53c0f99501f685f1e09231a98eb37fdc70b9",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 3, 2018  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending April 28, the advance figure for seasonally adjusted initial claims was 211,000, an increase of 2,000 \nfrom the previous week's unrevised level of 209,000. The 4-week moving average was 221,500, a decrease of 7,750 from \nthe previous week's unrevised average of 229,250. This is the lowest level for this average since March 3, 1973 when it \nwas 221,250.  \nClaims taking procedures in Puerto Rico and in the Virgin Islands have still not returned to normal. \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending April 21, a decrease \nof 0.1 per\ncentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending April 21 was 1,756,000, a decrease of 77,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since December 8, 1973 when it was 1,717,000. The previous \nweek's level was revised down by 4,000 from 1,837,000 to 1,833,000. The 4-week moving average was 1,833,250, a \ndecrease of 15,500 from the previous week's revised average. This is the lowest level for this average since December 29, \n1973 when it was 1,784,250. The previous week's average was revised down by 1,000 from 1,849,750 to 1,848,750.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

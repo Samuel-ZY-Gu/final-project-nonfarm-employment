@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/111021.pdf",
+  "filename": "dol/2021_111021.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:39.136790+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/111021.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 760553,
+  "response_sha256": "f879ec5e2729829855934182dc3061b3261e28901642ca53adf786efd34eea2a",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Wednesday, November 10, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 6, the advance figure for seasonally adjusted initial claims was 267,000, a decrease of \n4,000 from the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it was \n256,000. The previous week's level was revised up by 2,000 from 269,000 to 271,000. The 4-week moving average was \n278,000, a decrease of 7,250 from the previous week's revised average. This is the lowest level for this average since \nMarch 14, 2020 when it was 225,500. The previous week's average was revised up by 500 from 284,750 to 285,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending October 30, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending October 30 was 2,160,000, an increase of 59,000 from the previous week's \nrevised level. The previous week's level was revised down by 4,000 from 2,105,000 to 2,101,000. The 4-week moving \naverage was 2,245,000, a decrease of 110,750 from the previous week's revised average. This is the lowest level for this \naverage since March 21, 2020 when it was 2,071,750. The previous week's average was revised down by 1,000 from \n2,356,750 to 2,355,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

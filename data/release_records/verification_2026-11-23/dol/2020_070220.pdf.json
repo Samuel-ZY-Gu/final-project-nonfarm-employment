@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/070220.pdf",
+  "filename": "dol/2020_070220.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:26.124670+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/070220.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 786911,
+  "response_sha256": "48c5d834aff33ac171ab3e1f462be8940a5a629c2d5bd16c913dac5abe91f7dc",
+  "page_count": 11,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, July 2, 2020  \n \nCOVID-19 Impact \nThe COVID-19 virus continues to impact the number of initial claims and insured unemployment. This report includes \ninformation on claimants filing Pandemic Unemployment Assistance and Pandemic Emergency Unemployment \nCompensation claims. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 27, the advance figure for seasonally adjusted initial claims was 1,427,000, a decrease of \n55,000 from the previous week's revised level. The previous week's level was revised up by 2,000 from 1,480,000 to \n1,482,000. The 4-week moving average was 1,503,750, a decrease of 117,500 from the previous week's revised average. \nThe previous week's average was revised up by 500 from 1,620,750 to 1,621,250.  \nThe advance seasonally adjusted insured unemployment rate was 13.2 percent for the week ending June 20, unchanged \nfrom the previous week's revised rate. The previous week's rate was revised down by 0.2 from 13.4 to 13.2 percent. The \nadvance number for seasonally adjusted insured unemployment during the week ending June 20 was 19,290,000, an \nincrease of 59,000 from the previous week's revised level. The previous week's level was revised down by 291,000 from \n19,522,000 to 19,231,000. The 4-week moving average was 19,854,000, a decrease of 494,500 from the previous week's \nrevised average. The previous week's average was revised down by 72,750 from 20,421,250 to 20,348,500.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

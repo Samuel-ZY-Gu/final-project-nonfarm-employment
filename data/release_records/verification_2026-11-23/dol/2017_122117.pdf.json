@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/122117.pdf",
+  "filename": "dol/2017_122117.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:05.506705+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/122117.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 340699,
+  "response_sha256": "0f966ceaa10396fcbfa8ec62ba93a9421e84fc586f1542e8a83e13cb6aa27559",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, December 21, 2017  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending December 16, the advance figure for seasonally adjusted initial claims was 245,000, an increase of \n20,000 from the previous week's unrevised level of 225,000. The 4-week moving average was 236,000, an increase of \n1,250 from the previous week's unrevised average of 234,750.  \nClaims taking procedures continue to be disrupted in the Virgin Islands. The claims taking process in Puerto Rico has \nstill not returned to normal.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending December 9, an \ni\nncrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending December 9 was 1,932,000, an increase of 43,000 from the previous \nweek's revised level. The previous week's level was revised up 3,000 from 1,886,000 to 1,889,000. The 4-week moving \naverage was 1,923,000, an increase of 4,250 from the previous week's revised average. The previous week's average was \nrevised up by 250 from 1,918,500 to 1,918,750.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

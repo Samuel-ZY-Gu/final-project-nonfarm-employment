@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2026/060426.pdf",
+  "filename": "dol/2026_060426.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:17.169058+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2026/060426.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 569397,
+  "response_sha256": "4ad4d19dada839519168aa5420e3a578baa7f1bce6c0252c98b53de675f75e87",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 04, 2026  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 30, the advance figure for seasonally adjusted initial claims was 225,000, an increase of 13,000 \nfrom the previous week's revised level. The previous week's level was revised down by 3,000 from 215,000 to 212,000. \nThe 4-week moving average was 214,750, an increase of 6,500 from the previous week's revised average. The previous \nweek's average was revised down by 750 from 209,000 to 208,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending May 23, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending May 23 was 1,777,000, a decrease of 8,000 from the previous week's revised level. The previous week's \nlevel was revised down by 1,000 from 1,786,000 to 1,785,000. The 4-week moving average was 1,777,250, an increase \nof 4,750 from the previous week's revised average. The previous week's average was revised down by 250 from \n1,772,750 to 1,772,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

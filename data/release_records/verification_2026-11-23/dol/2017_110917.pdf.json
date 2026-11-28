@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/110917.pdf",
+  "filename": "dol/2017_110917.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:04.473834+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/110917.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 481673,
+  "response_sha256": "dfee2fee10482813a1f2780d1c7f73f6c7560bcc1327a533e72b9d913e743010",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 9, 2017  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending November 4, the advance figure for seasonally adjusted initial claims was 239,000, an increase of \n10,000 from the previous week's unrevised level of 229,000. The 4-week moving average was 231,250, a decrease of \n1,250 from the previous week's unrevised average of 232,500. This is the lowest level for this average since March 31, \n1973 when it was 227,750.  \nClaims taking procedures continue to be severely disrupted in the Virgin Islands. The ability to take claims has improved \nin Puerto Rico and they are now processing backlogged claims. \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending October 28, an \ni\nncrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending October 28 was 1,901,000, an increase of 17,000 from the previous \nweek's unrevised level of 1,884,000. The 4-week moving average was 1,895,250, a decrease of 750 from the previous \nweek's revised average. This is the lowest level for this average since January 12, 1974 when it was 1,881,000. The \nprevious week's average was revised up by 250 from 1,895,750 to 1,896,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

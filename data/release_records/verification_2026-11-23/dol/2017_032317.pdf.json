@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/032317.pdf",
+  "filename": "dol/2017_032317.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:59.393257+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/032317.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 347051,
+  "response_sha256": "ddf6f5374aa9361024fa9a7300f341ec18de09540bae2028e133aae2b464ea21",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED \nUNTIL 8:30 A.M. (Eastern) Thursday, March 23, 2017  \nNote: This week's release reflects the annual revision to the weekly unemployment claims seasonal adjustment factors. The seasonal \nadjustment factors used for the UI Weekly Claims data from 2012 forward, along with the resulting seasonally adjusted values for initial \nclaims and continuing claims, have been revised. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS | CORRECTED \nSEASONALLY ADJUSTED DATA \nIn the week ending March 18, the advance figure for seasonally adjusted initial claims was 261,000, an increase of 15,000 from the \nprevious week's revised level. The previous week's level was revised up by 5,000 from 241,000 to 246,000. The 4-week moving \naverage was 246,500, an increase of 3,500 from the previous week's revised average. The previous week's average was revised up \nby 5,750 from 237,250 to 243,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending March 11, a decrease of 0.1 \npercentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment \nduring the week ending March 11 was 1,990,000, a decrease of 35,000 from the previous week's revised level. This is the lowest \nlevel for insured unemployment since May 27, 2000 when it was 1,987,000. The previous week's level was revised down by 5,000 \nfrom 2,030,000 to 2,025,000. The 4-week moving average was 2,032,750, a decrease of 15,500 from the previous week's revised \naverage. This is the lowest level for this average since June 24, 2000 when it was 2,028,250. The previous week's average was \nrevised down by 6,000 from 2,054,250 to 2,048,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

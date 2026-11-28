@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2024/091924.pdf",
+  "filename": "dol/2024_091924.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:03.690249+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2024/091924.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 657534,
+  "response_sha256": "d6e7b563fd0b8c64ce22729a10d8f360d669b6b61dfa2f0aa533e60d46f55d31",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 19, 2024  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending September 14, the advance figure for seasonally adjusted initial claims was 219,000, a decrease of \n12,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 230,000 to \n231,000. The 4-week moving average was 227,500, a decrease of 3,500 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 230,750 to 231,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending September 7, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending September 7 was 1,829,000, a decrease of 14,000 from the previous week's \nrevised level. The previous week's level was revised down by 7,000 from 1,850,000 to 1,843,000. The 4-week moving \naverage was 1,844,250, a decrease of 6,500 from the previous week's revised average. The previous week's average was \nrevised down by 1,750 from 1,852,500 to 1,850,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

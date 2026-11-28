@@ -1,0 +1,64 @@
+{
+  "age_policy": "Month ages are signed differences relative to cutoff and anchor. Report ages and waiting days use elapsed timezone-aware seconds/86400; unknown times stay null.",
+  "created_at_utc": "2026-11-26T07:28:22.533600+00:00",
+  "dataset_role": "frozen_realtime_baseline",
+  "freeze_policy": "Never overwrite this bundle. Identical input/code/output hashes permit verification and reuse. Later November outcomes require separate validation artifacts.",
+  "frozen": true,
+  "future_rows": "Only the four 2026-10 anchor rows serve the common future forecast; other pending rows are not scored.",
+  "information_cutoff_for_future_forecasts": "2026-11-06T09:00:00-05:00",
+  "metadata_hash_policy": "SHA-256 of canonical JSON with metadata_sha256 set to 64 zeros; exact canonical bytes required.",
+  "metadata_sha256": "7f7b1ca632f45ee5048d888856994df712cb77057de46fb664043857cbe9e3d8",
+  "numpy_version": "2.0.2",
+  "output_sha256": {
+    "employment_forecast_panel.csv": "0e9c1785248201c6663055372cff3c7b928d422ddd957effb7a2e32327736474",
+    "first_release_targets.csv": "43dc95ab1a60783375d8ed2dd359322dc924cc3a5a2046f8117e09b2dd464573",
+    "fomc_information_panel.csv": "c2520d2e9f7da5168dd2374326289927247d6b26cf1e3a6baed69d6944512e91",
+    "realtime_build_checks.csv": "0719426272b81b7282206ff55a40ebfe6da2a0d617ce9fd26489c9c764aa9b65",
+    "realtime_data_sources.csv": "bcc410ba4e3b86b5c653a1d26db0463d4c4d0062757dc755436131197bc39583"
+  },
+  "pandas_version": "2.3.3",
+  "pandemic_policy": "All candidate rows retained. Primary training exclusions and training sensitivities belong in forecasting; validation scoring separately excludes anchor or target2020-03..2021-12.",
+  "predictor_columns": [
+    "payroll_change_lag0",
+    "payroll_change_lag1",
+    "payroll_change_lag2",
+    "unrate_monthly_change",
+    "claims_reference_change",
+    "cpi_yoy"
+  ],
+  "repository": ".",
+  "requires_git_commit_before_future_forecast": true,
+  "research_spec": {
+    "path": "docs/DATASCI_507_Project_Proposal_Final_Submission.pdf",
+    "sha256": "e59728732102474a104e318eb11c2418d8182eab98ef81b3c4cace8e09b29c0c"
+  },
+  "source_files": {
+    "build_realtime_data.py": "ef37d8ef3da8eb09325b0377a4ec2660cc310e2bacebb2625f182832863742d7",
+    "data/manifests/cutoff_information_set.csv": "60d506b2cb0f3eaea218c223e94c0aee7b772de84e73d305e64a6a796b4f96e6",
+    "data/manifests/release_calendar.csv": "d6d84e394d365e39d28df84e9c38654e274a6bb67c76cd311e98eb9594f1b394",
+    "data/processed/vintages_long.csv": "1a78ff0de5427d05c674961cc00b58e594db4a511c5b4e9c9428e6dea5da996c",
+    "data/processed/vintages_long.metadata.json": "441d713b33871317d7a7644d81e3ccb57c22d7ac95ebf61b7de703474cfedd07",
+    "data/release_records/bls/bls_first_release_verified.csv": "ea53c8acda9dc1f4fe627da93704ffbf3b9fa20ec40d8245d02ad12c53698581",
+    "data/release_records/fomc/fomc_decision_verified.csv": "b7399e1ffc7514b3fe0adde27a42bcece91f6b758dbc544d7f8a27ac67b8a722",
+    "docs/DATASCI_507_Project_Proposal_Final_Submission.pdf": "e59728732102474a104e318eb11c2418d8182eab98ef81b3c4cace8e09b29c0c",
+    "realtime_utils.py": "493320bf1926b64e6213c86d0db3abf5ecb98b41087b7f199f322eea07ed3c73"
+  },
+  "table_rows": {
+    "employment_forecast_panel.csv": 564,
+    "first_release_targets.csv": 142,
+    "fomc_information_panel.csv": 96,
+    "realtime_build_checks.csv": 56,
+    "realtime_data_sources.csv": 2654
+  },
+  "target_status_definition": {
+    "PENDING": "Outcome is absent from these frozen inputs; never substitute this flag for per-fit release-time filtering",
+    "RELEASED": "First-release outcome is present in these frozen inputs"
+  },
+  "training_availability": "At each fit require target_first_release_datetime_et <= fitting cutoff; preserve original-origin predictors.",
+  "units": {
+    "claims_reference_change": "Persons",
+    "cpi_yoy": "Percent",
+    "payroll_changes": "Thousands of Persons",
+    "unrate_monthly_change": "Percentage points per month"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/123021.pdf",
+  "filename": "dol/2021_123021.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:40.187297+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/123021.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 771950,
+  "response_sha256": "ba519dd6e36daacf0a8761f348380db708c7b3ea6b664143f44e493950a89a7b",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, December 30, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending December 25, the advance figure for seasonally adjusted initial claims was 198,000, a decrease of \n8,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 205,000 to \n206,000. The 4-week moving average was 199,250, a decrease of 7,250 from the previous week's revised average. This is \nthe lowest level for this average since October 25, 1969 when it was 199,250. The previous week's average was revised \nup by 250 from 206,250 to 206,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending December 18, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending December 18 was 1,716,000, a decrease of 140,000 from the previous \nweek's revised level. This is the lowest level for insured unemployment since March 7, 2020 when it was 1,715,000. The \nprevious week's level was revised down by 3,000 from 1,859,000 to 1,856,000. The 4-week moving average was \n1,859,500, a decrease of 59,500 from the previous week's revised average. This is the lowest level for this average since \nMarch 14, 2020 when it was 1,730,750. The previous week's average was revised down by 750 from 1,919,750 to \n1,919,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

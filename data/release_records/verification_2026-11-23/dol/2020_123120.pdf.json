@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/123120.pdf",
+  "filename": "dol/2020_123120.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:30.524989+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/123120.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 994550,
+  "response_sha256": "5c1a1a6b9b18240c00d5c92a63f84d2096888c4e3f522cac9883201c5b4c13f2",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED \nUNTIL 8:30 A.M. (Eastern) Thursday, December 31, 2020  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending December 26, the advance figure for seasonally adjusted initial claims was 787,000, a decrease of \n19,000 from the previous week's revised level. The previous week's level was revised up by 3,000 from 803,000 to \n806,000. The 4-week moving average was 836,750, an increase of 17,750 from the previous week's revised average. The \nprevious week's average was revised up by 750 from 818,250 to 819,000.  \nThe advance seasonally adjusted insured unemployment rate was 3.6 percent for the week ending December 19, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending December 19 was 5,219,000, a decrease of 103,000 from the previous week's \nrevised level. The previous week's level was revised down by 15,000 from 5,337,000 to 5,322,000. The 4-week moving \naverage was 5,457,250, a decrease of 77,000 from the previous week's revised average. The previous week's average was \nrevised down by 3,750 from 5,538,000 to 5,534,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2023/072723.pdf",
+  "filename": "dol/2023_072723.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:53.769589+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2023/072723.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 513432,
+  "response_sha256": "19fc1d69b5d5694a4b4663a770e6978c49fbf303bb498b02633194de1fa37477",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, July 27, 2023  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending July 22, the advance figure for seasonally adjusted initial claims was 221,000, a decrease of 7,000 \nfrom the previous week's unrevised level of 228,000. The 4-week moving average was 233,750, a decrease of 3,750 from \nthe previous week's unrevised average of 237,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.1 percent for the week ending July 15, a decrease \nof 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending July 15 was 1,690,000, a decrease of 59,000 from the previous week's revised \nlevel. The previous week's level was revised down by 5,000 from 1,754,000 to 1,749,000. The 4-week moving average \nwas 1,719,500, a decrease of 10,750 from the previous week's revised average. The previous week's average was revised \ndown by 1,250 from 1,731,500 to 1,730,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

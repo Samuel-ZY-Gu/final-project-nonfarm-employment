@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/052820.pdf",
+  "filename": "dol/2020_052820.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:25.394791+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/052820.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 699777,
+  "response_sha256": "810a62921723891de7e43fd436c55b829a165ba885cd6a3c3668e5ab3dfe4259",
+  "page_count": 11,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 28, 2020  \n \nCOVID-19 Impact \nThe COVID-19 virus continues to impact the number of initial claims and insured unemployment.  \nThis report includes information on claimants filing Pandemic Unemployment Assistance and  \nPandemic Emergency Unemployment Compensation claims. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 23, the advance figure for seasonally adjusted initial claims was 2,123,000, a decrease of \n323,000 from the previous week's revised level. The previous week's level was revised up by 8,000 from 2,438,000 to \n2,446,000. The 4-week moving average was 2,608,000, a decrease of 436,000 from the previous week's revised average. \nThe previous week's average was revised up by 2,000 from 3,042,000 to 3,044,000.  \nThe advance seasonally adjusted insured unemployment rate was 14.5 percent for the week ending May 16, a decrease \nof 2.6 percentage points from the previous week's revised rate. The previous week's rate was revised down by 0.1 from \n17.2 to 17.1 percent. The advance number for seasonally adjusted insured unemployment during the week ending May \n16 was 21,052,000, a decrease of 3,860,000 from the previous week's revised level. The previous week's level was \nrevised down by 161,000 from 25,073,000 to 24,912,000. The 4-week moving average was 22,722,250, an increase of \n760,250 from the previous week's revised average. The previous week's average was revised down by 40,250 from \n22,002,250 to 21,962,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

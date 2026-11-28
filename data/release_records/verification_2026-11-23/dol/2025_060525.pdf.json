@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2025/060525.pdf",
+  "filename": "dol/2025_060525.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:09.882719+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2025/060525.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 583422,
+  "response_sha256": "1c0ba54160efa6b7e638cdf88f30eb993b7d26adce9d3d6cdb3acddeb9f85941",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 5, 2025  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 31, the advance figure for seasonally adjusted initial claims was 247,000, an increase of 8,000 \nfrom the previous week's revised level. The previous week's level was revised down by 1,000 from 240,000 to 239,000. \nThe 4-week moving average was 235,000, an increase of 4,500 from the previous week's revised average. The previous \nweek's average was revised down by 250 from 230,750 to 230,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending May 24, a decrease \nof 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending May 24 was 1,904,000, a decrease of 3,000 from the previous week's revised \nlevel. The previous week's level was revised down by 12,000 from 1,919,000 to 1,907,000. The 4-week moving average \nwas 1,895,250, an increase of 8,000 from the previous week's revised average. This is the highest level for this average \nsince November 27, 2021 when it was 1,923,500. The previous week's average was revised down by 3,000 from \n1,890,250 to 1,887,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

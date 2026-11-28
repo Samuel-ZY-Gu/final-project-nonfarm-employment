@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/083117.pdf",
+  "filename": "dol/2017_083117.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:02.980764+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/083117.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 304167,
+  "response_sha256": "2d99fcc508bd80d4a931cb55215201601151b5d40bf7d4db238727f894c432a8",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, August 31, 2017  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending August 26, the advance figure for seasonally adjusted initial claims was 236,000, an increase of \n1,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 234,000 to \n235,000. The 4-week moving average was 236,750, a decrease of 1,250 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 237,750 to 238,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending August 19, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending August 19 was 1,942,000, a decrease of 12,000 from the previous week's \nunrevised level of 1,954,000. The 4-week moving average was 1,951,500, a decrease of 6,250 from the previous week's \nunrevised average of 1,957,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

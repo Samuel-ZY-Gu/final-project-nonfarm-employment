@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2014/120414.pdf",
+  "filename": "dol/2014_120414.pdf.json",
+  "candidate_url_basis": "ALFRED first-date plus official archive filename convention; verify PDF header before use",
+  "retrieved_at_utc": "2026-11-24T03:12:12.261706+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2014/120414.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 508936,
+  "response_sha256": "7277afd163f1d33408a33ddad07c026acb108813bca589db674239ecda4f44ce",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://social.dol.gov! \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 14-2200-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, December 4, 2014  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 29, the advance figure for seasonally adjusted initial claims was 297,000, a decrease of \n17,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 313,000 to \n314,000. The 4-week moving average was 299,000, an increase of 4,750 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 294,000 to 294,250.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending November 22, \nunchanged from the previous week's revised rate. The previous week's rate was revised up by 0.1 from 1.7 to 1.8 percent. \nThe advance number for seasonally adjusted insured unemployment during the week ending November 22 was \n2,362,000, an increase of 39,000 from the previous week's revised level. The previous week's level was revised up 7,000 \nfrom 2,316,000 to 2,323,000. The 4-week moving average was 2,355,250, an increase of 1,500 from the previous week's \nrevised average. The previous week's average was revised up by 1,750 from 2,352,000 to 2,353,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

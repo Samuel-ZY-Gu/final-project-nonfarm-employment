@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/011515.pdf",
+  "filename": "dol/2015_011515.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:41.520913+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/011515.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 507969,
+  "response_sha256": "a14704dc05b4b4eea1f65431bd1dae1082c5822a883708f81525378916118b52",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-49-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 15, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending January 10, the advance figure for seasonally adjusted initial claims was 316,000, an increase of \n19,000 from the previous week's revised level. The previous week's level was revised up by 3,000 from 294,000 to \n297,000. The 4-week moving average was 298,000, an increase of 6,750 from the previous week's revised average. The \nprevious week's average was revised up by 750 from 290,500 to 291,250.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending January 3, a decrease \nof 0.1 percentage point from the previous week's revised rate. The previous week's rate was revised up by 0.1 from 1.8 to \n1.9 percent. The advance number for seasonally adjusted insured unemployment during the week ending January 3 was \n2,424,000, a decrease of 51,000 from the previous week's revised level. The previous week's level was revised up 23,000 \nfrom 2,452,000 to 2,475,000. The 4-week moving average was 2,414,500, an increase of 11,500 from the previous \nweek's revised average. The previous week's average was revised up by 6,000 from 2,397,000 to 2,403,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

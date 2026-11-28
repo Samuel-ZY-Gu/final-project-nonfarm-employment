@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/101520.pdf",
+  "filename": "dol/2020_101520.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:28.715130+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/101520.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 445755,
+  "response_sha256": "c91182ade207f853ac039d22d090ec046e88a25792937972cc1cb031946639e5",
+  "page_count": 13,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 15, 2020  \n \nTECHNICAL NOTE: In response to recommendations resulting from an internal review of state operations, the state of \nCalifornia has announced a two week pause in its processing of initial claims for unemployment insurance benefits. The \nstate will use this time to reduce its claims processing backlog and implement fraud prevention technology. Recognizing \nthat the pause will likely result in significant week to week swings in initial claims for California and the nation \nunrelated to any changes in economic conditions, California’s initial claims published in the UI Claims News Release \nwill reflect the level reported during the last week prior to the pause. Upon completion of the pause and the post-pause \nprocessing, the state will submit revised reports to reflect claims in the week during which they were filed. \n \nFor additional information on California’s efforts: https://www.edd.ca.gov/About_EDD/pdf/news-20-49.pdf \n \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 10, the advance figure for seasonally adjusted initial claims was 898,000, an increase of \n53,000 from the previous week's revised level. The previous week's level was revised up by 5,000 from 840,000 to \n845,000. The 4-week moving average was 866,250, an increase of 8,000 from the previous week's revised average. The \nprevious week's average was revised up by 1,250 from 857,000 to 858,250.  \nThe advance seasonally adjusted insured unemployment rate was 6.8 percent for the week ending October 3, a \ndecrease of 0.9 percentage point from the previous week's revised rate. The previous week's rate was revised up by 0.2 \nfrom 7.5 to 7.7 percent. The advance number for seasonally adjusted insured unemployment during the week ending \nOctober 3 was 10,018,000, a decrease of 1,165,000 from the previous week's revised level. The previous week's level \nwas revised up 207,000 from 10,976,000 to 11,183,000. The 4-week moving average was 11,481,750, a decrease of \n682,250 from the previous week's revised average. The previous week's average was revised up by 51,750 from \n12,112,250 to 12,164,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/111617.pdf",
+  "filename": "dol/2017_111617.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:04.474197+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/111617.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 341445,
+  "response_sha256": "466f17bd93033d68a4213894235f2477b4ddc0d50a8e7fbcda73c80a4d33637d",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 16, 2017  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending November 11, the advance figure for seasonally adjusted initial claims was 249,000, an increase of \n10,000 from the previous week's unrevised level of 239,000. The 4-week moving average was 237,750, an increase of \n6,500 from the previous week's unrevised average of 231,250.  \nClaims taking procedures continue to be severely disrupted in the Virgin Islands. The ability to take claims has improved \nin Puerto Rico and they are now processing backlogged claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending November 4, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending November 4 was 1,860,000, a decrease of 44,000 from the previous \nweek's revised level. This is the lowest level for insured unemployment since December 29, 1973 when it was 1,805,000. \nThe previous week's level was revised up 3,000 from 1,901,000 to 1,904,000. The 4-week moving average was \n1,887,000, a decrease of 9,000 from the previous week's revised average. This is the lowest level for this average since \nJanuary 12, 1974 when it was 1,881,000. The previous week's average was revised up by 750 from 1,895,250 to \n1,896,000. \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

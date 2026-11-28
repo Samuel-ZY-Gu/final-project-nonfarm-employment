@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/051321.pdf",
+  "filename": "dol/2021_051321.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:34.285845+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/051321.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 725531,
+  "response_sha256": "b620aa8488542f8765e4f0a78ca29227d888d6f2065e5eabb6fea2002458dd42",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 13, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 8, the advance figure for seasonally adjusted initial claims was 473,000, a decrease of 34,000 \nfrom the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it was \n256,000. The previous week's level was revised up by 9,000 from 498,000 to 507,000. The 4-week moving average was \n534,000, a decrease of 28,250 from the previous week's revised average. This is the lowest level for this average since \nMarch 14, 2020 when it was 225,500. The previous week's average was revised up by 2,250 from 560,000 to 562,250.  \nThe advance seasonally adjusted insured unemployment rate was 2.6 percent for the week ending May 1, a decrease of \n0.1 percentage point from the previous week's revised rate. The previous week's rate was revised up by 0.1 from 2.6 to \n2.7 percent. The advance number for seasonally adjusted insured unemployment during the week ending May 1 was \n3,655,000, a decrease of 45,000 from the previous week's revised level. The previous week's level was revised up 10,000 \nfrom 3,690,000 to 3,700,000. The 4-week moving average was 3,665,000, a decrease of 13,250 from the previous week's \nrevised average. This is the lowest level for this average since March 28, 2020 when it was 3,611,750. The previous \nweek's average was revised up by 2,500 from 3,675,750 to 3,678,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

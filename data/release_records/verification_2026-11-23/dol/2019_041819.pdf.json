@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/041819.pdf",
+  "filename": "dol/2019_041819.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:15.993671+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/041819.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 518944,
+  "response_sha256": "3098b833be737550fdc8e0ae4e1077dd2a0b77896a74a2d1ca2732d5572d8931",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 18, 2019  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 13, the advance figure for seasonally adjusted initial claims was 192,000, a decrease of 5,000 \nfrom the previous week's revised level. This is the lowest level for initial claims since September 6, 1969 when it was \n182,000. The previous week's level was revised up by 1,000 from 196,000 to 197,000. The 4-week moving average was \n201,250, a decrease of 6,000 from the previous week's revised average. This is the lowest level for this average since \nNovember 1, 1969 when it was 200,500. The previous week's average was revised up by 250 from 207,000 to 207,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending April 6, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 6 was 1,653,000, a decrease of 63,000 from the previous week's revised level. The previous week's \nlevel was revised up 3,000 from 1,713,000 to 1,716,000. The 4-week moving average was 1,712,500, a decrease of \n22,750 from the previous week's revised average. The previous week's average was revised up by 750 from 1,734,500 to \n1,735,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

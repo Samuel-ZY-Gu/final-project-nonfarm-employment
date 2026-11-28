@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/071422.pdf",
+  "filename": "dol/2022_071422.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:44.925380+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/071422.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 650138,
+  "response_sha256": "430c5db2f73d2828bc720dd105f76e17e5b186483beccb476f29c3cbc3b0235d",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, July 14, 2022  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending July 9, the advance figure for seasonally adjusted initial claims was 244,000, an increase of 9,000 \nfrom the previous week's unrevised level of 235,000. The 4-week moving average was 235,750, an increase of 3,250 \nfrom the previous week's unrevised average of 232,500.  \nThe advance seasonally adjusted insured unemployment rate was 0.9 percent for the week ending July 2, a decrease of \n0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending July 2 was 1,331,000, a decrease of 41,000 from the previous week's revised \nlevel. The previous week's level was revised down by 3,000 from 1,375,000 to 1,372,000. The 4-week moving average \nwas 1,339,500, an increase of 5,250 from the previous week's revised average. The previous week's average was revised \ndown by 750 from 1,335,000 to 1,334,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

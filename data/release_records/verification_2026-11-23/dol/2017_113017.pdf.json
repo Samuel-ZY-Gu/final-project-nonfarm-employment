@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/113017.pdf",
+  "filename": "dol/2017_113017.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:04.833962+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/113017.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 349754,
+  "response_sha256": "449150ecd0680680b4d821e07a76f47868de128c221fcfe344482c9b0374163b",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 30, 2017  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending November 25, the advance figure for seasonally adjusted initial claims was 238,000, a decrease of \n2,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 239,000 to \n240,000. The 4-week moving average was 242,250, an increase of 2,250 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 239,750 to 240,000.  \nClaims taking procedures continue to be disrupted in the Virgin Islands. \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending November 18, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending November 18 was 1,957,000, an increase of 42,000 from the previous week's \nrevised level. The previous week's level was revised up 11,000 from 1,904,000 to 1,915,000. The 4-week moving \naverage was 1,911,000, an increase of 18,250 from the previous week's revised average. The previous week's average \nwas revised up by 2,750 from 1,890,000 to 1,892,750.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

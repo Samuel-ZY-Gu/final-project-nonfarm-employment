@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/061115.pdf",
+  "filename": "dol/2015_061115.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:45.241870+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/061115.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 491934,
+  "response_sha256": "9154376958420bc52120b1a7783e124717ecc11a677b259e42903a80e374baf8",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 11, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 6, the advance figure for seasonally adjusted initial claims was 279,000, an increase of \n2,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 276,000 to \n277,000. The 4-week moving average was 278,750, an increase of 3,750 from the previous week's revised \naverage. The previous week's average was revised up by 250 from 274,750 to 275,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.7 percent for the week ending May 30, an \nincrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally \nadjusted insured unemployment during the week ending May 30 was 2,265,000, an increase of 61,000 from the \nprevious week's revised level. The previous week's level was revised up 8,000 from 2,196,000 to 2,204,000. The \n4-week moving average was 2,226,750, an increase of 10,500 from the previous week's revised average. The \nprevious week's average was revised up by 2,000 from 2,214,250 to 2,216,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

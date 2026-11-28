@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/102022.pdf",
+  "filename": "dol/2022_102022.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:47.283800+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/102022.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 572320,
+  "response_sha256": "098250c97b0f0d79054bc3e641035a013cf0d6c822b272ac79a05528d2f1a2e3",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 20, 2022  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 15, the advance figure for seasonally adjusted initial claims was 214,000, a decrease of \n12,000 from the previous week's revised level. The previous week's level was revised down by 2,000 from 228,000 to \n226,000. The 4-week moving average was 212,250, an increase of 1,250 from the previous week's revised average. The \nprevious week's average was revised down by 500 from 211,500 to 211,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.0 percent for the week ending October 8, an \nincrease of 0.1 percentage point from the previous week's revised rate. The previous week's rate was revised down by 0.1 \nfrom 1. to 0.9 percent. The advance number for seasonally adjusted insured unemployment during the week ending \nOctober 8 was 1,385,000, an increase of 21,000 from the previous week's revised level. The previous week's level was \nrevised down by 4,000 from 1,368,000 to 1,364,000. The 4-week moving average was 1,365,000, an increase of 2,250 \nfrom the previous week's revised average. The previous week's average was revised down by 1,000 from 1,363,750 to \n1,362,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

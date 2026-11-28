@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/082621.pdf",
+  "filename": "dol/2021_082621.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:36.813708+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/082621.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 830411,
+  "response_sha256": "2e285319ff09fede6f1b49c7fe77596349750e88a97ac26c4e46d3aa5d5e80b3",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, August 26, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending August 21, the advance figure for seasonally adjusted initial claims was 353,000, an increase of \n4,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 348,000 to \n349,000. The 4-week moving average was 366,500, a decrease of 11,500 from the previous week's revised average. This \nis the lowest level for this average since March 14, 2020 when it was 225,500. The previous week's average was revised \nup by 250 from 377,750 to 378,000.  \nThe advance seasonally adjusted insured unemployment rate was 2.1 percent for the week ending August 14, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending August 14 was 2,862,000, a decrease of 3,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since March 14, 2020 when it was 1,770,000. The previous \nweek's level was revised up 45,000 from 2,820,000 to 2,865,000. The 4-week moving average was 2,901,500, a decrease \nof 108,500 from the previous week's revised average. This is the lowest level for this average since March 21, 2020 when \nit was 2,071,750. The previous week's average was revised up by 11,250 from 2,998,750 to 3,010,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

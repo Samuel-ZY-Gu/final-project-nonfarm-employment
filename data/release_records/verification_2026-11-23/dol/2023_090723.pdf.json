@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2023/090723.pdf",
+  "filename": "dol/2023_090723.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:54.704163+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2023/090723.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 634237,
+  "response_sha256": "f510a6f45903ccebead6a4541812bf332895a8a058c9a2fe525a514bb8ef5696",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 7, 2023  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending September 2, the advance figure for seasonally adjusted initial claims was 216,000, a decrease of \n13,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 228,000 to \n229,000. The 4-week moving average was 229,250, a decrease of 8,500 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 237,500 to 237,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.1 percent for the week ending August 26, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending August 26 was 1,679,000, a decrease of 40,000 from the previous \nweek's revised level. The previous week's level was revised down by 6,000 from 1,725,000 to 1,719,000. The 4-week \nmoving average was 1,701,500, a decrease of 1,250 from the previous week's revised average. The previous week's \naverage was revised down by 1,500 from 1,704,250 to 1,702,750.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

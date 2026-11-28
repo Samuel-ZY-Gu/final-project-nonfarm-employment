@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2026/012226.pdf",
+  "filename": "dol/2026_012226.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:14.151451+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2026/012226.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 549123,
+  "response_sha256": "5766cce60b8c9896591eb4f593d7bd8d40e0c39ce9b1b6eac2bf12d3563d6296",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 22, 2026  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending January 17, the advance figure for seasonally adjusted initial claims was 200,000, an increase of \n1,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 198,000 to \n199,000. The 4-week moving average was 201,500, a decrease of 3,750 from the previous week's revised average. This is \nthe lowest level for this average since January 13, 2024 when it was 200,000. The previous week's average was revised \nup by 250 from 205,000 to 205,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending January 10, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending January 10 was 1,849,000, a decrease of 26,000 from the previous week's \nrevised level. The previous week's level was revised down by 9,000 from 1,884,000 to 1,875,000. The 4-week moving \naverage was 1,870,750, a decrease of 16,250 from the previous week's revised average. The previous week's average was \nrevised down by 2,250 from 1,889,250 to 1,887,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

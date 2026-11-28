@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/043015.pdf",
+  "filename": "dol/2015_043015.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:44.290391+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/043015.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 498137,
+  "response_sha256": "f0d6a2c113231e9d4727f277094b583e3af5158a3894da01cbdc929dd7809d9c",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-771-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 30, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 25, the advance figure for seasonally adjusted initial claims was 262,000, a decrease of 34,000 \nfrom the previous week's revised level. This is the lowest level for initial claims since April 15, 2000 when it was \n259,000. The previous week's level was revised up by 1,000 from 295,000 to 296,000. The 4-week moving average was \n283,750, a decrease of 1,250 from the previous week's revised average. The previous week's average was revised up by \n500 from 284,500 to 285,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.7 percent for the week ending April 18, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 18 was 2,253,000, a decrease of 74,000 from the previous week's revised level. This is the lowest \nlevel for insured unemployment since December 2, 2000 when it was 2,229,000. The previous week's level was revised \nup 2,000 from 2,325,000 to 2,327,000. The 4-week moving average was 2,290,750, a decrease of 18,500 from the \nprevious week's revised average. This is the lowest level for this average since December 23, 2000 when it was \n2,288,500. The previous week's average was revised up by 500 from 2,308,750 to 2,309,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

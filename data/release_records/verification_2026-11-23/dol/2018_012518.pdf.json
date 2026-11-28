@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/012518.pdf",
+  "filename": "dol/2018_012518.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:06.115636+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/012518.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 339095,
+  "response_sha256": "8f3da9942a2484be9c65de82766356f233c3c284341a5d6fedb8d4a2d2806d3e",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 25, 2018  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending January 20, the advance figure for seasonally adjusted initial claims was 233,000, an increase of \n17,000 from the previous week's revised level. The previous week's level was revised down by 4,000 from 220,000 to \n216,000. The 4-week moving average was 240,000, a decrease of 3,500 from the previous week's revised average. The \nprevious week's average was revised down by 1,000 from 244,500 to 243,500.  \nThe claims taking procedures in Puerto Rico and in the Virgin Islands have still not returned to normal.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending January 13, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending January 13 was 1,937,000, a decrease of 28,000 from the previous week's \nrevised level. The previous week's level was revised up 13,000 from 1,952,000 to 1,965,000. The 4-week moving \naverage was 1,920,000, a decrease of 3,500 from the previous week's revised average. The previous week's average was \nrevised up by 2,500 from 1,921,000 to 1,923,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

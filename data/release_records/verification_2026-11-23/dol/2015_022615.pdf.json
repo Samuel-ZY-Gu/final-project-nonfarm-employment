@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/022615.pdf",
+  "filename": "dol/2015_022615.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:42.613932+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/022615.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 507185,
+  "response_sha256": "16d3bf073b40a9d6120816ea8e514e063686604414f7a7efe018f25833a7530f",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-289-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, February 26, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 21, the advance figure for seasonally adjusted initial claims was 313,000, an increase of \n31,000 from the previous week's revised level. The previous week's level was revised down by 1,000 from 283,000 to \n282,000. The 4-week moving average was 294,500, an increase of 11,500 from the previous week's revised average. The \nprevious week's average was revised down by 250 from 283,250 to 283,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending February 14, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending February 14 was 2,401,000, a decrease of 21,000 from the previous week's \nrevised level. The previous week's level was revised down by 3,000 from 2,425,000 to 2,422,000. The 4-week moving \naverage was 2,399,000, an increase of 1,750 from the previous week's revised average. The previous week's average was \nrevised down by 750 from 2,398,000 to 2,397,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

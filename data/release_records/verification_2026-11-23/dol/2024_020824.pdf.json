@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2024/020824.pdf",
+  "filename": "dol/2024_020824.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:58.319769+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2024/020824.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 594649,
+  "response_sha256": "43bc5b84dfcad192ef1fe992afaa766bac33562fbfcfa703934829072efcfdb4",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, February 8, 2024  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 3, the advance figure for seasonally adjusted initial claims was 218,000, a decrease of \n9,000 from the previous week's revised level. The previous week's level was revised up by 3,000 from 224,000 to \n227,000. The 4-week moving average was 212,250, an increase of 3,750 from the previous week's revised average. The \nprevious week's average was revised up by 750 from 207,750 to 208,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending January 27, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending January 27 was 1,871,000, a decrease of 23,000 from the previous \nweek's revised level. The previous week's level was revised down by 4,000 from 1,898,000 to 1,894,000. The 4-week \nmoving average was 1,849,750, an increase of 9,500 from the previous week's revised average. The previous week's \naverage was revised down by 1,000 from 1,841,250 to 1,840,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

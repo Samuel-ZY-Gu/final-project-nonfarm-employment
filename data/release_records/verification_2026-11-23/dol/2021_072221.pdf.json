@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/072221.pdf",
+  "filename": "dol/2021_072221.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:36.119303+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/072221.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 772440,
+  "response_sha256": "aee190b9c957d48096db47dcfcf933ff3213994cd017fe47d0eab0a9461bf7e0",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, July 22, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending July 17, the advance figure for seasonally adjusted initial claims was 419,000, an increase of 51,000 \nfrom the previous week's revised level. The previous week's level was revised up by 8,000 from 360,000 to 368,000. The \n4-week moving average was 385,250, an increase of 750 from the previous week's revised average. The previous week's \naverage was revised up by 2,000 from 382,500 to 384,500.  \nThe advance seasonally adjusted insured unemployment rate was 2.4 percent for the week ending July 10, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending July 10 was 3,236,000, a decrease of 29,000 from the previous week's revised level. This is the lowest level \nfor insured unemployment since March 21, 2020 when it was 3,094,000. The previous week's level was revised up \n24,000 from 3,241,000 to 3,265,000. The 4-week moving average was 3,338,000, a decrease of 44,000 from the previous \nweek's revised average. This is the lowest level for this average since March 21, 2020 when it was 2,071,750. The \nprevious week's average was revised up by 6,000 from 3,376,000 to 3,382,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

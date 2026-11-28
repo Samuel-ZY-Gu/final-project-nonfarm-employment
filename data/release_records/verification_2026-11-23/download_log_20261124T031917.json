@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "dol_full",
+    "url": "https://oui.doleta.gov/press/2023/040623.pdf",
+    "filename": "dol_full/2023_040623.json",
+    "retrieved_at_utc": "2026-11-24T03:19:16.876763+00:00",
+    "http_status": 200,
+    "final_url": "https://oui.doleta.gov/press/2023/040623.pdf",
+    "content_type": "application/pdf",
+    "response_bytes": 429447,
+    "response_sha256": "d13a29ec1173cb24f82a9fb9e561af8c7aab7d20695d825aaf838ddba5b02517",
+    "page_count": 10,
+    "extracted_pages": 10,
+    "status": "DOWNLOADED_EXTRACTED",
+    "raw_pdf_path": "dol_full/2023_040623.pdf"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/032422.pdf",
+  "filename": "dol/2022_032422.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:42.202549+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/032422.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 534978,
+  "response_sha256": "6032a963ccc77d05feed447d15d786d913bbdecc87ca9eb8fa6cc91a4c6a9676",
+  "page_count": 10,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 24, 2022  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 19, the advance figure for seasonally adjusted initial claims was 187,000, a decrease of \n28,000 from the previous week's revised level. This is the lowest level for initial claims since September 6, 1969 when it \nwas 182,000. The previous week's level was revised up by 1,000 from 214,000 to 215,000. The 4-week moving average \nwas 211,750, a decrease of 11,500 from the previous week's revised average. The previous week's average was revised \nup by 250 from 223,000 to 223,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.0 percent for the week ending March 12, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 12 was 1,350,000, a decrease of 67,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since January 3, 1970 when it was 1,332,000. The previous \nweek's level was revised down by 2,000 from 1,419,000 to 1,417,000. The 4-week moving average was 1,431,500, a \ndecrease of 31,000 from the previous week's revised average. This is the lowest level for this average since February 28, \n1970 when it was 1,421,000. The previous week's average was revised down by 500 from 1,463,000 to 1,462,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,19 @@
+{
+  "source_url": "https://www.bls.gov/news.release/archives/cpi_10142026.pdf",
+  "metadata": {
+    "scrapeId": "01a20b8a-e49b-72ac-ae15-d256e2c380c0",
+    "sourceURL": "https://www.bls.gov/news.release/archives/cpi_10142026.pdf",
+    "url": "https://www.bls.gov/news.release/archives/cpi_10142026.pdf",
+    "statusCode": 200,
+    "numPages": 1,
+    "totalPages": 38,
+    "title": "Consumer Price Index - September 2026",
+    "contentType": "application/pdf",
+    "proxyUsed": "basic",
+    "cacheState": "miss",
+    "creditsUsed": 1,
+    "concurrencyLimited": false
+  },
+  "excerpt": "### Transmission of material in this release is embargoed until 8:30 a.m. (ET) Wednesday, October 14, 2026\n\nTechnical information: (202) 691-7000  •  cpi_info@bls.gov •  www.bls.gov/cpi \nMedia contact:              (202) 691-5902  •  PressOffice@bls.gov\n\n## CONSUMER PRICE INDEX – SEPTEMBER 2026\n\nThe Consumer Price Index for All Urban Consumers (CPI-U) increased 0.6 percent on a seasonally \nadjusted basis in September after rising 0.4 percent in August, the U.S. Bureau of Labor Statistics \nreported today. Over the last 12 months, the all items index increased 3.7 percent before seasonal \nadjustment.\n\nThe index for gasoline rose 9.1 percent in September, accounting for over half of the monthly all items \nincrease. The energy index increased 5.2 percent over the month following a 2.1-percent increase in \nAugust. The shelter index rose 0.4 percent in September after rising 0.3 percent in August. The index for \nfood was unchanged in September, as the index for food away from home increased 0.2 percent and the \nindex for food at home fell 0.1 percent.\n\nThe index for all items less food and energy rose 0.3 percent in September, as it did in August. Indexes \nthat increased over the month include recreation, used cars and trucks, education, airline fares, medical \ncare, and apparel. Conversely, the index for communication was among the small number of major \nindexes that decreased in September.\n\nThe all items index rose 3.7 percent for the 12 months ending September, a larger increase than the 3.4-\npercent increase reported for the 12 months ending in August. The all items less food and energy index \nrose 2.6 percent over the year, following a 2.4-percent increase over the 12 months ending August. The \nenergy index increased 20.4 percent for the 12 months ending September. The food index increased 2.5 \npercent over the last year.\n\n| Category | Percent change (%) |\n| --- | --- |\n| Sep'25 | 0.3 |\n| Oct |  |\n| Nov |  |\n| Dec | 0.3 |\n| Jan | 0.2 |\n| Feb | 0.3 |\n| Mar | 0.9 |\n| Apr | 0.6 |\n| May | 0.5 |\n| Jun | -0.4 |\n| Jul | 0.1 |\n| Aug | 0.4 |\n| Sep'26 | 0.6 |\n\nNOTE: The Oct and Nov 2025 data values are not available due to the 2025 lapse in appropriations.",
+  "retrieved_at_utc": "2026-11-24T03:13:03.933Z"
+}

@@ -1,0 +1,183 @@
+{
+  "generated_at_utc": "2026-11-24T03:25:00.147351+00:00",
+  "payems_first_release_status": {
+    "VERIFIED": 142
+  },
+  "payems_backtest_status": {
+    "VERIFIED": 22
+  },
+  "payems_headline_checks": {
+    "MATCH": 137,
+    "NOT_PARSED": 1,
+    "ROUNDED_CONSISTENT": 3,
+    "NOT_APPLICABLE_JOINT_RELEASE_OCTOBER": 1
+  },
+  "fomc_status": {
+    "VERIFIED": 96
+  },
+  "fomc_labels": {
+    "Hold": 64,
+    "Hike": 21,
+    "Cut": 11
+  },
+  "fomc_emergencies": [
+    {
+      "decision_date": "2020-03-03",
+      "statement_datetime_et": "2020-03-03T10:00:00-05:00",
+      "scheduled_or_emergency": "Emergency",
+      "previous_target_lower": 1.5,
+      "previous_target_upper": 1.75,
+      "new_target_lower": 1.0,
+      "new_target_upper": 1.25,
+      "decision_label": "Cut",
+      "effective_lower_bound_flag": false,
+      "new_effective_lower_bound_flag": false,
+      "daily_range_first_matching_date": "2020-03-04",
+      "statement_candidate_label": "Cut",
+      "time_evidence_type": "statement_explicit_header",
+      "time_source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "time_evidence": "For release at 10:00 a.m. EST",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "target_range_evidence": "In light of these risks and in support of achieving its maximum employment and price stability goals, the Federal Open Market Committee decided today to lower the target range for the federal funds rate by 1/2 percentage point, to 1 to 1â1/4 percent.",
+      "verification_status": "VERIFIED",
+      "notes": "ELB flag uses the range at the beginning of the meeting. Statement and effective dates kept distinct."
+    },
+    {
+      "decision_date": "2020-03-15",
+      "statement_datetime_et": "2020-03-15T17:00:00-04:00",
+      "scheduled_or_emergency": "Emergency",
+      "previous_target_lower": 1.0,
+      "previous_target_upper": 1.25,
+      "new_target_lower": 0.0,
+      "new_target_upper": 0.25,
+      "decision_label": "Cut",
+      "effective_lower_bound_flag": false,
+      "new_effective_lower_bound_flag": true,
+      "daily_range_first_matching_date": "2020-03-16",
+      "statement_candidate_label": "Cut",
+      "time_evidence_type": "statement_explicit_header",
+      "time_source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "time_evidence": "For release at 5:00 p.m. EDT",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "target_range_evidence": "In light of these developments, the Committee decided to lower the target range for the federal funds rate to 0 to 1/4 percent.",
+      "verification_status": "VERIFIED",
+      "notes": "ELB flag uses the range at the beginning of the meeting. Statement and effective dates kept distinct."
+    }
+  ],
+  "fomc_exclusions": 5,
+  "dol_records": 651,
+  "dol_status": {
+    "VERIFIED": 649,
+    "PARTIAL": 2
+  },
+  "release_calendar_records": 5728,
+  "release_calendar_status": {
+    "VERIFIED": 5332,
+    "PARTIAL": 394,
+    "MISSING": 2
+  },
+  "first_release_calendar_status": {
+    "PAYEMS": {
+      "VERIFIED": 166
+    },
+    "UNRATE": {
+      "VERIFIED": 165
+    },
+    "ICSA": {
+      "PARTIAL": 67,
+      "VERIFIED": 656
+    },
+    "CPIAUCNS": {
+      "VERIFIED": 164,
+      "PARTIAL": 1
+    }
+  },
+  "cutoff_information_set": [
+    {
+      "series_id": "PAYEMS",
+      "observation_date": "2026-10-01",
+      "value": "159293",
+      "vintage_start_date": "2026-11-06",
+      "vintage_end_date": "",
+      "available_datetime_et": "2026-11-06T08:30:00-05:00",
+      "availability_basis": "OFFICIAL_HEADER",
+      "cutoff_datetime_et": "2026-11-06T09:00:00-05:00",
+      "intraday_eligibility": "VERIFIED_AVAILABLE",
+      "source_url": "https://www.bls.gov/news.release/archives/empsit_11062026.pdf",
+      "verification_status": "VERIFIED",
+      "role": "latest_published_observation"
+    },
+    {
+      "series_id": "UNRATE",
+      "observation_date": "2026-10-01",
+      "value": "4.1",
+      "vintage_start_date": "2026-11-06",
+      "vintage_end_date": "",
+      "available_datetime_et": "2026-11-06T08:30:00-05:00",
+      "availability_basis": "OFFICIAL_HEADER",
+      "cutoff_datetime_et": "2026-11-06T09:00:00-05:00",
+      "intraday_eligibility": "VERIFIED_AVAILABLE",
+      "source_url": "https://www.bls.gov/news.release/archives/empsit_11062026.pdf",
+      "verification_status": "VERIFIED",
+      "role": "latest_published_observation"
+    },
+    {
+      "series_id": "ICSA",
+      "observation_date": "2026-10-31",
+      "value": "189000",
+      "vintage_start_date": "2026-11-05",
+      "vintage_end_date": "2026-11-11",
+      "available_datetime_et": "2026-11-05T08:30:00-05:00",
+      "availability_basis": "OFFICIAL_HEADER",
+      "cutoff_datetime_et": "2026-11-06T09:00:00-05:00",
+      "intraday_eligibility": "VERIFIED_AVAILABLE",
+      "source_url": "https://oui.doleta.gov/press/2026/110526.pdf",
+      "verification_status": "VERIFIED",
+      "role": "latest_published_observation"
+    },
+    {
+      "series_id": "ICSA",
+      "observation_date": "2026-10-17",
+      "value": "195000",
+      "vintage_start_date": "2026-10-29",
+      "vintage_end_date": "",
+      "available_datetime_et": "2026-10-29T08:30:00-04:00",
+      "availability_basis": "OFFICIAL_HEADER",
+      "cutoff_datetime_et": "2026-11-06T09:00:00-05:00",
+      "intraday_eligibility": "VERIFIED_AVAILABLE",
+      "source_url": "https://oui.doleta.gov/press/2026/102926.pdf",
+      "verification_status": "VERIFIED",
+      "role": "October reference week containing the 12th"
+    },
+    {
+      "series_id": "CPIAUCNS",
+      "observation_date": "2026-09-01",
+      "value": "336.940",
+      "vintage_start_date": "2026-10-14",
+      "vintage_end_date": "",
+      "available_datetime_et": "2026-10-14T08:30:00-04:00",
+      "availability_basis": "OFFICIAL_HEADER",
+      "cutoff_datetime_et": "2026-11-06T09:00:00-05:00",
+      "intraday_eligibility": "VERIFIED_AVAILABLE",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_10142026.pdf",
+      "verification_status": "VERIFIED",
+      "role": "latest_published_observation"
+    }
+  ],
+  "cutoff_latest_complete": true,
+  "claims_reference_status": {
+    "VERIFIED": 138,
+    "PARTIAL": 4
+  },
+  "origin_coverage_status": {
+    "VERIFIED": 2370
+  },
+  "origin_coverage_count": 237,
+  "unresolved_issue_records": 82,
+  "no_project_code_added": true,
+  "source_inventory_records": 1442,
+  "source_inventory_status": {
+    "PARTIAL": 304,
+    "VERIFIED": 1138
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/092216.pdf",
+  "filename": "dol/2016_092216.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:55.625197+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/092216.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 315028,
+  "response_sha256": "d7ea21675b6769b1b7fc6954c827d4e891f4092f1ca66551a4a63fd1ced19148",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 22, 2016  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending September 17, the advance figure for seasonally adjusted initial claims was 252,000, a decrease of 8,000 from \nthe previous week's unrevised level of 260,000. The 4-week moving average was 258,500, a decrease of 2,250 from the previous \nweek's unrevised average of 260,750.  \nThere were no special factors impacting this week's initial claims. This marks 81 consecutive weeks of initial claims below \n300,000, the longest streak since 1970.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending September 10, a decrease of \n0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment \nduring the week ending September 10 was 2,113,000, a decrease of 36,000 from the previous week's revised level. The previous \nweek's level was revised up 6,000 from 2,143,000 to 2,149,000. The 4-week moving average was 2,140,250, a decrease of 8,000 \nfrom the previous week's revised average. The previous week's average was revised up by 1,500 from 2,146,750 to 2,148,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

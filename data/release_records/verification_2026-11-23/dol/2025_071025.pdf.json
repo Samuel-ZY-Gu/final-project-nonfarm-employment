@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2025/071025.pdf",
+  "filename": "dol/2025_071025.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:10.527969+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2025/071025.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 703230,
+  "response_sha256": "5eb1fe5eb9988d6c83b93d8d48ddaf97abcd19d16dfd5836903c3e75d61cb5af",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov  \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL  \n8:30 A.M. (Eastern) Thursday, July 10, 2025   \n \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending July 5, the advance figure for seasonally adjusted initial claims  was 227,000, a decrease of 5,000 \nfrom the previous week's revised level. The previous week's level was revised down by 1,000 from 233,000 to 232,000. \nThe 4-week moving average was 235,500, a decrease of 5,750 from the previous week's revised average. The previous \nweek's average was revised down by 250 from 241,500 to 241,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending June 28, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending June 28 was 1,965,000, an increase of 10,000 from the previous week's revised level. This is the highest \nlevel for insured unemployment since November 13, 2021 when it was 1,970,000. The previous week's level was revised \ndown by 9,000 from 1,964,000 to 1,955,000. The 4 -week moving average was 1,955,250, an increase of 3,500 from the \nprevious week's revised average. This is the highest level for this average since November 20, 2021 when it was \n2,004,250. The previous week's average was revised down by 2,250 from 1,954,000 to 1,951,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/081921.pdf",
+  "filename": "dol/2021_081921.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:36.813477+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/081921.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 924455,
+  "response_sha256": "d4fbb3752962f0f498f55fbaaa0e6cb191fd58991a3ba380a3330b062363035d",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, August 19, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending August 14, the advance figure for seasonally adjusted initial claims was 348,000, a decrease of \n29,000 from the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it \nwas 256,000. The previous week's level was revised up by 2,000 from 375,000 to 377,000. The 4-week moving average \nwas 377,750, a decrease of 19,000 from the previous week's revised average. This is the lowest level for this average \nsince March 14, 2020 when it was 225,500. The previous week's average was revised up by 500 from 396,250 to \n396,750.  \nThe advance seasonally adjusted insured unemployment rate was 2.1 percent for the week ending August 7, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending August 7 was 2,820,000, a decrease of 79,000 from the previous week's revised level. This is the lowest \nlevel for insured unemployment since March 14, 2020 when it was 1,770,000. The previous week's level was revised up \n33,000 from 2,866,000 to 2,899,000. The 4-week moving average was 2,998,750, a decrease of 110,500 from the \nprevious week's revised average. This is the lowest level for this average since March 21, 2020 when it was 2,071,750. \nThe previous week's average was revised up by 8,250 from 3,101,000 to 3,109,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

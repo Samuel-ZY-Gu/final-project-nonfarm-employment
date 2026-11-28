@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/060916.pdf",
+  "filename": "dol/2016_060916.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:53.560393+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/060916.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 352849,
+  "response_sha256": "e256e4b5c4646b1bece2c6148329d5d85e33d23406a3821c345a8584fe5824c3",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 9, 2016  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 4, the advance figure for seasonally adjusted initial claims was 264,000, a decrease of 4,000 from the \nprevious week's revised level. The previous week's level was revised up by 1,000 from 267,000 to 268,000. The 4-week moving \naverage was 269,500, a decrease of 7,500 from the previous week's revised average. The previous week's average was revised \nup by 250 from 276,750 to 277,000.  \nThere were no special factors impacting this week's initial claims. This marks 66 consecutive weeks of initial claims below \n300,000, the longest streak since 1973.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending May 28, a decrease of 0.1 \npercentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment \nduring the week ending May 28 was 2,095,000, a decrease of 77,000 from the previous week's unrevised level of 2,172,000. \nThis is the lowest level for insured unemployment since October 21, 2000 when it was 2,082,000. The 4-week moving average \nwas 2,145,000, a decrease of 17,500 from the previous week's unrevised average of 2,162,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/102716.pdf",
+  "filename": "dol/2016_102716.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:56.473376+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/102716.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 317104,
+  "response_sha256": "48e62d0c4a0782904aec883d207238f0b08cede33cea0eacb64d2b018790e5df",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 27, 2016  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending October 22, the advance figure for seasonally adjusted initial claims was 258,000, a decrease of 3,000 from the \nprevious week's revised level. The previous week's level was revised up by 1,000 from 260,000 to 261,000. The 4-week moving \naverage was 253,000, an increase of 1,000 from the previous week's revised average. The previous week's average was revised up \nby 250 from 251,750 to 252,000.  \nThere were no special factors impacting this week's initial claims. This marks 86 consecutive weeks of initial claims below \n300,000, the longest streak since 1970.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending October 15, unchanged from \nt\nhe previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the week ending \nOctober 15 was 2,039,000, a decrease of 15,000 from the previous week's revised level. This is the lowest level for insured \nunemployment since June 24, 2000 when it was 2,033,000. The previous week's level was revised down by 3,000 from 2,057,000 \nto 2,054,000. The 4-week moving average was 2,051,250, a decrease of 6,250 from the previous week's revised average. This is the \nlowest level for this average since July 1, 2000 when it was 2,036,500. The previous week's average was revised down by 750 from \n2,058,250 to 2,057,500. \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

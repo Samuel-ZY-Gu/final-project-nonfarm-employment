@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2014/061214.pdf",
+  "filename": "dol/2014_061214.pdf.json",
+  "candidate_url_basis": "ALFRED first-date plus official archive filename convention; verify PDF header before use",
+  "retrieved_at_utc": "2026-11-24T03:12:08.266396+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2014/061214.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 493082,
+  "response_sha256": "97a1e56a7c43b4285e08d62f4af66e5ad5d1a61c8395b9d9c352e6d6b3fad1de",
+  "page_count": 7,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://social.dol.gov! \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. \nRelease Number: USDL 14-1089-NAT  \nProgram Contacts \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 12 2014  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 7, the advance figure for seasonally adjusted initial claims was 317,000, an increase of 4,000 \nfrom the previous week's revised level. The previous week's level was revised up by 1,000 from 312,000 to 313,000. The \n4-week moving average was 315,250, an increase of 4,750 from the previous week's revised average. The previous \nweek's average was revised up by 250 from 310,250 to 310,500.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 2.0 percent for the week ending May 31, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending May 31 was 2,614,000, an increase of 11,000 from the previous week's unrevised level of 2,603,000. The 4-\nweek moving average was 2,622,000, a decrease of 13,000 from the previous week's unrevised average of 2,635,000. \nThis is the lowest level for this average since November 24, 2007 when it was 2,616,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

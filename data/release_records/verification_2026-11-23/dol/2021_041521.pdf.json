@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/041521.pdf",
+  "filename": "dol/2021_041521.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:33.570877+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/041521.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 956126,
+  "response_sha256": "0d12e665da14cdb7c2335218f4c3b4353d48b7d1626ee5da3371582e03397c98",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 15, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 10, the advance figure for seasonally adjusted initial claims was 576,000, a decrease of \n193,000 from the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it \nwas 256,000. The previous week's level was revised up by 25,000 from 744,000 to 769,000. The 4-week moving average \nwas 683,000, a decrease of 47,250 from the previous week's revised average. This is the lowest level for this average \nsince March 14, 2020 when it was 225,500. The previous week's average was revised up by 6,500 from 723,750 to \n730,250.  \nThe advance seasonally adjusted insured unemployment rate was 2.7 percent for the week ending April 3, an increase \nof 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending April 3 was 3,731,000, an increase of 4,000 from the previous week's revised \nlevel. The previous week's level was revised down by 7,000 from 3,734,000 to 3,727,000. The 4-week moving average \nwas 3,763,000, a decrease of 98,000 from the previous week's revised average. This is the lowest level for this average \nsince March 28, 2020 when it was 3,611,750. The previous week's average was revised down by 1,000 from 3,862,000 to \n3,861,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

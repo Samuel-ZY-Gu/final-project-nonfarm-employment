@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/061021.pdf",
+  "filename": "dol/2021_061021.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:35.086849+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/061021.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 323293,
+  "response_sha256": "f4b6199eaef9e47b4bb9f7613513840ade5584606beaaebe403d34471c63caac",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 10, 2021  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 5, the advance figure for seasonally adjusted initial claims was 376,000, a decrease of 9,000 \nfrom the previous week's unrevised level of 385,000. This is the lowest level for initial claims since March 14, 2020 \nwhen it was 256,000. The 4-week moving average was 402,500, a decrease of 25,500 from the previous week's unrevised \naverage of 428,000. This is the lowest level for this average since March 14, 2020 when it was 225,500.  \nThe advance seasonally adjusted insured unemployment rate was 2.5 percent for the week ending May 29, a decrease \nof 0.2 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending May 29 was 3,499,000, a decrease of 258,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since March 21, 2020 when it was 3,094,000. The previous \nweek's level was revised down by 14,000 from 3,771,000 to 3,757,000. The 4-week moving average was 3,651,250, a \ndecrease of 35,250 from the previous week's revised average. This is the lowest level for this average since March 28, \n2020 when it was 3,611,750. The previous week's average was revised down by 1,250 from 3,687,750 to 3,686,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

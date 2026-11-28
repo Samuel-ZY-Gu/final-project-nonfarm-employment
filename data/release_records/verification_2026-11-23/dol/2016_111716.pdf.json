@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/111716.pdf",
+  "filename": "dol/2016_111716.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:56.762135+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/111716.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 413317,
+  "response_sha256": "4974cdc609b942ec7feddcc1c474b395e0741b00936d5811642813df2fc50940",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 17, 2016  \nNotice: Since the usual Thursday release date for the U.S. Department of Labor’s Unemployment Insurance Weekly Claims Report \nfalls on Thanksgiving Day, which is a federal holiday, the report date has been moved to Wednesday, November 23, 2016.  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 12, the advance figure for seasonally adjusted initial claims was 235,000, a decrease of 19,000 from \nthe previous week's unrevised level of 254,000. This is the lowest level for initial claims since November 24, 1973 when it was \n233,000. The 4-week moving average was 253,500, a decrease of 6,500 from the previous week's revised average. The previous \nweek's average was revised up by 250 from 259,750 to 260,000.  \nThere were no special factors impacting this week's initial claims. This marks 89 consecutive weeks of initial claims below \n300,000, the longest streak since 1970.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending November 5, a decrease of 0.1 \npercentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment \nduring the week ending November 5 was 1,977,000, a decrease of 66,000 from the previous week's revised level. This is the lowest \nlevel for insured unemployment since April 15, 2000 when it was 1,962,000. The previous week's level was revised up 2,000 from \n2,041,000 to 2,043,000. The 4-week moving average was 2,022,500, a decrease of 19,250 from the previous week's revised \naverage. This is the lowest level for this average since June 17, 2000 when it was 2,016,750. The previous week's average was \nrevised up by 2,250 from 2,039,500 to 2,041,750. \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

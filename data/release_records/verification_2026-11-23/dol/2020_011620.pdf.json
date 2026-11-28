@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/011620.pdf",
+  "filename": "dol/2020_011620.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:22.085642+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/011620.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 713782,
+  "response_sha256": "59615592dddda03b78e8d33730bddca3f0571a4e35086aeac423d3d14a908e99",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 16, 2020  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending January 11, the advance figure for seasonally adjusted initial claims was 204,000, a decrease of \n10,000 from the previous week's unrevised level of 214,000. The 4-week moving average was 216,250, a decrease of \n7,750 from the previous week's unrevised average of 224,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending January 4, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending January 4 was 1,767,000, a decrease of 37,000 from the previous week's revised \nlevel. The previous week's level was revised up 1,000 from 1,803,000 to 1,804,000. The 4-week moving average was \n1,755,500, an increase of 10,500 from the previous week's revised average. The previous week's average was revised up \nby 250 from 1,744,750 to 1,745,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

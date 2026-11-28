@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/040419.pdf",
+  "filename": "dol/2019_040419.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:15.694614+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/040419.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 283721,
+  "response_sha256": "18f7600cbde1283ce985dae482637918b7a1ad289e776de6599768badff9318d",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 4, 2019  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 30, the advance figure for seasonally adjusted initial claims was 202,000, a decrease of \n10,000 from the previous week's revised level. This is the lowest level for initial claims since December 6, 1969 when it \nwas 202,000. The previous week's level was revised up by 1,000 from 211,000 to 212,000. The 4-week moving average \nwas 213,500, a decrease of 4,000 from the previous week's revised average. The previous week's average was revised up \nby 250 from 217,250 to 217,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending March 23, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 23 was 1,717,000, a decrease of 38,000 from the previous week's revised \nlevel. The previous week's level was revised down by 1,000 from 1,756,000 to 1,755,000. The 4-week moving average \nwas 1,743,250, a decrease of 8,000 from the previous week's unrevised average of 1,751,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

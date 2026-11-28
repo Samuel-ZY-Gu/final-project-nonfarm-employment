@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/112421.pdf",
+  "filename": "dol/2021_112421.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:39.483659+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/112421.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 790983,
+  "response_sha256": "8c82f82fa8ebb6364f6485a561cfceed78ec29c2d9cdc3acb8149af4527b3b7b",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Wednesday, November 24, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 20, the advance figure for seasonally adjusted initial claims was 199,000, a decrease of \n71,000 from the previous week's revised level. This is the lowest level for initial claims since November 15, 1969 when \nit was 197,000. The previous week's level was revised up by 2,000 from 268,000 to 270,000. The 4-week moving \naverage was 252,250, a decrease of 21,000 from the previous week's revised average. This is the lowest level for this \naverage since March 14, 2020 when it was 225,500. The previous week's average was revised up by 500 from 272,750 to \n273,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending November 13, a \ndecrease of 0.1 percentage point from the previous week's revised rate. The previous week's rate was revised up by 0.1 \nfrom 1.5 to 1.6 percent. The advance number for seasonally adjusted insured unemployment during the week ending \nNovember 13 was 2,049,000, a decrease of 60,000 from the previous week's revised level. This is the lowest level for \ninsured unemployment since March 14, 2020 when it was 1,770,000. The previous week's level was revised up 29,000 \nfrom 2,080,000 to 2,109,000. The 4-week moving average was 2,117,000, a decrease of 47,500 from the previous week's \nrevised average. This is the lowest level for this average since March 21, 2020 when it was 2,071,750. The previous \nweek's average was revised up by 7,250 from 2,157,250 to 2,164,500.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

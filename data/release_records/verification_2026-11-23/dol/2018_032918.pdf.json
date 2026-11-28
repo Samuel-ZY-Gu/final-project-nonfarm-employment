@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/032918.pdf",
+  "filename": "dol/2018_032918.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:07.629813+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/032918.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 321076,
+  "response_sha256": "0328d6267c5f54bb34ab734af200c04e3c9ca6f9b5ed5c592e5bfcdd94e2906b",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 29, 2018  \nNote: This week's release reflects the annual revision to the weekly unemployment claims seasonal adjustment factors. The seasonal adjustment factors used \nfor the UI Weekly Claims data from 2013 forward, along with the resulting seasonally adjusted values for initial claims and continuing claims, have been \nrevised.  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 24, the advance figure for seasonally adjusted initial claims was 215,000, a decrease of \n12,000 from the previous week's revised level. This is the lowest level for initial claims since January 27, 1973 when it \nwas 214,000. The previous week's level was revised down by 2,000 from 229,000 to 227,000. The 4-week moving \naverage was 224,500, a decrease of 500 from the previous week's revised average. The previous week's average was \nrevised up by 1,250 from 223,750 to 225,000.  \nClaims taking procedures in Puerto Rico and in the Virgin Islands have still not returned to normal.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending March 17, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 17 was 1,871,000, an increase of 35,000 from the previous week's \nrevised level. The previous week's level was revised up 8,000 from 1,828,000 to 1,836,000. The 4-week moving average \nwas 1,861,500, a decrease of 12,750 from the previous week's revised average. This is the lowest level for this average \nsince January 5, 1974 when it was 1,838,500. The previous week's average was revised down by 6,250 from 1,880,500 to \n1,874,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2026/031226.pdf",
+  "filename": "dol/2026_031226.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:15.094522+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2026/031226.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 712112,
+  "response_sha256": "2c901f8522f90a231fa5db0b942b8df7258ddebda3e6091696add06970704099",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 12, 2026  \nREVISION TO SEASONAL ADJUSTMENT FACTORS \nNote: Calendar Year (CY) 2026 seasonal factors and revised seasonal factors for CY 2021-2025 for both initial claims \nand continued claims will be available at https://www.bls.gov/lau/seasonal-adjustment-for-weekly-unemployment-\ninsurance-claims.htm \nby 12:00 P.M. (Eastern) on Thursday, March 19, 2026. Revisions to the historical series for CY \n2021-2025 for both initial claims and continued claims will be published on March 19, 2026, with the release of the \nUnemployment Insurance Weekly Claims News Release. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending March 7, the advance figure for seasonally adjusted initial claims was 213,000, a decrease of 1,000 \nfrom the previous week's revised level. The previous week's level was revised up by 1,000 from 213,000 to 214,000. The \n4-week moving average was 212,000, a decrease of 4,000 from the previous week's revised average. The previous week's\naverage was revised up by 250 from 215,750 to 216,000.\nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending February 28, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending February 28 was 1,850,000, a decrease of 21,000 from the previous week's \nrevised level. The previous week's level was revised up 3,000 from 1,868,000 to 1,871,000. The 4-week moving average \nwas 1,851,750, a decrease of 500 from the previous week's revised average. The previous week's average was revised up \nby 750 from 1,851,500 to 1,852,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

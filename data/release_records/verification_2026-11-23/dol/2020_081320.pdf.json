@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/081320.pdf",
+  "filename": "dol/2020_081320.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:27.171049+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/081320.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 1013408,
+  "response_sha256": "523ea4e080a209eaa4332445742b7087d2c2d9ef41c00ca1aa2435b3d371a379",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, August 13, 2020  \n \n \nCOVID-19 Impact \n \nThe COVID-19 virus continues to impact the number of initial claims and insured unemployment. This report includes \ninformation on claimants filing Pandemic Unemployment Assistance and Pandemic Emergency Unemployment \nCompensation claims. \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending August 8, the advance figure for seasonally adjusted initial claims was 963,000, a decrease of \n228,000 from the previous week's revised level. The previous week's level was revised up by 5,000 from 1,186,000 to \n1,191,000. The 4-week moving average was 1,252,750, a decrease of 86,250 from the previous week's revised average. \nThe previous week's average was revised up by 1,250 from 1,337,750 to 1,339,000.  \nThe advance seasonally adjusted insured unemployment rate was 10.6 percent for the week ending August 1, a \ndecrease of 0.4 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending August 1 was 15,486,000, a decrease of 604,000 from the previous \nweek's revised level. The previous week's level was revised down by 17,000 from 16,107,000 to 16,090,000. The 4-week \nmoving average was 16,169,500, a decrease of 454,500 from the previous week's revised average. The previous week's \naverage was revised down by 4,250 from 16,628,250 to 16,624,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

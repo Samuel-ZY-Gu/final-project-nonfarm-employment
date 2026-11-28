@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/022422.pdf",
+  "filename": "dol/2022_022422.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:41.507470+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/022422.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 773660,
+  "response_sha256": "370a9aca3779b9607f0599e0a63a596574b40e8527363a2035295fef61f0a8b7",
+  "page_count": 10,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, February 24, 2022  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 19, the advance figure for seasonally adjusted initial claims was 232,000, a decrease of \n17,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 248,000 to \n249,000. The 4-week moving average was 236,250, a decrease of 7,250 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 243,250 to 243,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.1 percent for the week ending February 12, \nunchanged from the previous week's revised rate. The previous week's rate was revised down by 0.1 from 1.2 to 1.1 \npercent. The advance number for seasonally adjusted insured unemployment during the week ending February 12 was \n1,476,000, a decrease of 112,000 from the previous week's revised level. This is the lowest level for insured \nunemployment since March 14, 1970 when it was 1,456,000. The previous week's level was revised down by 5,000 from \n1,593,000 to 1,588,000. The 4-week moving average was 1,576,000, a decrease of 49,000 from the previous week's \nrevised average. This is the lowest level for this average since June 30, 1973 when it was 1,570,000. The previous week's \naverage was revised down by 1,250 from 1,626,250 to 1,625,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

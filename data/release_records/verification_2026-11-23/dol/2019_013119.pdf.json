@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/013119.pdf",
+  "filename": "dol/2019_013119.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:14.446309+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/013119.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 587623,
+  "response_sha256": "3ce5dd01dd1934497b1c23bcb69128c598f30f55986595aa4775e9871cd5ba18",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 31, 2019  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending January 26, the advance figure for seasonally adjusted initial claims was 253,000, an increase of \n53,000 from the previous week's revised level. This is the highest level for initial claims since September 30, 2017 when \nit was 254,000. The previous week's level was revised up by 1,000 from 199,000 to 200,000. The 4-week moving \naverage was 220,250, an increase of 5,000 from the previous week's revised average. The previous week's average was \nrevised up by 250 from 215,000 to 215,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending January 19, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending January 19 was 1,782,000, an increase of 69,000 from the previous week's \nunrevised level of 1,713,000. This is the highest level for insured unemployment since April 28, 2018 when it was \n1,794,000. The 4-week moving average was 1,737,750, an increase of 8,000 from the previous week's unrevised average \nof 1,729,750. This is the highest level for this average since August 4, 2018 when it was 1,729,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

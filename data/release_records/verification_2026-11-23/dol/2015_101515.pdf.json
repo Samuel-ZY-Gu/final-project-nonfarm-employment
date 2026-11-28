@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/101515.pdf",
+  "filename": "dol/2015_101515.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:48.114392+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/101515.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 544881,
+  "response_sha256": "491b774d87ac84116292769a7468901b703fc02da218b24965bb29ef65862ae6",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 15, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 10, the advance figure for seasonally adjusted initial claims was 255,000, a decrease of \n7,000 from the previous week's revised level. The previous week's level was revised down by 1,000 from 263,000 to \n262,000. The 4-week moving average was 265,000, a decrease of 2,250 from the previous week's revised average. This is \nthe lowest level for this average since December 15, 1973 when it was 256,750. The previous week's average was revised \ndown by 250 from 267,500 to 267,250.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending October 3, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending October 3 was 2,158,000, a decrease of 50,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since November 4, 2000 when it was 2,110,000. The previous \nweek's level was revised up 4,000 from 2,204,000 to 2,208,000. The 4-week moving average was 2,201,250, a decrease \nof 21,250 from the previous week's revised average. This is the lowest level for this average since November 18, 2000 \nwhen it was 2,169,000. The previous week's average was revised up by 1,000 from 2,221,500 to 2,222,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

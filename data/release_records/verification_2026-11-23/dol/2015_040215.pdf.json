@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/040215.pdf",
+  "filename": "dol/2015_040215.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:43.647118+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/040215.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 550717,
+  "response_sha256": "4b5d13e027320c671576cf73e810e770e751394958904b17eddb198788f41016",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-542-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 2, 2015  \nNote: This week's release reflects the annual revision to the weekly unemployment claims seasonal adjustment factors. The seasonal adjustment factors used \nfor the UI Weekly Claims data from 2010 forward, along with the resulting seasonally adjusted values for initial claims and continuing claims, have been \nrevised.  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 28, the advance figure for seasonally adjusted initial claims was 268,000, a decrease of \n20,000 from the previous week's revised level. The previous week's level was revised up by 6,000 from 282,000 to \n288,000. The 4-week moving average was 285,500, a decrease of 14,750 from the previous week's revised average. The \nprevious week's average was revised up by 3,250 from 297,000 to 300,250.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.7 percent for the week ending March 21, a decrease \nof 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 21 was 2,325,000, a decrease of 88,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since December 16, 2000 when it was 2,322,000. The previous \nweek's level was revised down by 3,000 from 2,416,000 to 2,413,000. The 4-week moving average was 2,387,750, a \ndecrease of 20,000 from the previous week's revised average. The previous week's average was revised down by 14,500 \nfrom 2,422,250 to 2,407,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

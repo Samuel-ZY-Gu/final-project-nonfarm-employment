@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/021215.pdf",
+  "filename": "dol/2015_021215.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:42.278384+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/021215.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 502657,
+  "response_sha256": "f9138a838ce7e77a7172ec41f88fb0606057916fd3dce6b7e72b823df9ab905b",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-230-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, February 12, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 7, the advance figure for seasonally adjusted initial claims was 304,000, an increase of \n25,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 278,000 to \n279,000. The 4-week moving average was 289,750, a decrease of 3,250 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 292,750 to 293,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending January 31, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending January 31 was 2,354,000, a decrease of 51,000 from the previous week's \nrevised level. The previous week's level was revised up 5,000 from 2,400,000 to 2,405,000. The 4-week moving average \nwas 2,404,000, a decrease of 18,500 from the previous week's revised average. The previous week's average was revised \nup by 1,250 from 2,421,250 to 2,422,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

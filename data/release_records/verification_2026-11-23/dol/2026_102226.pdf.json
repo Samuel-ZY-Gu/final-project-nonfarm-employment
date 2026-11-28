@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2026/102226.pdf",
+  "filename": "dol/2026_102226.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:20.488882+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2026/102226.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 548860,
+  "response_sha256": "6bc739a9ccf4035720b6f09b6108c9800bb3d35bedb358938eaefa009ab974f8",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov  \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL  \n8:30 A.M. (Eastern) Thursday, October 22, 2026   \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 17, the advance figure for seasonally adjusted initial claims  was 194,000, a decrease of \n6,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 199,000 to \n200,000. The 4 -week moving average was 197,750, a decrease of 1,000 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 198,500 to 198,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.1 percent for the week ending October 10, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending October 10 was 1,728,000, an increase of 25,000 from the previous week's \nrevised level. The previous week's level was revised down by 7,000 from 1,710,000 to 1,703,000. The 4 -week moving \naverage was 1,711,000, an increase of 4,000 f rom the previous week's revised average. The previous week's average was \nrevised down by 1,750 from 1,708,750 to 1,707,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED",
+  "raw_pdf_path": "dol/2026_102226.pdf.pdf"
+}

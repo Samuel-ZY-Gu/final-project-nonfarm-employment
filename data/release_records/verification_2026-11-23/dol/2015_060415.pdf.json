@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/060415.pdf",
+  "filename": "dol/2015_060415.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:44.919972+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/060415.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 494927,
+  "response_sha256": "8cea22743d831d4b2abdc39adbde1b2614eaa5ca476317f42f8b6af007dfa3c3",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 4, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 30, the advance figure for seasonally adjusted initial claims was 276,000, a decrease of \n8,000 from the previous week's revised level. The previous week's level was revised up by 2,000 from 282,000 to \n284,000. The 4-week moving average was 274,750, an increase of 2,750 from the previous week's revised \naverage. The previous week's average was revised up by 500 from 271,500 to 272,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending May 23, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally \nadjusted insured unemployment during the week ending May 23 was 2,196,000, a decrease of 30,000 from the \nprevious week's revised level. This is the lowest level for insured unemployment since November 11, 2000 when \nit was 2,161,000. The previous week's level was revised up 4,000 from 2,222,000 to 2,226,000. The 4-week \nmoving average was 2,214,250, a decrease of 8,250 from the previous week's revised average. This is the lowest \nlevel for this average since November 25, 2000 when it was 2,211,250. The previous week's average was revised \nup by 1,250 from 2,221,250 to 2,222,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

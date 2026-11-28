@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/032416.pdf",
+  "filename": "dol/2016_032416.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:51.623753+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/032416.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 582453,
+  "response_sha256": "5f879bb4b58bfdf65c3cdb8488d6ff70f6dd63454b653622d01bca1d68df1cdb",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 24, 2016  \nNote: This week's release reflects the annual revision to the weekly unemployment claims seasonal \nadjustment factors. The seasonal adjustment factors used for the UI Weekly Claims data from 2011 \nforward, along with the resulting seasonally adjusted values for initial claims and continuing claims, \nhave been revised.  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 19, the advance figure for seasonally adjusted initial claims was 265,000, an increase of 6,000 \nfrom the previous week's revised level. The previous week's level was revised down by 1,000 from 260,000 to 259,000. \nThe 4-week moving average was 259,750, an increase of 250 from the previous week's revised average. The previous \nweek's average was revised down by 250 from 259,750 to 259,500.  \nThere were no special factors impacting this week's initial claims. This marks 55 consecutive weeks of initial claims \nbelow 300,000, the longest streak since 1973.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending March 12, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 12 was 2,179,000, a decrease of 39,000 from the previous week's revised \nlevel. The previous week's level was revised down by 7,000 from 2,225,000 to 2,218,000. The 4-week moving average \nwas 2,206,500, a decrease of 13,500 from the previous week's revised average. The previous week's average was revised \ndown by 8,000 from 2,228,000 to 2,220,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

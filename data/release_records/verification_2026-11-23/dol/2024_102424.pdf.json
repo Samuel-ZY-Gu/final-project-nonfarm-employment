@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2024/102424.pdf",
+  "filename": "dol/2024_102424.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:04.685458+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2024/102424.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 596507,
+  "response_sha256": "d45b9d75c6a2d0c1664639b4525f81134e634cdd08c43fc4da8179c6978b0592",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 24, 2024  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 19, the advance figure for seasonally adjusted initial claims was 227,000, a decrease of \n15,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 241,000 to \n242,000. The 4-week moving average was 238,500, an increase of 2,000 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 236,250 to 236,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending October 12, an \nincrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending October 12 was 1,897,000, an increase of 28,000 from the previous \nweek's revised level. This is the highest level for insured unemployment since November 13, 2021 when it was \n1,974,000. The previous week's level was revised up 2,000 from 1,867,000 to 1,869,000. The 4-week moving average \nwas 1,860,750, an increase of 17,500 from the previous week's revised average. The previous week's average was revised \nup by 500 from 1,842,750 to 1,843,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

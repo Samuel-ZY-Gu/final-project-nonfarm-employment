@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2014/052914.pdf",
+  "filename": "dol/2014_052914.pdf.json",
+  "candidate_url_basis": "ALFRED first-date plus official archive filename convention; verify PDF header before use",
+  "retrieved_at_utc": "2026-11-24T03:12:07.943286+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2014/052914.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 490799,
+  "response_sha256": "d4d91558d1f4ce71e032f07f745dd2db91034dcb8aee0d4802016359b6f76158",
+  "page_count": 7,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://social.dol.gov! \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. \nRelease Number: USDL 14-950-NAT  \nProgram Contacts \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 29, 2014  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 24, the advance figure for seasonally adjusted initial claims was 300,000, a decrease of 27,000 \nfrom the previous week's revised level. The previous week's level was revised up by 1,000 from 326,000 to 327,000. The \n4-week moving average was 311,500, a decrease of 11,250 from the previous week's revised average. This is the lowest \nlevel for this average since August 11, 2007 when it was 311,250. The previous week's average was revised up by 250 \nfrom 322,500 to 322,750.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 2.0 percent for the week ending May 17, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending May 17 was 2,631,000, a decrease of 17,000 from the previous week's revised level. This is the lowest level \nfor insured unemployment since November 17, 2007 when it was 2,609,000. The previous week's level was revised \ndown by 5,000 from 2,653,000 to 2,648,000. The 4-week moving average was 2,655,250, a decrease of 32,500 from the \nprevious week's revised average. This is the lowest level for this average since December 8, 2007 when it was 2,638,500. \nThe previous week's average was revised down by 1,250 from 2,689,000 to 2,687,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

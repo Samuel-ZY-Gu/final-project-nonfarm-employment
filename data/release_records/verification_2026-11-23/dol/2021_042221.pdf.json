@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/042221.pdf",
+  "filename": "dol/2021_042221.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:33.571221+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/042221.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 782263,
+  "response_sha256": "d704541a53da3e6f086e719f8887812b56221331eea3e1f57c33b0b9b87d06eb",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 22, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 17, the advance figure for seasonally adjusted initial claims was 547,000, a decrease of 39,000 \nfrom the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it was \n256,000. The previous week's level was revised up by 10,000 from 576,000 to 586,000. The 4-week moving average was \n651,000, a decrease of 27,750 from the previous week's revised average. This is the lowest level for this average since \nMarch 14, 2020 when it was 225,500. The previous week's average was revised down by 4,250 from 683,000 to 678,750.  \nThe advance seasonally adjusted insured unemployment rate was 2.6 percent for the week ending April 10, a decrease \nof 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending April 10 was 3,674,000, a decrease of 34,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since March 21, 2020 when it was 3,094,000. The previous \nweek's level was revised down by 23,000 from 3,731,000 to 3,708,000. The 4-week moving average was 3,713,000, a \ndecrease of 41,750 from the previous week's revised average. This is the lowest level for this average since March 28, \n2020 when it was 3,611,750. The previous week's average was revised down by 8,250 from 3,763,000 to 3,754,750.  \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

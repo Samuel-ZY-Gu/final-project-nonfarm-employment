@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/112515.pdf",
+  "filename": "dol/2015_112515.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:49.075071+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/112515.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 543232,
+  "response_sha256": "722d8229f9bd7c3006053741a58a6aaac55383ab977c4abd52c3e3a0053d3df1",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Wednesday, November 25, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 21, the advance figure for seasonally adjusted initial claims was 260,000, a decrease of \n12,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 271,000 to \n272,000. The 4-week moving average was 271,000, unchanged from the previous week's revised average. The previous \nweek's average was revised up by 250 from 270,750 to 271,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending November 14, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending November 14 was 2,207,000, an increase of 34,000 from the previous week's \nrevised level. The previous week's level was revised down by 2,000 from 2,175,000 to 2,173,000. The 4-week moving \naverage was 2,181,750, an increase of 15,250 from the previous week's revised average. The previous week's average \nwas revised down by 500 from 2,167,000 to 2,166,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

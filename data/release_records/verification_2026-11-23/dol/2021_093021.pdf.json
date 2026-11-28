@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/093021.pdf",
+  "filename": "dol/2021_093021.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:38.025560+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/093021.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 770598,
+  "response_sha256": "ddb6a924fcc909b0cc0897f5223bdef63ccf98d174984561c05d44dcb9dd0cb9",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 30, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending September 25, the advance figure for seasonally adjusted initial claims was 362,000, an increase of \n11,000 from the previous week's unrevised level of 351,000. The 4-week moving average was 340,000, an increase of \n4,250 from the previous week's unrevised average of 335,750.  \nThe advance seasonally adjusted insured unemployment rate was 2.0 percent for the week ending September 18, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending September 18 was 2,802,000, a decrease of 18,000 from the previous \nweek's revised level. The previous week's level was revised down by 25,000 from 2,845,000 to 2,820,000. The 4-week \nmoving average was 2,797,250, a decrease of 750 from the previous week's revised average. This is the lowest level for \nthis average since March 21, 2020 when it was 2,071,750. The previous week's average was revised down by 6,000 from \n2,804,000 to 2,798,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

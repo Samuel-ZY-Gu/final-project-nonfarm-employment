@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2023/011223.pdf",
+  "filename": "dol/2023_011223.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:49.243634+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2023/011223.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 702015,
+  "response_sha256": "cbc6f0566639e7cd45767dc244ad99d30b440b008ffafe09856b18fb4adccf4c",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 12, 2023  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending January 7, the advance figure for seasonally adjusted initial claims was 205,000, a decrease of 1,000 \nfrom the previous week's revised level. The previous week's level was revised up by 2,000 from 204,000 to 206,000. The \n4-week moving average was 212,500, a decrease of 1,750 from the previous week's revised average. The previous week's \naverage was revised up by 500 from 213,750 to 214,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.1 percent for the week ending December 31, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending December 31 was 1,634,000, a decrease of 63,000 from the previous \nweek's revised level. The previous week's level was revised up 3,000 from 1,694,000 to 1,697,000. The 4-week moving \naverage was 1,679,500, a decrease of 8,750 from the previous week's revised average. The previous week's average was \nrevised up by 750 from 1,687,500 to 1,688,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

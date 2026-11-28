@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/102016.pdf",
+  "filename": "dol/2016_102016.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:56.185107+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/102016.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 309631,
+  "response_sha256": "a27b198d7f928753996ca155a700fa19d0e575613177939c318aa69207acaa6f",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 20, 2016  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending October 15, the advance figure for seasonally adjusted initial claims was 260,000, an increase of 13,000 from \nthe previous week's revised level. The previous week's level was revised up by 1,000 from 246,000 to 247,000. The 4-week moving \naverage was 251,750, an increase of 2,250 from the previous week's revised average. The previous week's average was revised up \nby 250 from 249,250 to 249,500.  \nThere were no special factors impacting this week's initial claims. This marks 85 consecutive weeks of initial claims below \n300,000, the longest streak since 1970.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending October 8, unchanged from the \npr\nevious week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the week ending \nOctober 8 was 2,057,000, an increase of 7,000 from the previous week's revised level. The previous week's level was revised up \n4,000 from 2,046,000 to 2,050,000. The 4-week moving average was 2,058,250, a decrease of 12,750 from the previous week's \nrevised average. This is the lowest level for this average since July 8, 2000 when it was 2,056,250. The previous week's average \nwas revised up by 1,000 from 2,070,000 to 2,071,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

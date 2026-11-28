@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/100616.pdf",
+  "filename": "dol/2016_100616.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:55.900898+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/100616.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 340433,
+  "response_sha256": "ba4a710bfc346db0c86b581b648caccc89b35680c0129db3b9992e5548371ac7",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 6, 2016  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 1, the advance figure for seasonally adjusted initial claims was 249,000, a decrease of 5,000 from the \nprevious week's unrevised level of 254,000. The 4-week moving average was 253,500, a decrease of 2,500 from the previous \nweek's unrevised average of 256,000. This is the lowest level for this average since December 8, 1973 when it was 252,250.  \nThere were no special factors impacting this week's initial claims. This marks 83 consecutive weeks of initial claims below \n300,000, the longest streak since 1970.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending September 24, unchanged from \nthe previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the week ending \nSeptember 24 was 2,058,000, a decrease of 6,000 from the previous week's revised level. This is the lowest level for insured \nunemployment since July 1, 2000 when it was 2,052,000. The previous week's level was revised up 2,000 from 2,062,000 to \n2,064,000. The 4-week moving average was 2,094,750, a decrease of 21,000 from the previous week's revised average. This is the \nlowest level for this average since August 12, 2000 when it was 2,090,000. The previous week's average was revised up by 500 \nfrom 2,115,250 to 2,115,750. \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

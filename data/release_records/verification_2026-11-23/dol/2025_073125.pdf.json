@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2025/073125.pdf",
+  "filename": "dol/2025_073125.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:11.177830+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2025/073125.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 523055,
+  "response_sha256": "a140889fcc365603a8e88832ac0aca9a071daffad2e1e45ad221c5781590379d",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov  \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL  \n8:30 A.M. (Eastern) Thursday, July 31, 2025   \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending July 26, the advance figure for seasonally adjusted initial claims  was 218,000, an increase of 1,000 \nfrom the previous week's unrevised level of 217,000. The 4 -week moving average was 221,000, a decrease of 3,500 from \nthe previous week's unrevised average of 224,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending July 19, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending July 19 was 1,946,000, unchanged from the previous week's revised level. The previous week's level was \nrevised down by 9,000 from 1,955,000 to 1,946,000. The 4 -week moving average was 1,949,250, a decrease of 2,500 \nfrom the previous  week's revised average. The previous w eek's average was revised down by 2,250 from 1,954,000 to \n1,951,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,3 @@
+﻿target_month,version_type,published_date,published_datetime_et,change_thousands,current_level,previous_level_same_vintage,canonical_backtest_target,source_url,verification_status,notes
+2020-04,FIRST_RELEASE,2020-05-08,2020-05-08T08:30:00-04:00,-20500,131072,151572,True,https://www.bls.gov/news.release/archives/empsit_05082020.htm,VERIFIED,Original ALFRED May 8 vintage. Correction notice confirms subsequent change of -37 thousand.
+2020-04,OFFICIAL_CORRECTION,2020-05-11,,-20537,131045,151582,False,https://www.bls.gov/news.release/archives/empsit_05082020.htm,PARTIAL,Correction date and values verified; exact intraday correction time not published in retained evidence. ALFRED export did not capture a May 11 vintage; preserve this separate official correction record.

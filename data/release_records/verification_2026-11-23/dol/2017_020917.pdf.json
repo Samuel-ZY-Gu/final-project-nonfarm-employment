@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/020917.pdf",
+  "filename": "dol/2017_020917.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:58.504112+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/020917.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 314667,
+  "response_sha256": "9aa21fa79d200c567ecd683d4cb4d344a2f3cf978144120b37b89f47b96845b6",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, February 9, 2017  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 4, the advance figure for seasonally adjusted initial claims was 234,000, a decrease of 12,000 from \nthe previous week's unrevised level of 246,000. The 4-week moving average was 244,250, a decrease of 3,750 from the previous \nweek's unrevised average of 248,000. This is the lowest level for this average since November 3, 1973 when it was 244,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending January 28, unchanged from \nthe previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the week ending \nJanuary 28 was 2,078,000, an increase of 15,000 from the previous week's revised level. The previous week's level was revised \ndown by 1,000 from 2,064,000 to 2,063,000. The 4-week moving average was 2,075,750, a decrease of 3,750 from the previous \nweek's revised average. The previous week's average was revised down by 250 from 2,079,750 to 2,079,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

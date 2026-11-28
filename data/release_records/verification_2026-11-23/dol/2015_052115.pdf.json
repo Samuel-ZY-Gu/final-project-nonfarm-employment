@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/052115.pdf",
+  "filename": "dol/2015_052115.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:44.612195+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/052115.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 495415,
+  "response_sha256": "f37920ff8f73682b200b878eaf89b61402e232e9ca5f3124e0784299cb8d7cc1",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 21, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 16, the advance figure for seasonally adjusted initial claims was 274,000, an increase of 10,000 \nfrom the previous week's unrevised level of 264,000. The 4-week moving average was 266,250, a decrease of 5,500 from \nthe previous week's unrevised average of 271,750. This is the lowest level for this average since April 15, 2000 when it \nwas 266,250.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending May 9, a decrease of \n0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending May 9 was 2,211,000, a decrease of 12,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since November 11, 2000 when it was 2,161,000. The previous \nweek's level was revised down by 6,000 from 2,229,000 to 2,223,000. The 4-week moving average was 2,229,750, a \ndecrease of 29,000 from the previous week's revised average. This is the lowest level for this average since November \n25, 2000 when it was 2,211,250. The previous week's average was revised down by 1,500 from 2,260,250 to 2,258,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

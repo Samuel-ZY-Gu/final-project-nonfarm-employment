@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/032819.pdf",
+  "filename": "dol/2019_032819.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:15.694178+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/032819.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 519411,
+  "response_sha256": "98bc99827e1738e5dce4b1bc3ef5e1f4f53ac2ae72ab8999856312e0f23b3d8d",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 28, 2019  \nNote: This week's release reflects the annual revision to the weekly unemployment claims seasonal adjustment factors. The \nseasonal adjustment factors used for the UI Weekly Claims data from 201 4 forward, along with the resulting seasonally \nadjusted values for initial claims and continuing claims, have been revised . \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 23, the advance figure for seasonally adjusted initial claims was 211,000, a decrease of 5,000 \nfrom the previous week's revised level. The previous week's level was revised down by 5,000 from 221,000 to 216,000. \nThe 4-week moving average was 217,250, a decrease of 3,250 from the previous week's revised average. The previous \nweek's average was revised down by 4,500 from 225,000 to 220,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending March 16, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 16 was 1,756,000, an increase of 13,000 from the previous week's \nrevised level. The previous week's level was revised down by 7,000 from 1,750,000 to 1,743,000. The 4-week moving \naverage was 1,751,250, a decrease of 4,250 from the previous week's revised average. The previous week's average was \nrevised down by 17,000 from 1,772,500 to 1,755,500. \n \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

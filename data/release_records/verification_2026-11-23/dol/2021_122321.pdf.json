@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/122321.pdf",
+  "filename": "dol/2021_122321.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:40.187045+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/122321.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 760001,
+  "response_sha256": "3c56bec16deec5b56c14fe5831ec136e934644a4e8e2654e5fd5a8cc7d107cf7",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, December 23, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending December 18, the advance figure for seasonally adjusted initial claims was 205,000, unchanged from \nthe previous week's revised level. The previous week's level was revised down by 1,000 from 206,000 to 205,000. The 4-\nweek moving average was 206,250, an increase of 2,750 from the previous week's revised average. The previous week's \naverage was revised down by 250 from 203,750 to 203,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending December 11, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending December 11 was 1,859,000, a decrease of 8,000 from the previous week's \nrevised level. This is the lowest level for insured unemployment since March 14, 2020 when it was 1,770,000. The \nprevious week's level was revised up 22,000 from 1,845,000 to 1,867,000. The 4-week moving average was 1,919,750, a \ndecrease of 49,000 from the previous week's revised average. This is the lowest level for this average since March 14, \n2020 when it was 1,730,750. The previous week's average was revised up by 5,500 from 1,963,250 to 1,968,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

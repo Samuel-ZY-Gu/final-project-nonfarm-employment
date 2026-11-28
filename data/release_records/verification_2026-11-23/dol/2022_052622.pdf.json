@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/052622.pdf",
+  "filename": "dol/2022_052622.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:43.985038+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/052622.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 649447,
+  "response_sha256": "a2305d02ec94436844b5ddd4f44a3aa90ab6383e14c30755d457a81300dbef1f",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 26, 2022  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 21, the advance figure for seasonally adjusted initial claims was 210,000, a decrease of 8,000 \nfrom the previous week's unrevised level of 218,000. The 4-week moving average was 206,750, an increase of 7,250 \nfrom the previous week's unrevised average of 199,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.0 percent for the week ending May 14, an increase \nof 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending May 14 was 1,346,000, an increase of 31,000 from the previous week's revised \nlevel. The previous week's level was revised down by 2,000 from 1,317,000 to 1,315,000. The 4-week moving average \nwas 1,347,500, a decrease of 14,250 from the previous week's revised average. This is the lowest level for this average \nsince January 17, 1970 when it was 1,340,000. The previous week's average was revised down by 500 from 1,362,250 to \n1,361,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2024/121224.pdf",
+  "filename": "dol/2024_121224.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:05.724696+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2024/121224.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 630698,
+  "response_sha256": "8aea4cb57922db3a4bda2da0e2e5ab8a400c97e18ed748f36b9a70583f760c72",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov  \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL  \n8:30 A.M. (Eastern) Thursday, December 12, 2024   \n \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending December 7, the advance figure for seasonally adjusted initial claims  was 242,000, an increase of \n17,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 224,000 to \n225,000. The 4-week moving average was 224,250, an increase of 5,750 from the previous week's revised average. The  \nprevious week's average was revised up by 250 from 218,250 to 218,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending November 30, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending November 30 was 1,886,000, an increase of 15,000 from the previous week's \nunrevised level of 1,871,000. The 4 -week moving average was 1,888,000, an increase of 3,500 from the previous week's \nrevised average. This is the highest leve l for this average since November 2 7, 2021 when it was 1,928,000. The previous \nweek's average was revised up by 250 from 1,884,250 to 1,884,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2025/120425.pdf",
+  "filename": "dol/2025_120425.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:12.862636+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2025/120425.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 670061,
+  "response_sha256": "d82905cd083f390f0cefaba8a8857bda0dc85851b1831f5653428b3ab7455235",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, December 4, 2025  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 29, the advance figure for seasonally adjusted initial claims was 191,000, a decrease of \n27,000 from the previous week's revised level. This is the lowest level for initial claims since September 24, 2022 when \nit was 189,000. The previous week's level was revised up by 2,000 from 216,000 to 218,000. The 4-week moving \naverage was 214,750, a decrease of 9,500 from the previous week's revised average. The previous week's average was \nrevised up by 500 from 223,750 to 224,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending November 22, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending November 22 was 1,939,000, a decrease of 4,000 from the previous week's \nrevised level. The previous week's level was revised down by 17,000 from 1,960,000 to 1,943,000. The 4-week moving \naverage was 1,945,250, a decrease of 6,250 from the previous week's revised average. The previous week's average was \nrevised down by 4,250 from 1,955,750 to 1,951,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

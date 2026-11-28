@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2024/032124.pdf",
+  "filename": "dol/2024_032124.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:59.333035+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2024/032124.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 655583,
+  "response_sha256": "5d31986be03c38d1a615b1d2f73cd370f7fff7fc66b9de6098855fa72a75640d",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 21, 2024  \n \n \n \nNote: Due to a technical issue, revised version of the updated seasonal adjustment factor files reflecting the new factors \nthrough March 2025 are available this week. Please see the links to the revised seasonal adjustment factors at the end of \nthis news release. The technical issue impacted only the seasonal adjustment factors for weeks after July 27, 2024 and \nbeyond and had no impact on last week’s published claims data. \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 16, the advance figure for seasonally adjusted initial claims was 210,000, a decrease of 2,000 \nfrom the previous week's revised level. The previous week's level was revised up by 3,000 from 209,000 to 212,000. The \n4-week moving average was 211,250, an increase of 2,500 from the previous week's revised average. The previous \nweek's average was revised up by 750 from 208,000 to 208,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending March 9, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending March 9 was 1,807,000, an increase of 4,000 from the previous week's revised level. The previous week's \nlevel was revised down by 8,000 from 1,811,000 to 1,803,000. The 4-week moving average was 1,802,250, an increase \nof 5,000 from the previous week's revised average. The previous week's average was revised down by 2,000 from \n1,799,250 to 1,797,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

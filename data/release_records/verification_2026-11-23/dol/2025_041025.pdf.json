@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2025/041025.pdf",
+  "filename": "dol/2025_041025.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:08.586118+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2025/041025.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 601542,
+  "response_sha256": "c04aa493464c4dbcb0d7e88287380ba753097b68797398b9e4ca6922ee7624f6",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 10, 2025  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 5, the advance figure for seasonally adjusted initial claims was 223,000, an increase of 4,000 \nfrom the previous week's unrevised level of 219,000. The 4-week moving average was 223,000, unchanged from the \nprevious week's unrevised average of 223,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending March 29, \nunchanged from the previous week's revised rate. The previous week's rate was revised down by 0.1 from 1.3 to 1.2 \npercent. The advance number for seasonally adjusted insured unemployment during the week ending March 29 was \n1,850,000, a decrease of 43,000 from the previous week's revised level. The previous week's level was revised down by \n10,000 from 1,903,000 to 1,893,000. The 4-week moving average was 1,867,750, a decrease of 250 from the previous \nweek's revised average. The previous week's average was revised down by 2,500 from 1,870,500 to 1,868,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

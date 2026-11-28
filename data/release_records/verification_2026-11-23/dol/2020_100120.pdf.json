@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/100120.pdf",
+  "filename": "dol/2020_100120.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:28.399084+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/100120.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 901086,
+  "response_sha256": "1039d2d5f4a5c77a15fa775304c6b65d2acad923f5d3d7dbc095f6cf81ccfd78",
+  "page_count": 13,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 1, 2020  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending September 26, the advance figure for seasonally adjusted initial claims was 837,000, a decrease of \n36,000 from the previous week's revised level. The previous week's level was revised up by 3,000 from 870,000 to \n873,000. The 4-week moving average was 867,250, a decrease of 11,750 from the previous week's revised average. The \nprevious week's average was revised up by 750 from 878,250 to 879,000.  \nThe advance seasonally adjusted insured unemployment rate was 8.1 percent for the week ending September 19, a \ndecrease of 0.6 percentage point from the previous week's revised rate. The previous week's rate was revised up by 0.1 \nfrom 8.6 to 8.7 percent. The advance number for seasonally adjusted insured unemployment during the week ending \nSeptember 19 was 11,767,000, a decrease of 980,000 from the previous week's revised level. The previous week's level \nwas revised up 167,000 from 12,580,000 to 12,747,000. The 4-week moving average was 12,701,250, a decrease of \n381,250 from the previous week's revised average. The previous week's average was revised up by 41,750 from \n13,040,750 to 13,082,500.  \nTECHNICAL NOTE: In response to recommendations resulting from an internal review of state operations, the state of \nCalifornia has announced a two week pause in its processing of initial claims for unemployment insurance benefits. The \nstate will use this time to reduce its claims processing backlog and implement fraud prevention technology. Recognizing \nthat the pause will likely result in significant week to week swings in initial claims for California and the nation unrelated \nto any changes in economic conditions, California’s initial claims published in the UI Claims News Release will reflect the \nlevel reported during the last week prior to the pause. Upon completion of the pause and the post-pause processing, the \nstate will submit revised reports to reflect claims in the week during which they were filed.  \n \nFor additional information on California’s efforts: \nhttps://www.edd.ca.gov/About_EDD/pdf/news-20-49.pdf \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

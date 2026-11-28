@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/082020.pdf",
+  "filename": "dol/2020_082020.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:27.506210+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/082020.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 335664,
+  "response_sha256": "a930b1508a5a33d59565e3f421766a07633e071588e6778a49476371edbf2604",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, August 20, 2020  \nCOVID-19 Impact \nThe COVID-19 virus continues to impact the number of initial claims and insured unemployment. This report includes \ninformation on claimants filing Pandemic Unemployment Assistance and Pandemic Emergency Unemployment \nCompensation claims. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending August 15, the advance figure for seasonally adjusted initial claims was 1,106,000, an increase of \n135,000 from the previous week's revised level. The previous week's level was revised up by 8,000 from 963,000 to \n971,000. The 4-week moving average was 1,175,750, a decrease of 79,000 from the previous week's revised average. \nThe previous week's average was revised up by 2,000 from 1,252,750 to 1,254,750.  \nThe advance seasonally adjusted insured unemployment rate was 10.2 percent for the week ending August 8, a \ndecrease of 0.4 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending August 8 was 14,844,000, a decrease of 636,000 from the previous \nweek's revised level. The previous week's level was revised down by 6,000 from 15,486,000 to 15,480,000. The 4-week \nmoving average was 15,841,250, a decrease of 326,750 from the previous week's revised average. The previous week's \naverage was revised down by 1,500 from 16,169,500 to 16,168,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

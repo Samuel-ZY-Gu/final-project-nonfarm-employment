@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/070319.pdf",
+  "filename": "dol/2019_070319.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:17.844718+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/070319.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 513192,
+  "response_sha256": "84ef2346d3ed7a13416d781d18201e4b8b1bdde4d54d78c93ab9a11a96a35656",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Wednesday, July 3, 2019  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 29, the advance figure for seasonally adjusted initial claims was 221,000, a decrease of 8,000 \nfrom the previous week's revised level. The previous week's level was revised up by 2,000 from 227,000 to 229,000. The \n4-week moving average was 222,250, an increase of 500 from the previous week's revised average. The previous week's \naverage was revised up by 500 from 221,250 to 221,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending June 22, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending June 22 was 1,686,000, a decrease of 8,000 from the previous week's revised level. The previous week's \nlevel was revised up 6,000 from 1,688,000 to 1,694,000. The 4-week moving average was 1,686,500, a decrease of 1,750 \nfrom the previous week's revised average. The previous week's average was revised up by 1,500 from 1,686,750 to \n1,688,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED",
+  "raw_pdf_path": "dol/2019_070319.pdf.pdf"
+}

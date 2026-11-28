@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/061418.pdf",
+  "filename": "dol/2018_061418.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:09.084567+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/061418.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 446866,
+  "response_sha256": "9aeb032f88181ee6499cfdd8dbb546b4674f76d142ecfb06697915c91ca24ba9",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, June 14, 2018  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 9, the advance figure for seasonally adjusted initial claims was 218,000, a decrease of 4,000 \nfrom the previous week's unrevised level of 222,000. The 4-week moving average was 224,250, a decrease of 1,250 from \nthe previous week's unrevised average of 225,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending June 2, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending June 2 was 1,697,000, a decrease of 49,000 from the previous week's revised level. This is the lowest level \nfor insured unemployment since December 1, 1973 when it was 1,692,000. The previous week's level was revised up \n5,000 from 1,741,000 to 1,746,000. The 4-week moving average was 1,726,250, a decrease of 3,750 from the previous \nweek's revised average. This is the lowest level for this average since December 8, 1973 when it was 1,715,500. The \nprevious week's average was revised up by 1,250 from 1,728,750 to 1,730,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

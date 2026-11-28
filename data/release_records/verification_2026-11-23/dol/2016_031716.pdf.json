@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/031716.pdf",
+  "filename": "dol/2016_031716.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:51.623404+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/031716.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 585301,
+  "response_sha256": "e8b51d8a7422b62b4f3e3b71418c547f675930a674cf9ec28cba853e0583e7d1",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 17, 2016  \nNote: Calendar Year (CY) 2016 Seasonal Factors and revised seasonal factors and historical series for CY 2011 -2015 for both \ninitial claims and continued claims will be made available March 24, 2016, with the release of the Unemployment Insurance \n(UI) Weekly Claims News Release. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 12, the advance figure for seasonally adjusted initial claims was 265,000, an increase of 7,000 \nfrom the previous week's revised level. The previous week's level was revised down by 1,000 from 259,000 to 258,000. \nThe 4-week moving average was 268,000, an increase of 750 from the previous week's revised average. The previous \nweek's average was revised down by 250 from 267,500 to 267,250.  \nThere were no special factors impacting this week's initial claims. This marks 54 consecutive weeks of initial claims \nbelow 300,000, the longest streak since 1973. \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending March 5, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending March 5 was 2,235,000, an increase of 8,000 from the previous week's revised level. The previous week's \nlevel was revised up 2,000 from 2,225,000 to 2,227,000. The 4-week moving average was 2,243,250, a decrease of 9,250 \nfrom the previous week's revised average. The previous week's average was revised up by 500 from 2,252,000 to \n2,252,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

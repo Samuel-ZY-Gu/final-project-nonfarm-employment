@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/101421.pdf",
+  "filename": "dol/2021_101421.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:38.418432+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/101421.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 1072506,
+  "response_sha256": "e974183fead3e29288f0d93a8ffbc1aa1c8e88bc16670e2910f8885c4db397bc",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 14, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 9, the advance figure for seasonally adjusted initial claims was 293,000, a decrease of \n36,000 from the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it \nwas 256,000. The previous week's level was revised up by 3,000 from 326,000 to 329,000. The 4-week moving average \nwas 334,250, a decrease of 10,500 from the previous week's revised average. This is the lowest level for this average \nsince March 14, 2020 when it was 225,500. The previous week's average was revised up by 750 from 344,000 to \n344,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.9 percent for the week ending October 2, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending October 2 was 2,593,000, a decrease of 134,000 from the previous \nweek's revised level. This is the lowest level for insured unemployment since March 14, 2020 when it was 1,770,000. \nThe previous week's level was revised up 13,000 from 2,714,000 to 2,727,000. The 4-week moving average was \n2,737,750, a decrease of 30,500 from the previous week's revised average. This is the lowest level for this average since \nMarch 21, 2020 when it was 2,071,750. The previous week's average was revised up by 3,250 from 2,765,000 to \n2,768,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

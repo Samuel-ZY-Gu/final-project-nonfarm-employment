@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/100721.pdf",
+  "filename": "dol/2021_100721.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:38.025851+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/100721.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 770179,
+  "response_sha256": "f76562c806ccc7dae33012fb2221e73ed582702ba7f1c4f79d056816691bc05c",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 7, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 2, the advance figure for seasonally adjusted initial claims was 326,000, a decrease of \n38,000 from the previous week's revised level. The previous week's level was revised up by 2,000 from 362,000 to \n364,000. The 4-week moving average was 344,000, an increase of 3,500 from the previous week's revised average. The \nprevious week's average was revised up by 500 from 340,000 to 340,500.  \nThe advance seasonally adjusted insured unemployment rate was 2.0 percent for the week ending September 25, a \ndecrease of 0.1 percentage point from the previous week's revised rate. The previous week's rate was revised up by 0.1 \nfrom 2.0 to 2.1 percent. The advance number for seasonally adjusted insured unemployment during the week ending \nSeptember 25 was 2,714,000, a decrease of 97,000 from the previous week's revised level. This is the lowest level for \ninsured unemployment since March 14, 2020 when it was 1,770,000. The previous week's level was revised up 9,000 \nfrom 2,802,000 to 2,811,000. The 4-week moving average was 2,765,000, a decrease of 34,500 from the previous week's \nrevised average. This is the lowest level for this average since March 21, 2020 when it was 2,071,750. The previous \nweek's average was revised up by 2,250 from 2,797,250 to 2,799,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

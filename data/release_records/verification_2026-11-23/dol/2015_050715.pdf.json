@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/050715.pdf",
+  "filename": "dol/2015_050715.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:44.290617+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/050715.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 496604,
+  "response_sha256": "60b7d1dc369e49b98e86edac8f0b96b6e31fef210a3f150a5d6763d1df10b145",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 7, 2015  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 2, the advance figure for seasonally adjusted initial claims was 265,000, an increase of \n3,000 from the previous week's unrevised level of 262,000. The 4-week moving average was 279,500, a decrease \nof 4,250 from the previous week's unrevised average of 283,750. This is the lowest level for this average since \nMay 6, 2000 when it was 279,250.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.7 percent for the week ending April 25, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending April 25 was 2,228,000, a decrease of 28,000 from the previous week's \nrevised level. This is the lowest level for insured unemployment since November 11, 2000 when it was 2,161,000. \nThe previous week's level was revised up 3,000 from 2,253,000 to 2,256,000. The 4-week moving average was \n2,271,500, a decrease of 20,000 from the previous week's revised average. This is the lowest level for this average \nsince December 9, 2000 when it was 2,266,500. The previous week's average was revised up by 750 from \n2,290,750 to 2,291,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

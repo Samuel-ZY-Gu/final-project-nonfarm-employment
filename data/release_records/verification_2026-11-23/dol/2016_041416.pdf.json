@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/041416.pdf",
+  "filename": "dol/2016_041416.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:52.295170+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/041416.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 529944,
+  "response_sha256": "5388e94efe1311a659f1d008d073cf7c3585c5e52e726aa7cd59414cd87d299a",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 14, 2016  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 9, the advance figure for seasonally adjusted initial claims was 253,000, a decrease of 13,000 \nfrom the previous week's revised level. The previous week's level was revised down by 1,000 from 267,000 to 266,000. \nThe 4-week moving average was 265,000, a decrease of 1,500 from the previous week's revised average. The previous \nweek's average was revised down by 250 from 266,750 to 266,500.  \nThere were no special factors impacting this week's initial claims. This marks 58 consecutive weeks of initial claims \nbelow 300,000, the longest streak since 1973.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending April 2, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 2 was 2,171,000, a decrease of 18,000 from the previous week's revised level. The previous week's \nlevel was revised down by 2,000 from 2,191,000 to 2,189,000. The 4-week moving average was 2,178,000, a decrease of \n10,250 from the previous week's revised average. This is the lowest level for this average since November 18, 2000 when \nit was 2,169,000. The previous week's average was revised down by 500 from 2,188,750 to 2,188,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/021121.pdf",
+  "filename": "dol/2021_021121.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:31.740465+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/021121.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 609196,
+  "response_sha256": "e0f2557142309301152d74c850ee705f9c1e5ebb6aa36ad91cd82604baa8567d",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, February 11, 2021  \n \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 6, the advance figure for seasonally adjusted initial claims was 793,000, a decrease of \n19,000 from the previous week's revised level. The previous week's level was revised up by 33,000 from 779,000 to \n812,000. The 4-week moving average was 823,000, a decrease of 33,500 from the previous week's revised average. The \nprevious week's average was revised up by 8,250 from 848,250 to 856,500.  \nThe advance seasonally adjusted insured unemployment rate was 3.2 percent for the week ending January 30, a \ndecrease of 0.1 percentage point from the previous week's revised rate. The previous week's rate was revised up by 0.1 \nfrom 3.2 to 3.3 percent. The advance number for seasonally adjusted insured unemployment during the week ending \nJanuary 30 was 4,545,000, a decrease of 145,000 from the previous week's revised level. The previous week's level was \nrevised up 98,000 from 4,592,000 to 4,690,000. The 4-week moving average was 4,748,750, a decrease of 157,500 from \nthe previous week's revised average. The previous week's average was revised up by 24,500 from 4,881,750 to \n4,906,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

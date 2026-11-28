@@ -1,0 +1,6 @@
+﻿series_id,observation_date,value,vintage_start_date,vintage_end_date,available_datetime_et,availability_basis,cutoff_datetime_et,intraday_eligibility,source_url,verification_status,role
+PAYEMS,2026-10-01,159293,2026-11-06,,2026-11-06T08:30:00-05:00,OFFICIAL_HEADER,2026-11-06T09:00:00-05:00,VERIFIED_AVAILABLE,https://www.bls.gov/news.release/archives/empsit_11062026.pdf,VERIFIED,latest_published_observation
+UNRATE,2026-10-01,4.1,2026-11-06,,2026-11-06T08:30:00-05:00,OFFICIAL_HEADER,2026-11-06T09:00:00-05:00,VERIFIED_AVAILABLE,https://www.bls.gov/news.release/archives/empsit_11062026.pdf,VERIFIED,latest_published_observation
+ICSA,2026-10-31,189000,2026-11-05,2026-11-11,2026-11-05T08:30:00-05:00,OFFICIAL_HEADER,2026-11-06T09:00:00-05:00,VERIFIED_AVAILABLE,https://oui.doleta.gov/press/2026/110526.pdf,VERIFIED,latest_published_observation
+ICSA,2026-10-17,195000,2026-10-29,,2026-10-29T08:30:00-04:00,OFFICIAL_HEADER,2026-11-06T09:00:00-05:00,VERIFIED_AVAILABLE,https://oui.doleta.gov/press/2026/102926.pdf,VERIFIED,October reference week containing the 12th
+CPIAUCNS,2026-09-01,336.940,2026-10-14,,2026-10-14T08:30:00-04:00,OFFICIAL_HEADER,2026-11-06T09:00:00-05:00,VERIFIED_AVAILABLE,https://www.bls.gov/news.release/archives/cpi_10142026.pdf,VERIFIED,latest_published_observation

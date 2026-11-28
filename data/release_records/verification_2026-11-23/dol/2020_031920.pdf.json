@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/031920.pdf",
+  "filename": "dol/2020_031920.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:23.804576+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/031920.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 270198,
+  "response_sha256": "bb9071388f1160c06a48371fb9626ca8ced7eeeb06549ffd6f89b33e894089cb",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 19, 2020  \nNote: This week's release reflects the annual revision to the weekly unemployment claims seasonal adjustment factors. The \nseasonal adjustment factors used for the UI Weekly Claims data from 2015 forward, alon g with the resulting seasonally \nadjusted values for initial claims and continuing claims, have been revised. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nDuring the week ending March 14, the increase in initial claims are clearly attributable to impacts from the COVID -19 virus. A \nnumber of states specifically cited COVID-19 related layoffs, while many states reported increased layoffs in service related \nindustries broadly and in the accommodation and food services industries specifically, as well as in the transportation and \nwarehousing industry, whether COVID-19 was identified directly or not. \nSEASONALLY ADJUSTED DATA \nIn the week ending March 14, the advance figure for seasonally adjusted initial claims was 281,000, an increase of \n70,000 from the previous week's unrevised level of 211,000. This is the highest level for initial claims since September 2, \n2017 when it was 299,000. The 4-week moving average was 232,250, an increase of 16,500 from the previous week's \nrevised average. This is the highest level for this average since January 27, 2018 when it was 234,500. The previous \nweek's average was revised up by 1,750 from 214,000 to 215,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending March 7, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during \nthe week ending March 7 was 1,701,000, an increase of 2,000 from the previous week's revised level. The previous \nweek's level was revised down by 23,000 from 1,722,000 to 1,699,000. The 4-week moving average was 1,703,250, a \ndecrease of 7,000 from the previous week's revised average. The previous week's average was revised down by 17,250 \nfrom 1,727,500 to 1,710,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

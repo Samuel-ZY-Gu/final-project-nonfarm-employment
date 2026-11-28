@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2024/112124.pdf",
+  "filename": "dol/2024_112124.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:05.407269+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2024/112124.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 326130,
+  "response_sha256": "b9735f724b20cd102f45872acfaabd7cebda3b3426994175ab39b53e53ca85dd",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 21, 2024  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 16, the advance figure for seasonally adjusted initial claims was 213,000, a decrease of \n6,000 from the previous week's revised level. The previous week's level was revised up by 2,000 from 217,000 to \n219,000. The 4-week moving average was 217,750, a decrease of 3,750 from the previous week's revised average. The \nprevious week's average was revised up by 500 from 221,000 to 221,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending November 9, an \nincrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending November 9 was 1,908,000, an increase of 36,000 from the previous \nweek's revised level. This is the highest level for insured unemployment since November 13, 2021 when it was \n1,974,000. The previous week's level was revised down by 1,000 from 1,873,000 to 1,872,000. The 4-week moving \naverage was 1,879,250, an increase of 5,000 from the previous week's revised average. This is the highest level for this \naverage since November 27, 2021 when it was 1,928,000. The previous week's average was revised down by 250 from \n1,874,500 to 1,874,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

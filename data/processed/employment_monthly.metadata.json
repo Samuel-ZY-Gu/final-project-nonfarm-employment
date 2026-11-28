@@ -1,0 +1,31 @@
+{
+  "dataset_role": "descriptive_snapshot",
+  "created_at_utc": "2026-11-24T07:59:07.733864+00:00",
+  "observation_start": "2013-01-01",
+  "observation_end": "2026-10-01",
+  "rows": 166,
+  "employment_series": 12,
+  "units": "Thousands of Persons",
+  "seasonal_adjustment": "Seasonally Adjusted",
+  "source_directory": "data/origanal",
+  "source_files": {
+    "PAYEMS": "cafc24a5d9d4b1993a166f26683fa9242bdcab2aa07979353b6f645049f368fb",
+    "USMINE": "f43e23b63b8a3728fa86f3f97668ce72016463c3d0e7116283c2de3fb9078daf",
+    "USCONS": "ecc1b0a828b007fb3e133ee3a10ac38f01d633feff763c3fdeae26f1b90130ff",
+    "MANEMP": "5285152fdc5841863725b326b3fb6f6c949a05555801a5922fed07423721991d",
+    "USTPU": "2d83c57498175bd39fbc52988fd359d53c0bf4988be482187323f4eb60297c24",
+    "USINFO": "0cffbb0ae81ca433e4c32a5085c29849857137a27aceca9bc2574b6f8ff99e90",
+    "USFIRE": "10fda8eff63a9bfe20753197fc5c7e8de6b63ade9dc7c76aa5ebb0ed62a0df53",
+    "USPBS": "19c5a6b14744ca8805aca9636ec152dac2cf44514fa615f37222dad59bf0cb1b",
+    "USEHS": "01117ccb44c954839efec26de83847364f2c3aeb774848262d27499d52c18b74",
+    "USLAH": "c472e7072565e51c7f4f9f79dc6cfea0d1a37eef050b8ef80579bbac1a05c0fc",
+    "USSERV": "115739bd80b69ccf56e7675727f11bbe9be5a1698fbb7c9c0310429476c55cd6",
+    "USGOVT": "08e4a8f15fb796ec349c2d100b904c84f8f4ecc50a2b20b841c903c45b73501c"
+  },
+  "metadata_source_sha256": "f8705a38ba593429e90d905e8ac1f560036d914234f323b0e346f5c24b4530e7",
+  "output_sha256": "f081acad89510e478f74098439ac0a009d0a0ee0bd110cac8e52ac21bce9695d",
+  "max_sector_difference_thousands": 0.0,
+  "pandas_version": "2.3.3",
+  "numpy_version": "2.0.2",
+  "notes": "Revised snapshots; not historical forecasting or FOMC predictors."
+}

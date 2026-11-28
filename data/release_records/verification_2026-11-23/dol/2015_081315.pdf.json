@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/081315.pdf",
+  "filename": "dol/2015_081315.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:46.523521+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/081315.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 512659,
+  "response_sha256": "17751c6647151c34364c5b8ce2b2ac688b5d7db25c7a4d1e0707cfa53948e689",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, August 13, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending August 8, the advance figure for seasonally adjusted initial claims was 274,000, an increase of 5,000 \nfrom the previous week's revised level. The previous week's level was revised down by 1,000 from 270,000 to 269,000. \nThe 4-week moving average was 266,250, a decrease of 1,750 from the previous week's revised average. This is the \nlowest level for this average since April 15, 2000 when it was 266,250. The previous week's average was revised down \nby 250 from 268,250 to 268,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.7 percent for the week ending August 1, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending August 1 was 2,273,000, an increase of 15,000 from the previous week's revised level. The previous week's \nlevel was revised up 3,000 from 2,255,000 to 2,258,000. The 4-week moving average was 2,254,250, an increase of \n14,250 from the previous week's revised average. The previous week's average was revised up by 1,000 from 2,239,000 \nto 2,240,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

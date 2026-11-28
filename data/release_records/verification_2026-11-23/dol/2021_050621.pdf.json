@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/050621.pdf",
+  "filename": "dol/2021_050621.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:33.958411+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/050621.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 889586,
+  "response_sha256": "117f13093ee8daf6fe6012088b8156276ba4c3aca698ee83aac31ec0a8a1f2a4",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 6, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 1, the advance figure for seasonally adjusted initial claims was 498,000, a decrease of 92,000 \nfrom the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it was \n256,000. The previous week's level was revised up by 37,000 from 553,000 to 590,000. The 4-week moving average was \n560,000, a decrease of 61,000 from the previous week's revised average. This is the lowest level for this average since \nMarch 14, 2020 when it was 225,500. The previous week's average was revised up by 9,250 from 611,750 to 621,000.  \nThe advance seasonally adjusted insured unemployment rate was 2.6 percent for the week ending April 24, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 24 was 3,690,000, an increase of 37,000 from the previous week's revised level. The previous week's \nlevel was revised down by 7,000 from 3,660,000 to 3,653,000. The 4-week moving average was 3,675,750, a decrease of \n6,750 from the previous week's revised average. This is the lowest level for this average since March 28, 2020 when it \nwas 3,611,750. The previous week's average was revised down by 1,500 from 3,684,000 to 3,682,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2025/112025.pdf",
+  "filename": "dol/2025_112025.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:12.519728+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2025/112025.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 578463,
+  "response_sha256": "7d02bdbd386763679f73260ed403956ca93b8bdc27460ddaa1664da2f0ec24c0",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 20, 2025  \n \nNote: Due to the lapse in appropriations in effect from October 1, 2025, through November 12, 2025, there will be no \npublication of the Unemployment Insurance Claims news releases that would have been published from October 2, 2025, \nthrough November 13, 2025. The official seasonally adjusted unemployment insurance claims data for this period may \nbe accessed through our public website using the following URL:  https://oui.doleta.gov/unemploy/claims_arch.asp \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 15, the advance figure for seasonally adjusted initial claims was 220,000, a decrease of \n8,000 from the previous week's level. The 4-week moving average was 224,250, a decrease of 3,000 from the previous \nweek's average.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending November 8, \nunchanged from the previous week's rate. The advance number for seasonally adjusted insured unemployment during \nthe week ending November 8 was 1,974,000, an increase of 28,000 from the previous week's level. This is the highest \nlevel for insured unemployment since November 6, 2021 when it was 2,041,000. The 4-week moving average was \n1,960,250, an increase of 6,750 from the previous week's average. This is the highest level for this average since \nNovember 20, 2021 when it was 2,004,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/043020.pdf",
+  "filename": "dol/2020_043020.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:24.730854+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/043020.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 584560,
+  "response_sha256": "8790ff32952cc7adaa84f8862ea1a51d0883687be964fe833caee78521a206f6",
+  "page_count": 10,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 30, 2020  \n \nCOVID-19 Impact \n                The COVID-19 virus continues to impact the number of initial claims and insured unemployment. \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 25, the advance figure for seasonally adjusted initial claims was 3,839,000, a decrease of \n603,000 from the previous week's revised level. The previous week's level was revised up by 15,000 from 4,427,000 to \n4,442,000. The 4-week moving average was 5,033,250, a decrease of 757,000 from the previous week's revised average. \nThe previous week's average was revised up by 3,750 from 5,786,500 to 5,790,250.  \nThe advance seasonally adjusted insured unemployment rate was 12.4 percent for the week ending April 18, an \nincrease of 1.5 percentage points from the previous week's revised rate. This marks the highest level of the seasonally \nadjusted insured unemployment rate in the history of the seasonally adjusted series. The previous week's rate was revised \ndown by 0.1 from 11.0 to 10.9 percent. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 18 was 17,992,000, an increase of 2,174,000 from the previous week's revised level. This marks the \nhighest level of seasonally adjusted insured unemployment in the history of the seasonally adjusted series. The previous \nweek's level was revised down by 158,000 from 15,976,000 to 15,818,000. The 4-week moving average was 13,292,500, \nan increase of 3,733,250 from the previous week's revised average. The previous week's average was revised down by \n39,000 from 9,598,250 to 9,559,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

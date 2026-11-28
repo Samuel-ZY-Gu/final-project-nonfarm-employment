@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/090618.pdf",
+  "filename": "dol/2018_090618.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:10.990256+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/090618.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 346589,
+  "response_sha256": "bd0f7fcd4a17264f2f404ecf505bd81af3f635c105a8cdc4f9da8c1259677790",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 6, 2018  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending September 1, the advance figure for seasonally adjusted initial claims was 203,000, a decrease of \n10,000 from the previous week's unrevised level of 213,000. This is the lowest level for initial claims since December 6, \n1969 when it was 202,000. The 4-week moving average was 209,500, a decrease of 2,750 from the previous week's \nunrevised average of 212,250. This is the lowest level for this average since December 6, 1969 when it was 204,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending August 25, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending August 25 was 1,707,000, a decrease of 3,000 from the previous week's revised \nlevel. The previous week's level was revised up 2,000 from 1,708,000 to 1,710,000. The 4-week moving average was \n1,718,500, a decrease of 13,250 from the previous week's revised average. This is the lowest level for this average since \nDecember 8, 1973 when it was 1,715,500. The previous week's average was revised up by 500 from 1,731,250 to \n1,731,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

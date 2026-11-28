@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/042816.pdf",
+  "filename": "dol/2016_042816.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:52.615092+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/042816.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 547780,
+  "response_sha256": "4e370ff44e59836e3a823a94909f9ccac4c76b017a9ad302b3f5e4e68cdfc749",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 28, 2016  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending April 23, the advance figure for seasonally adjusted initial claims was 257,000, an increase of 9,000 \nfrom the previous week's revised level. The previous week's level was revised up by 1,000 from 247,000 to 248,000. The \n4-week moving average was 256,000, a decrease of 4,750 from the previous week's revised average. This is the lowest \nlevel for this average since December 8, 1973 when it was 252,250. The previous week's average was revised up by 250 \nfrom 260,500 to 260,750.  \nThere were no special factors impacting this week's initial claims. This marks 60 consecutive weeks of initial\nclaims below 300,000, the longest streak since 1973.  \nThe advance seasonally adjusted insured unemployment rate was 1.6 percent for the week ending April 16, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 16 was 2,130,000, a decrease of 5,000 from the previous week's revised level. This is the lowest level \nfor insured unemployment since November 4, 2000 when it was 2,110,000. The previous week's level was revised down \nby 2,000 from 2,137,000 to 2,135,000. The 4-week moving average was 2,157,500, a decrease of 10,500 from the \nprevious week's revised average. This is the lowest level for this average since November 11, 2000 when it was \n2,119,750. The previous week's average was revised down by 500 from 2,168,500 to 2,168,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

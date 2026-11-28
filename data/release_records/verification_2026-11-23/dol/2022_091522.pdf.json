@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/091522.pdf",
+  "filename": "dol/2022_091522.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:46.640457+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/091522.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 639098,
+  "response_sha256": "d2f749de8a56a4a2ee7f489fd7f023f978f25132839d22c212b8b93b1e9e3c64",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 15, 2022  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending September 10, the advance figure for seasonally adjusted initial claims was 213,000, a decrease of \n5,000 from the previous week's revised level. The previous week's level was revised down by 4,000 from 222,000 to \n218,000. The 4-week moving average was 224,000, a decrease of 8,000 from the previous week's revised average. The \nprevious week's average was revised down by 1,000 from 233,000 to 232,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.0 percent for the week ending September 3, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending September 3 was 1,403,000, an increase of 2,000 from the previous week's \nrevised level. The previous week's level was revised down by 72,000 from 1,473,000 to 1,401,000. The 4-week moving \naverage was 1,413,250, a decrease of 7,750 from the previous week's revised average. The previous week's average was \nrevised down by 18,000 from 1,439,000 to 1,421,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

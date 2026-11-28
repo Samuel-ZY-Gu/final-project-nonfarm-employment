@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/042017.pdf",
+  "filename": "dol/2017_042017.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:59.995395+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/042017.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 315341,
+  "response_sha256": "22d301382cdd405b429f9aeaa1f2f49e1182cf629df386a5c19396228dc16e2a",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 20, 2017  \nUNE\nMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending April 15, the advance figure for seasonally adjusted initial claims was 244,000, an increase of 10,000 from the \nprevious week's unrevised level of 234,000. The 4-week moving average was 243,000, a decrease of 4,250 from the previous \nweek's unrevised average of 247,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending April 8, a decrease of 0.1 \npercentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment \nduring the week ending April 8 was 1,979,000, a decrease of 49,000 from the previous week's unrevised level of 2,028,000. This is \nthe lowest level for insured unemployment since April 15, 2000 when it was 1,962,000. The 4-week moving average was \n2,023,500, a decrease of 2,000 from the previous week's unrevised average of 2,025,500. This is the lowest level for this average \nsince June 17, 2000 when it was 2,016,750.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/030316.pdf",
+  "filename": "dol/2016_030316.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:51.315188+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/030316.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 496279,
+  "response_sha256": "fecd91578264422ef3a0a0311ca9a6d187c41cab7ea1c722b63d5ce9acc0c5cc",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 3, 2016  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending February 27, the advance figure for seasonally adjusted initial claims was 278,000, an increase of \n6,000 from the previous week's unrevised level of 272,000. The 4-week moving average was 270,250, a decrease of \n1,750 from the previous week's unrevised average of 272,000.  \nThere were no special factors impacting this week's initial claims. \nThe advance seasonally adjusted insured unemployment rate was 1.7 percent for the week ending February 20, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending February 20 was 2,257,000, an increase of 3,000 from the previous week's \nrevised level. The previous week's level was revised up 1,000 from 2,253,000 to 2,254,000. The 4-week moving average \nwas 2,256,500, a decrease of 750 from the previous week's revised average. The previous week's average was revised up \nby 250 from 2,257,000 to 2,257,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

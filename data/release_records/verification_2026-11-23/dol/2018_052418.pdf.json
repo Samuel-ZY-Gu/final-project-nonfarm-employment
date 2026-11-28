@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/052418.pdf",
+  "filename": "dol/2018_052418.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:08.789610+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/052418.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 243054,
+  "response_sha256": "1d8992b32c4f60ec7c5971c9d7863ad917cf951daf4d4e47b1941c4391ccc03d",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 24, 2018  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending May 19, the advance figure for seasonally adjusted initial claims was 234,000, an increase of 11,000 \nfrom the previous week's revised level. The previous week's level was revised up by 1,000 from 222,000 to 223,000. The \n4-week moving average was 219,750, an increase of 6,250 from the previous week's revised average. The previous \nweek's average was revised up by 250 from 213,250 to 213,500.  \nClaims taking procedures in Puerto Rico and in the Virgin Islands have still not returned to normal. \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending May 12, unchanged \nf\nrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending May 12 was 1,741,000, an increase of 29,000 from the previous week's revised level. The previous week's \nlevel was revised up 5,000 from 1,707,000 to 1,712,000. The 4-week moving average was 1,751,750, a decrease of \n23,250 from the previous week's revised average. This is the lowest level for this average since December 15, 1973 when \nit was 1,735,750. The previous week's average was revised up by 1,250 from 1,773,750 to 1,775,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

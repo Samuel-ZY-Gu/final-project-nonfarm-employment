@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2016/112316.pdf",
+  "filename": "dol/2016_112316.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:57.046975+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2016/112316.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 329694,
+  "response_sha256": "68ea158f36fc09f6d22982555d065252564f946021d87ca17aa199acf50b8fee",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Wednesday, November 23, 2016  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending November 19, the advance figure for seasonally adjusted initial claims was 251,000, an increase of 18,000 \nfrom the previous week's revised level. The previous week's level was revised down by 2,000 from 235,000 to 233,000. The 4-\nweek moving average was 251,000, a decrease of 2,000 from the previous week's revised average. The previous week's average \nwas revised down by 500 from 253,500 to 253,000.  \nThere were no special factors impacting this week's initial claims. This marks 90 consecutive weeks of initial claims below \n300,000, the longest streak since 1970.  \nThe advance seasonally adjusted insured unemployment rate was 1.5 percent for the week ending November 12, an increase of \n0.1 perce\nntage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment \nduring the week ending November 12 was 2,043,000, an increase of 60,000 from the previous week's revised level. The previous \nweek's level was revised up 6,000 from 1,977,000 to 1,983,000. The 4-week moving average was 2,024,750, an increase of 750 \nfrom the previous week's revised average. The previous week's average was revised up by 1,500 from 2,022,500 to 2,024,000. \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

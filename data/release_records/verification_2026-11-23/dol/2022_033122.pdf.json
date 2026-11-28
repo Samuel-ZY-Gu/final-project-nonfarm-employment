@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/033122.pdf",
+  "filename": "dol/2022_033122.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:42.573031+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/033122.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 665909,
+  "response_sha256": "4dbb88740eb4111ed18c4ff07c60ffe30378fc40eac010d7541f5633965bd381",
+  "page_count": 10,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 31, 2022  \n \n \nNote: Calendar Year (CY) 2022 seasonal factors and revised seasonal factors for CY 2017-2021 for both initial claims \nand continued claims will be available at https://www.bls.gov/lau/seasonal-adjustment-for-weekly-unemployment-\ninsurance-claims.htm by 12:00 pm (Eastern) on Thursday, April 7, 2022. Revisions to the historical series for CY 2017-\n2021 for both initial claims and continued claims will be published on April 7, 2022, with the release of the \nUnemployment Insurance Weekly Claims News Release. \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 26, the advance figure for seasonally adjusted initial claims was 202,000, an increase of \n14,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 187,000 to \n188,000. The 4-week moving average was 208,500, a decrease of 3,500 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 211,750 to 212,000.  \nThe advance seasonally adjusted insured unemployment rate was 0.9 percent for the week ending March 19, a decrease \nof 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 19 was 1,307,000, a decrease of 35,000 from the previous week's revised \nlevel. This is the lowest level for insured unemployment since December 27, 1969 when it was 1,304,000. The previous \nweek's level was revised down by 8,000 from 1,350,000 to 1,342,000. The 4-week moving average was 1,389,000, a \ndecrease of 40,500 from the previous week's revised average. This is the lowest level for this average since February 7, \n1970 when it was 1,385,250. The previous week's average was revised down by 2,000 from 1,431,500 to 1,429,500.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

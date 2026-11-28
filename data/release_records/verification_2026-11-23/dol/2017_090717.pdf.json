@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2017/090717.pdf",
+  "filename": "dol/2017_090717.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:02.981003+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2017/090717.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 281546,
+  "response_sha256": "606bf94b3fb34c74fa3cde1948df4a2bfb0a1df3ac3f9dfeeb2de0d1632d1263",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 7, 2017  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending September 2, the advance figure for seasonally adjusted initial claims was 298,000, an increase of \n62,000 from the previous week's unrevised level of 236,000. This is the highest level for initial claims since April 18, \n2015 when it was 298,000. The 4-week moving average was 250,250, an increase of 13,500 from the previous week's \nunrevised average of 236,750.  \nHurricane Harvey impacted this week's initial claims. \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending August 26, \nunchan\nged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending August 26 was 1,940,000, a decrease of 5,000 from the previous week's revised \nlevel. The previous week's level was revised up 3,000 from 1,942,000 to 1,945,000. The 4-week moving average was \n1,948,250, a decrease of 4,000 from the previous week's revised average. The previous week's average was revised up by \n750 from 1,951,500 to 1,952,250.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/032615.pdf",
+  "filename": "dol/2015_032615.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:43.318606+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/032615.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 554046,
+  "response_sha256": "faecf61c1703af4d349206f155ce79f2f7c0f5ed3d65e146ceae7d7e332af4b7",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-485-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 26, 2015  \nNote: Calendar Year (CY) 2015 Seasonal Factors and revised seasonal factors and historical series for CY 2010-2014 for both \ninitial claims and continued claims will be made available April 2, 2015, with the release of the Unemployment Insurance (UI) \nWeekly Claims News Release.  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 21, the advance figure for seasonally adjusted initial claims was 282,000, a decrease of \n9,000 from the previous week's unrevised level of 291,000. The 4-week moving average was 297,000, a decrease \nof 7,750 from the previous week's unrevised average of 304,750.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending March 14, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending March 14 was 2,416,000, a decrease of 6,000 from the previous week's \nrevised level. The previous week's level was revised up 5,000 from 2,417,000 to 2,422,000. The 4-week moving \naverage was 2,422,250, an increase of 3,000 from the previous week's revised average. The previous week's \naverage was revised up by 1,250 from 2,418,000 to 2,419,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

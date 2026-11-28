@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/031419.pdf",
+  "filename": "dol/2019_031419.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:15.374907+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/031419.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 524845,
+  "response_sha256": "2fbe4ea624aa7a9c5139d16f8bca7919f889263f6191c95836e1b1ee50385787",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 14, 2019  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending March 9, the advance figure for seasonally adjusted initial claims was 229,000, an increase of 6,000 \nfrom the previous week's unrevised level of 223,000. The 4-week moving average was 223,750, a decrease of 2,500 from \nthe previous week's unrevised average of 226,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending March 2, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending March 2 was 1,776,000, an increase of 18,000 from the previous week's revised level. The previous week's \nlevel was revised up 3,000 from 1,755,000 to 1,758,000. The 4-week moving average was 1,766,250, a decrease of 1,000 \nfrom the previous week's revised average. The previous week's average was revised up by 750 from 1,766,500 to \n1,767,250.  \n \n ",
+  "status": "DOWNLOADED_EXTRACTED"
+}

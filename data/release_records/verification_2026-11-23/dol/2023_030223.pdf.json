@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2023/030223.pdf",
+  "filename": "dol/2023_030223.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:50.521944+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2023/030223.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 471898,
+  "response_sha256": "8f6f7a10259783979ef978abe01fd413717a0437830818292484cd16f31ebfe7",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, March 2, 2023  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 25, the advance figure for seasonally adjusted initial claims was 190,000, a decrease of \n2,000 from the previous week's unrevised level of 192,000. The 4-week moving average was 193,000, an increase of \n1,750 from the previous week's unrevised average of 191,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.1 percent for the week ending February 18, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending February 18 was 1,655,000, a decrease of 5,000 from the previous week's \nrevised level. The previous week's level was revised up 6,000 from 1,654,000 to 1,660,000. The 4-week moving average \nwas 1,671,500, an increase of 1,250 from the previous week's revised average. The previous week's average was revised \nup by 1,500 from 1,668,750 to 1,670,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

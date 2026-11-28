@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/053019.pdf",
+  "filename": "dol/2019_053019.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:16.916897+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/053019.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 513905,
+  "response_sha256": "817a150f183ece5d78829cbc8c487c772c44454eec8c45533c845ebdd87b9265",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, May 30, 2019  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending May 25, the advance figure for seasonally adjusted initial claims was 215,000, an increase of 3,000 from \nthe previous week's revised level. The previous week's level was revised up by 1,000 from 211,000 to 212,000. The 4-week \nmoving average was 216,750, a decrease of 3,750 from the previous week's revised average. The previous week's average was \nrevised up by 250 from 220,250 to 220,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending May 18, unchanged from \nthe previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the week \nending May 18 was 1,657,000, a decrease of 26,000 from the previous week's revised level. The previous week's level was \nrevised up 7,000 from 1,676,000 to 1,683,000. The 4-week moving average was 1,672,500, a decrease of 3,500 from the \nprevious week's revised average. The previous week's average was revised up by 1,750 from 1,674,250 to 1,676,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2014/080714.pdf",
+  "filename": "dol/2014_080714.pdf.json",
+  "candidate_url_basis": "ALFRED first-date plus official archive filename convention; verify PDF header before use",
+  "retrieved_at_utc": "2026-11-24T03:12:09.599094+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2014/080714.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 500409,
+  "response_sha256": "3a651215b6e137f2441ab61bae145c3c49b760c415d1fd5d75ddc3901a80c2ba",
+  "page_count": 7,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://social.dol.gov! \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. \nRelease Number: USDL 14-1433-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, August 7, 2014  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending August 2, the advance figure for seasonally adjusted initial claims was 289,000, a decrease of 14,000 \nfrom the previous week's revised level. The previous week's level was revised up by 1,000 from 302,000 to 303,000. The \n4-week moving average was 293,500, a decrease of 4,000 from the previous week's revised average. This is the lowest \nlevel for this average since February 25, 2006 when it was 290,750. The previous week's average was revised up by 250 \nfrom 297,250 to 297,500.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.9 percent for the week ending July 26, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending July 26 was 2,518,000, a decrease of 24,000 from the previous week's revised level. The previous week's \nlevel was revised up 3,000 from 2,539,000 to 2,542,000. The 4-week moving average was 2,519,000, a decrease of \n17,000 from the previous week's revised average. This is the lowest level for this average since July 7, 2007 when it was \n2,509,250. The previous week's average was revised up by 750 from 2,535,250 to 2,536,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

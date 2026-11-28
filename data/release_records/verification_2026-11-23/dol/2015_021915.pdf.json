@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/021915.pdf",
+  "filename": "dol/2015_021915.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:42.614256+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/021915.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 505152,
+  "response_sha256": "9bc5dc2b06342ef66772a7892e624e22ca7ee6ff066337a895a53c316abcc1af",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-262-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, February 19, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending February 14, the advance figure for seasonally adjusted initial claims was 283,000, a decrease of \n21,000 from the previous week's unrevised level of 304,000. The 4-week moving average was 283,250, a decrease of \n6,500 from the previous week's unrevised average of 289,750.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending February 7, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending February 7 was 2,425,000, an increase of 58,000 from the previous week's \nrevised level. The previous week's level was revised up 13,000 from 2,354,000 to 2,367,000. The 4-week moving \naverage was 2,398,000, a decrease of 9,500 from the previous week's revised average. The previous week's average was \nrevised up by 3,500 from 2,404,000 to 2,407,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

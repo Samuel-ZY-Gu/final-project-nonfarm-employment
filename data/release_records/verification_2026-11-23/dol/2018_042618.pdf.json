@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2018/042618.pdf",
+  "filename": "dol/2018_042618.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:08.200781+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2018/042618.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 356810,
+  "response_sha256": "bdbe325417615f362614361895806b3415d0b9f16b6e18a9bf7b0b90f02c1df7",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 26, 2018  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending April 21, the advance figure for seasonally adjusted initial claims was 209,000, a decrease of 24,000 \nfrom the previous week's revised level. This is the lowest level for initial claims since December 6, 1969 when it was \n202,000. The previous week's level was revised up by 1,000 from 232,000 to 233,000. The 4-week moving average was \n229,250, a decrease of 2,250 from the previous week's revised average. The previous week's average was revised up by \n250 from 231,250 to 231,500.  \nClaims taking procedures in Puerto Rico and in the Virgin Islands have still not returned to normal. \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending April 14, unchanged \nf\nrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 14 was 1,837,000, a decrease of 29,000 from the previous week's revised level. The previous week's \nlevel was revised up 3,000 from 1,863,000 to 1,866,000. The 4-week moving average was 1,849,750, a decrease of 9,750 \nfrom the previous week's revised average. This is the lowest level for this average since January 5, 1974 when it was \n1,838,500. The previous week's average was revised up by 750 from 1,858,750 to 1,859,500.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

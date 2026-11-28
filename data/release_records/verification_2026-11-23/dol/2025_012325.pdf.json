@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2025/012325.pdf",
+  "filename": "dol/2025_012325.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:06.677947+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2025/012325.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 332184,
+  "response_sha256": "ab4c637c46147a996dccf45005ab427f20b5696054af2c45aa77b7eefb9fd9ae",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 23, 2025  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending January 18, the advance figure for seasonally adjusted initial claims was 223,000, an increase of \n6,000 from the previous week's unrevised level of 217,000. The 4-week moving average was 213,500, an increase of 750 \nfrom the previous week's unrevised average of 212,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending January 11, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending January 11 was 1,899,000, an increase of 46,000 from the previous week's \nrevised level. This is the highest level for insured unemployment since November 13, 2021 when it was 1,974,000. The \nprevious week's level was revised down by 6,000 from 1,859,000 to 1,853,000. The 4-week moving average was \n1,865,750, an increase of 500 from the previous week's revised average. The previous week's average was revised down \nby 1,500 from 1,866,750 to 1,865,250.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

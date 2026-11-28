@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/012215.pdf",
+  "filename": "dol/2015_012215.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:41.956620+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/012215.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 508168,
+  "response_sha256": "4679b8ec30f2b1b72a49f7e3cbeaa09ef60b7424d34f60eb619925167172c173",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-73-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, January 22, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending January 17, the advance figure for seasonally adjusted initial claims was 307,000, a decrease of \n10,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 316,000 to \n317,000. The 4-week moving average was 306,500, an increase of 6,500 from the previous week's revised average. The \nprevious week's average was revised up by 2,000 from 298,000 to 300,000.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending January 10, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending January 10 was 2,443,000, an increase of 15,000 from the previous week's \nrevised level. The previous week's level was revised up 4,000 from 2,424,000 to 2,428,000. The 4-week moving average \nwas 2,427,000, an increase of 9,000 from the previous week's revised average. The previous week's average was revised \nup by 3,500 from 2,414,500 to 2,418,000.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

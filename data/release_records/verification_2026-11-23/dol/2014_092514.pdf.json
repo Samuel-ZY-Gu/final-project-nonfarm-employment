@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2014/092514.pdf",
+  "filename": "dol/2014_092514.pdf.json",
+  "candidate_url_basis": "ALFRED first-date plus official archive filename convention; verify PDF header before use",
+  "retrieved_at_utc": "2026-11-24T03:12:10.640982+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2014/092514.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 505975,
+  "response_sha256": "a398414924a1e2e4b9107d3df6b6b8f6cb2e385d96acd58e860a3479b4aefa27",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://social.dol.gov! \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. \nRelease Number: USDL 14-1768-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, September 25, 2014  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending September 20, the advance figure for seasonally adjusted initial claims was 293,000, an increase of \n12,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 280,000 to \n281,000. The 4-week moving average was 298,500, a decrease of 1,250 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 299,500 to 299,750.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending September 13, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending September 13 was 2,439,000, an increase of 7,000 from the previous week's \nrevised level. The previous week's level was revised up 3,000 from 2,429,000 to 2,432,000. The 4-week moving average \nwas 2,460,250, a decrease of 22,250 from the previous week's revised average. This is the lowest level for this average \nsince June 9, 2007 when it was 2,458,250. The previous week's average was revised up by 750 from 2,481,750 to \n2,482,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

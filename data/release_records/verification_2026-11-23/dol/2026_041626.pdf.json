@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2026/041626.pdf",
+  "filename": "dol/2026_041626.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:07:16.159784+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2026/041626.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 497803,
+  "response_sha256": "7aa0d39541ca93f8c891ff0dd0b79864c43c617e56385624b2365e865d953b35",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 16, 2026  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 11, the advance figure for seasonally adjusted initial claims was 207,000, a decrease of 11,000 \nfrom the previous week's revised level. The previous week's level was revised down by 1,000 from 219,000 to 218,000. \nThe 4-week moving average was 209,750, an increase of 500 from the previous week's revised average. The previous \nweek's average was revised down by 250 from 209,500 to 209,250.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending April 4, unchanged \nfrom the previous week's unrevised rate. The advance number for seasonally adjusted insured unemployment during the \nweek ending April 4 was 1,818,000, an increase of 31,000 from the previous week's revised level. The previous week's \nlevel was revised down by 7,000 from 1,794,000 to 1,787,000. The 4-week moving average was 1,813,250, a decrease of \n8,250 from the previous week's revised average. This is the lowest level for this average since June 1, 2024 when it was \n1,806,000. The previous week's average was revised down by 1,750 from 1,823,250 to 1,821,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

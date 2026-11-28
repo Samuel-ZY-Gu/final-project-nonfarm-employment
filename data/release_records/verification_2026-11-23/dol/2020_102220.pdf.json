@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/102220.pdf",
+  "filename": "dol/2020_102220.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:28.715464+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/102220.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 365546,
+  "response_sha256": "428d5d177c8c661d77c5303bcb96490014d61e5d0851cc8cd78ee9976c3f4d7f",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 22, 2020  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending October 17, the advance figure for seasonally adjusted initial claims was 787,000, a decrease of \n55,000 from the previous week's revised level. The previous week's level was revised down by 56,000 from 898,000 to \n842,000. The 4-week moving average was 811,250, a decrease of 21,500 from the previous week's revised average. The \nprevious week's average was revised down by 33,500 from 866,250 to 832,750.  \nThe advance seasonally adjusted insured unemployment rate was 5.7 percent for the week ending October 10, a \ndecrease of 0.7 percentage point from the previous week's revised rate. The previous week's rate was revised down by 0.4 \nfrom 6.8 to 6.4 percent. The advance number for seasonally adjusted insured unemployment during the week ending \nOctober 10 was 8,373,000, a decrease of 1,024,000 from the previous week's revised level. The previous week's level \nwas revised down by 621,000 from 10,018,000 to 9,397,000. The 4-week moving average was 10,085,750, a decrease of \n1,093,500 from the previous week's revised average. The previous week's average was revised down by 302,500 from \n11,481,750 to 11,179,250.  \nTECHNICAL NOTE:  California has completed its pause in processing of initial claims and \nhas resumed reporting actual unemployment insurance claims data based on their weekly claims \nactivity.  This News Release reflects actual counts for California for the current week and \nrevisions to the two prior weeks. The revised reports for California  are available at:  https://\noui.doleta.gov/unemploy/claims.asp\n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

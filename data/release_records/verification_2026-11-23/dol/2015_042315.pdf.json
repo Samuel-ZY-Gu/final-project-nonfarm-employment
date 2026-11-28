@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2015/042315.pdf",
+  "filename": "dol/2015_042315.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:05:43.975063+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2015/042315.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 497213,
+  "response_sha256": "d7ff86ed111edefaca418f223a19263535ec8b0b27d586797368d3487bf40f28",
+  "page_count": 8,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://blog.dol.gov \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. 20210 \nRelease Number: USDL 15-703-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, April 23, 2015  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending April 18, the advance figure for seasonally adjusted initial claims was 295,000, an increase of \n1,000 from the previous week's unrevised level of 294,000. The 4-week moving average was 284,500, an increase \nof 1,750 from the previous week's unrevised average of 282,750.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.7 percent for the week ending April 11, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending April 11 was 2,325,000, an increase of 50,000 from the previous week's \nrevised level. The previous week's level was revised up 7,000 from 2,268,000 to 2,275,000. The 4-week moving \naverage was 2,308,750, a decrease of 22,000 from the previous week's revised average. This is the lowest level for \nthis average since December 23, 2000 when it was 2,288,500. The previous week's average was revised up by \n1,750 from 2,329,000 to 2,330,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

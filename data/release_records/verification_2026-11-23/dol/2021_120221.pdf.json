@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/120221.pdf",
+  "filename": "dol/2021_120221.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:39.484033+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/120221.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 782580,
+  "response_sha256": "9d0a916f5bd7909a3fe4aee3cf69320427ab5c08f2dc0383407d6f17d3f0543f",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, December 2, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 27, the advance figure for seasonally adjusted initial claims was 222,000, an increase of \n28,000 from the previous week's revised level. The previous week's level was revised down by 5,000 from 199,000 to \n194,000. The 4-week moving average was 238,750, a decrease of 12,250 from the previous week's revised average. This \nis the lowest level for this average since March 14, 2020 when it was 225,500. The previous week's average was revised \ndown by 1,250 from 252,250 to 251,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.4 percent for the week ending November 20, a \ndecrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending November 20 was 1,956,000, a decrease of 107,000 from the previous \nweek's revised level. This is the lowest level for insured unemployment since March 14, 2020 when it was 1,770,000. \nThe previous week's level was revised up 14,000 from 2,049,000 to 2,063,000. The 4-week moving average was \n2,084,250, a decrease of 36,250 from the previous week's revised average. This is the lowest level for this average since \nMarch 21, 2020 when it was 2,071,750. The previous week's average was revised up by 3,500 from 2,117,000 to \n2,120,500.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

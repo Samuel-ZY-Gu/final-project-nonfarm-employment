@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2023/113023.pdf",
+  "filename": "dol/2023_113023.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:56.608676+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2023/113023.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 691258,
+  "response_sha256": "42ebdafdd5a1e9cb65dc26b37f3bd7f51813e104d3dda5311adf1e06179fd572",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 30, 2023  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 25, the advance figure for seasonally adjusted initial claims was 218,000, an increase of \n7,000 from the previous week's revised level. The previous week's level was revised up by 2,000 from 209,000 to \n211,000. The 4-week moving average was 220,000, a decrease of 500 from the previous week's revised average. The \nprevious week's average was revised up by 500 from 220,000 to 220,500.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending November 18, an \nincrease of 0.1 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted \ninsured unemployment during the week ending November 18 was 1,927,000, an increase of 86,000 from the previous \nweek's revised level. This is the highest level for insured unemployment since November 27, 2021 when it was \n1,964,000. The previous week's level was revised up 1,000 from 1,840,000 to 1,841,000. The 4-week moving average \nwas 1,865,750, an increase of 28,750 from the previous week's revised average. This is the highest level for this average \nsince December 11, 2021 when it was 1,888,250. The previous week's average was revised up by 250 from 1,836,750 to \n1,837,000.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

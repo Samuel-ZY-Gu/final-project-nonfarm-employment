@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2022/010622.pdf",
+  "filename": "dol/2022_010622.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:40.510882+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2022/010622.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 787714,
+  "response_sha256": "dbe74597722307ffdbe87140b1e080c506cec6a44b2a1cf621a8ba4d080839f1",
+  "page_count": 10,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED \nUNTIL 8:30 A.M. (Eastern) Thursday, January 6, 2022  \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending January 1, the advance figure for seasonally adjusted initial claims was 207,000, an increase of 7,000 \nfrom the previous week's revised level. The previous week's level was revised up by 2,000 from 198,000 to 200,000. The \n4-week moving average was 204,500, an increase of 4,750 from the previous week's revised average. The previous \nweek's average was revised up by 500 from 199,250 to 199,750.  \nThe advance seasonally adjusted insured unemployment rate was 1.3 percent for the week ending December 25, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending December 25 was 1,754,000, an increase of 36,000 from the previous week's \nrevised level. The previous week's level was revised up 2,000 from 1,716,000 to 1,718,000. The 4-week moving average \nwas 1,798,750, a decrease of 61,250 from the previous week's revised average. This is the lowest level for this average \nsince March 14, 2020 when it was 1,730,750. The previous week's average was revised up by 500 from 1,859,500 to \n1,860,000.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

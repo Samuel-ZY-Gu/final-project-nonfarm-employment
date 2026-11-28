@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2019/110719.pdf",
+  "filename": "dol/2019_110719.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:20.460356+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2019/110719.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 313197,
+  "response_sha256": "567783f75889af93316c08d6332b79b54862b1f40e15ad997cbbc3b65307eef1",
+  "page_count": 9,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, November 7, 2019  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending November 2, the advance figure for seasonally adjusted initial claims was 211,000, a decrease of \n8,000 from the previous week's revised level. The previous week's level was revised up by 1,000 from 218,000 to \n219,000. The 4-week moving average was 215,250, an increase of 250 from the previous week's revised average. The \nprevious week's average was revised up by 250 from 214,750 to 215,000.  \nThe advance seasonally adjusted insured unemployment rate was 1.2 percent for the week ending October 26, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending October 26 was 1,689,000, a decrease of 3,000 from the previous week's revised \nlevel. The previous week's level was revised up 2,000 from 1,690,000 to 1,692,000. The 4-week moving average was \n1,686,750, unchanged from the previous week's revised average. The previous week's average was revised up by 500 \nfrom 1,686,250 to 1,686,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

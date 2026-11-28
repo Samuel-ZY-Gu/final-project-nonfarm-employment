@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2021/070121.pdf",
+  "filename": "dol/2021_070121.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:35.415878+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2021/070121.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 770536,
+  "response_sha256": "a3ae16255f355180f4b02ba3809bd19ae44850bf51ee3bfbf78c44b32b155189",
+  "page_count": 12,
+  "extracted_pages": 1,
+  "text": "1 \n \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \n \n \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, July 1, 2021  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending June 26, the advance figure for seasonally adjusted initial claims was 364,000, a decrease of 51,000 \nfrom the previous week's revised level. This is the lowest level for initial claims since March 14, 2020 when it was \n256,000. The previous week's level was revised up by 4,000 from 411,000 to 415,000. The 4-week moving average was \n392,750, a decrease of 6,000 from the previous week's revised average. This is the lowest level for this average since \nMarch 14, 2020 when it was 225,500. The previous week's average was revised up by 1,000 from 397,750 to 398,750.  \nThe advance seasonally adjusted insured unemployment rate was 2.5 percent for the week ending June 19, unchanged \nfrom the previous week's revised rate. The previous week's rate was revised up by 0.1 from 2.4 to 2.5 percent. The \nadvance number for seasonally adjusted insured unemployment during the week ending June 19 was 3,469,000, an \nincrease of 56,000 from the previous week's revised level. The previous week's level was revised up 23,000 from \n3,390,000 to 3,413,000. The 4-week moving average was 3,481,750, a decrease of 75,000 from the previous week's \nrevised average. This is the lowest level for this average since March 21, 2020 when it was 2,071,750. The previous \nweek's average was revised up by 4,250 from 3,552,500 to 3,556,750.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

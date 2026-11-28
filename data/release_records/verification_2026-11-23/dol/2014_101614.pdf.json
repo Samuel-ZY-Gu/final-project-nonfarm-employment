@@ -1,0 +1,16 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2014/101614.pdf",
+  "filename": "dol/2014_101614.pdf.json",
+  "candidate_url_basis": "ALFRED first-date plus official archive filename convention; verify PDF header before use",
+  "retrieved_at_utc": "2026-11-24T03:12:11.307014+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2014/101614.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 498918,
+  "response_sha256": "691ce57aa431fc9d865cc703a92ac8e54667f83dc22969218b3a955385c34450",
+  "page_count": 7,
+  "extracted_pages": 1,
+  "text": "News Release \nConnect with DOL at \nhttp://social.dol.gov! \n \n \nU.S. Department of Labor \nEmployment and Training Administration \nWashington, D.C. \nRelease Number: USDL 14-1949-NAT  \nProgram Contacts: \nTom Stengle         (202) 693-2991 \nTony Sznoluch      (202) 693-3176 \nMedia Contact:      (202) 693-4676  \n \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, October 16, 2014  \n \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS  \nSEASONALLY ADJUSTED DATA \nIn the week ending October 11, the advance figure for seasonally adjusted initial claims was 264,000, a decrease of \n23,000 from the previous week's unrevised level of 287,000. This is the lowest level for initial claims since April 15, \n2000 when it was 259,000. The 4-week moving average was 283,500, a decrease of 4,250 from the previous week's \nunrevised average of 287,750. This is the lowest level for this average since June 10, 2000 when it was 283,500.  \nThere were no special factors impacting this week's initial claims.  \nThe advance seasonally adjusted insured unemployment rate was 1.8 percent for the week ending October 4, \nunchanged from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending October 4 was 2,389,000, an increase of 7,000 from the previous week's revised \nlevel. The previous week's level was revised up 1,000 from 2,381,000 to 2,382,000. The 4-week moving average was \n2,403,750, a decrease of 10,750 from the previous week's revised average. This is the lowest level for this average since \nJune 17, 2006 when it was 2,399,000. The previous week's average was revised up by 250 from 2,414,250 to 2,414,500.  \n \n \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}

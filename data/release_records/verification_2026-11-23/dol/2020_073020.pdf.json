@@ -1,0 +1,15 @@
+{
+  "kind": "dol",
+  "url": "https://oui.doleta.gov/press/2020/073020.pdf",
+  "filename": "dol/2020_073020.pdf.json",
+  "retrieved_at_utc": "2026-11-24T03:06:26.829209+00:00",
+  "http_status": 200,
+  "final_url": "https://oui.doleta.gov/press/2020/073020.pdf",
+  "content_type": "application/pdf",
+  "response_bytes": 878549,
+  "response_sha256": "ef7d8831b910255b9fa7ad5300b592c5fdbb9d47bfa0428a75362973865a697b",
+  "page_count": 11,
+  "extracted_pages": 1,
+  "text": "1 \nNews Release \nConnect with DOL at \nhttps://blog.dol.gov \nTRANSMISSION OF MATERIALS IN THIS RELEASE IS EMBARGOED UNTIL \n8:30 A.M. (Eastern) Thursday, July 30, 2020  \nCOVID-19 Impact \nThe COVID-19 virus continues to impact the number of initial claims and insured unemployment. This report includes \ninformation on claimants filing Pandemic Unemployment Assistance and Pandemic Emergency Unemployment \nCompensation claims. \nUNEMPLOYMENT INSURANCE WEEKLY CLAIMS \nSEASONALLY ADJUSTED DATA \nIn the week ending July 25, the advance figure for seasonally adjusted initial claims was 1,434,000, an increase of \n12,000 from the previous week's revised level. The previous week's level was revised up by 6,000 from 1,416,000 to \n1,422,000. The 4-week moving average was 1,368,500, an increase of 6,500 from the previous week's revised average. \nThe previous week's average was revised up by 1,750 from 1,360,250 to 1,362,000.  \nThe advance seasonally adjusted insured unemployment rate was 11.6 percent for the week ending July 18, an increase \nof 0.5 percentage point from the previous week's unrevised rate. The advance number for seasonally adjusted insured \nunemployment during the week ending July 18 was 17,018,000, an increase of 867,000 from the previous week's \nrevised level. The previous week's level was revised down by 46,000 from 16,197,000 to 16,151,000. The 4-week \nmoving average was 17,058,250, a decrease of 435,500 from the previous week's revised average. The previous week's \naverage was revised down by 11,500 from 17,505,250 to 17,493,750.  \n",
+  "status": "DOWNLOADED_EXTRACTED"
+}
