@@ -1,0 +1,183 @@
+{
+  "anchor_month": "2026-10",
+  "artifacts_sha256": {
+    "future_forecasts.csv": "25f82507c0905365fbed0f9f5c46d07f86a375d8524c7505dd9e7c31f5008bed",
+    "future_training_audit.csv": "020b6ee2742c4ea67c2d2d33a1d113f2b0610d82c82c76b503ab4aca8868591b"
+  },
+  "content_sha256": "f9b7c0510f3ab89c20935aff1ebf533c4f1c78ea769d229e1edc3b48a104b8df",
+  "environment": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "generation_completed_at_utc": "2026-11-30T05:18:56.427380+00:00",
+  "generation_deadline_datetime_et": "2026-12-04T08:30:00-05:00",
+  "generation_started_at_utc": "2026-11-30T05:18:55.907652+00:00",
+  "information_cutoff_datetime_et": "2026-11-06T09:00:00-05:00",
+  "interval_specification": {
+    "actual_column": "target_first_release_change_thousands",
+    "calibration_source": "results/test_predictions.csv",
+    "calibration_source_sha256": "92ea59446ade3ec36a593d7fdbba1f6d3f80c7667c677b1ad1bac620f9062626",
+    "error_definition": "actual - prediction",
+    "future_actual_check": {
+      "bounds_inclusive": true,
+      "interval": "rmse"
+    },
+    "group_by": [
+      "model",
+      "horizon"
+    ],
+    "interpretation": "Empirical error ranges; no guaranteed future coverage probability",
+    "interval_n_errors": 21,
+    "prediction_column": "prediction",
+    "primary_lower": "prediction - test_rmse",
+    "primary_upper": "prediction + test_rmse",
+    "quantile_method": "linear",
+    "quantiles": [
+      0.1,
+      0.9
+    ],
+    "rmse_definition": "sqrt(mean((actual - prediction)**2))",
+    "stored_backtest_error_definition": "prediction - actual; not used for interval calculation",
+    "supplementary_lower": "prediction + error_q10",
+    "supplementary_upper": "prediction + error_q90"
+  },
+  "interval_statistics": [
+    {
+      "error_q10": -177.64194083982807,
+      "error_q90": 96.25608994121205,
+      "horizon": 1,
+      "interval_n_errors": 21,
+      "model": "employment_only",
+      "test_rmse": 101.48861927247064
+    },
+    {
+      "error_q10": -153.01192893950278,
+      "error_q90": 68.86245880615697,
+      "horizon": 2,
+      "interval_n_errors": 21,
+      "model": "employment_only",
+      "test_rmse": 91.96991177250996
+    },
+    {
+      "error_q10": -142.5274039930064,
+      "error_q90": 90.84949010771359,
+      "horizon": 3,
+      "interval_n_errors": 21,
+      "model": "employment_only",
+      "test_rmse": 94.50232395256472
+    },
+    {
+      "error_q10": -150.62791350354172,
+      "error_q90": 72.80023881878023,
+      "horizon": 4,
+      "interval_n_errors": 21,
+      "model": "employment_only",
+      "test_rmse": 96.92849214417788
+    },
+    {
+      "error_q10": -211.4361868057005,
+      "error_q90": 71.05743664911216,
+      "horizon": 1,
+      "interval_n_errors": 21,
+      "model": "full",
+      "test_rmse": 113.52812482894379
+    },
+    {
+      "error_q10": -200.1412918564487,
+      "error_q90": 40.402697938117726,
+      "horizon": 2,
+      "interval_n_errors": 21,
+      "model": "full",
+      "test_rmse": 103.1786251662406
+    },
+    {
+      "error_q10": -153.25857427860234,
+      "error_q90": 96.775971014522,
+      "horizon": 3,
+      "interval_n_errors": 21,
+      "model": "full",
+      "test_rmse": 99.88628339058182
+    },
+    {
+      "error_q10": -157.3010988919478,
+      "error_q90": 69.49512655876605,
+      "horizon": 4,
+      "interval_n_errors": 21,
+      "model": "full",
+      "test_rmse": 97.20433371115195
+    },
+    {
+      "error_q10": -133.0,
+      "error_q90": 136.0,
+      "horizon": 1,
+      "interval_n_errors": 21,
+      "model": "naive",
+      "test_rmse": 122.77854628790581
+    },
+    {
+      "error_q10": -127.0,
+      "error_q90": 85.0,
+      "horizon": 2,
+      "interval_n_errors": 21,
+      "model": "naive",
+      "test_rmse": 97.80690403131302
+    },
+    {
+      "error_q10": -138.0,
+      "error_q90": 131.0,
+      "horizon": 3,
+      "interval_n_errors": 21,
+      "model": "naive",
+      "test_rmse": 114.56626279768652
+    },
+    {
+      "error_q10": -155.0,
+      "error_q90": 114.0,
+      "horizon": 4,
+      "interval_n_errors": 21,
+      "model": "naive",
+      "test_rmse": 112.70800875756451
+    }
+  ],
+  "model_specification_path": "results/frozen_model_spec.json",
+  "prediction_units": "thousands of persons",
+  "primary_pandemic_rule": "primary",
+  "publication_note": "Actual local generation times are recorded. GitHub submission is performed by the user.",
+  "row_counts": {
+    "future_forecasts.csv": 12,
+    "future_training_audit.csv": 4
+  },
+  "schema_version": 1,
+  "selected_p": 3,
+  "source_files_sha256": {
+    "data/processed/employment_forecast_panel.csv": "0e9c1785248201c6663055372cff3c7b928d422ddd957effb7a2e32327736474",
+    "data/processed/employment_monthly.csv": "f081acad89510e478f74098439ac0a009d0a0ee0bd110cac8e52ac21bce9695d",
+    "data/processed/employment_monthly.metadata.json": "735e497fcb34f7f97394b061042df87a81752ab2cc81cdcc9c12ea631f67adb2",
+    "data/processed/employment_quality.csv": "182d970b2f7aa91d435f24a0ff2107ef173935d70a9dd80099330e268dcdbc4a",
+    "data/processed/first_release_targets.csv": "43dc95ab1a60783375d8ed2dd359322dc924cc3a5a2046f8117e09b2dd464573",
+    "data/processed/fomc_information_panel.csv": "c2520d2e9f7da5168dd2374326289927247d6b26cf1e3a6baed69d6944512e91",
+    "data/processed/realtime_build_checks.csv": "0719426272b81b7282206ff55a40ebfe6da2a0d617ce9fd26489c9c764aa9b65",
+    "data/processed/realtime_data.metadata.json": "d0613fb593cbd6bb4e4e61c0ee7804981b3667779aafad72c6eec6bcb44ed055",
+    "data/processed/realtime_data_sources.csv": "bcc410ba4e3b86b5c653a1d26db0463d4c4d0062757dc755436131197bc39583",
+    "data/processed/vintages_long.csv": "1a78ff0de5427d05c674961cc00b58e594db4a511c5b4e9c9428e6dea5da996c",
+    "data/processed/vintages_long.metadata.json": "441d713b33871317d7a7644d81e3ccb57c22d7ac95ebf61b7de703474cfedd07",
+    "data/processed/vintages_quality.csv": "86fd49d893af619c8a388c0eecf8150a97222ee78bc978c1d74136ab0a71f047",
+    "forecast_employment.py": "12f52a7e5ed08708d4b1e3e958e50640fc456efbf0409bd8608ebd5e8cd9bea2",
+    "make_future_forecast.py": "696fb021d7ea135197b4b5da57ea8da81a9cc82b3d1122ddef55ee4bb9be9400",
+    "requirements.txt": "47f0aa43e6a658000e128de77661057f0f758567404d27f1c677886a25cdb851",
+    "results/forecast_run.metadata.json": "7b7f3110d48226cfdd2b9cd1da40c3ac889bfd939ef50fa8c5389296563a3f2d",
+    "results/frozen_model_spec.json": "e6e3bc3fe7122214da34b3c361062fe2296dfd28791705c2199e82ee1557bcf3",
+    "results/test_metrics.csv": "1f82d0e06d91828fd81ee296f8c5f874f79c331ebc00fe9d8f9127547699c59f",
+    "results/test_predictions.csv": "92ea59446ade3ec36a593d7fdbba1f6d3f80c7667c677b1ad1bac620f9062626",
+    "results/training_audit.csv": "d619cef9ce883fae5593ef00164cfca67838dd05b223e90eb3b7bab0fe637300",
+    "results/training_sensitivity_metrics.csv": "e417aaf9839db445a14e4204b1558608e5453f6a0e7ee5eb378828d20651520f",
+    "results/training_sensitivity_predictions.csv": "6d049aa5f7abff54103b1b5e66a63b33249d8b84543bec4a03934e1738c03894",
+    "results/validation_predictions.csv": "14002e52b93c57672113efef5be97fce35c5cbe473ede65e98f14e1bffc8153b",
+    "results/validation_scores.csv": "2829b8265221fef98955eb6de509c186a77eb2c760fd671bdff0497f2b983f21"
+  },
+  "status": "COMPLETE",
+  "training_availability": "Target first-release time < fit cutoff; original origin cutoff < fit cutoff"
+}
