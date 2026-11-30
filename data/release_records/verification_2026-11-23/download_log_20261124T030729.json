@@ -8583,7 +8583,7 @@
     "response_bytes": 86949,
     "response_sha256": "827c70ee88701c189693567d048a96bd1b252159c9ca2be91aba8649576f8082",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/PAYEMS.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/PAYEMS.html"
   },
   {
     "kind": "fred",
@@ -8596,7 +8596,7 @@
     "response_bytes": 76594,
     "response_sha256": "995a7b3a744eaca8ef29f5f91b890ec60f93cf46f8261f7f791770722f63a008",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USMINE.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USMINE.html"
   },
   {
     "kind": "fred",
@@ -8609,7 +8609,7 @@
     "response_bytes": 78988,
     "response_sha256": "072169b1b9e5f93f45462631e85f9dbb02280364039e9a0bba3ef71d97b1d932",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USCONS.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USCONS.html"
   },
   {
     "kind": "fred",
@@ -8622,7 +8622,7 @@
     "response_bytes": 78109,
     "response_sha256": "34178a1ddd0b6816800261f184facd1a8ceed8370984ba8a9efae16dc0d8cf01",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/MANEMP.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/MANEMP.html"
   },
   {
     "kind": "fred",
@@ -8635,7 +8635,7 @@
     "response_bytes": 76419,
     "response_sha256": "8e3177c5739840f5fa5c5174a9c67b6adc5c07b2c515b81bff5f8cf0b593fde1",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USTPU.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USTPU.html"
   },
   {
     "kind": "fred",
@@ -8648,7 +8648,7 @@
     "response_bytes": 78560,
     "response_sha256": "b661ec9ca5fb6020ef56584937452bd7ad6bc7d892e10829652a24be1f5359f1",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USINFO.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USINFO.html"
   },
   {
     "kind": "fred",
@@ -8661,7 +8661,7 @@
     "response_bytes": 78072,
     "response_sha256": "59ebda398fa84d30b52e7b7171e6236e5d29560821d121295b768a28cee197b1",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USFIRE.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USFIRE.html"
   },
   {
     "kind": "fred",
@@ -8674,7 +8674,7 @@
     "response_bytes": 77249,
     "response_sha256": "78aaf80a06272e8affb5ea2ded21b3b0c6805d1f50d9f36b1a57ad8f2a6a2a92",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USPBS.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USPBS.html"
   },
   {
     "kind": "fred",
@@ -8687,7 +8687,7 @@
     "response_bytes": 78642,
     "response_sha256": "3abdeec69bc31b998181f00ec713ede517b076886b2c11f9ab9de6b0a2647222",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USEHS.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USEHS.html"
   },
   {
     "kind": "fred",
@@ -8700,7 +8700,7 @@
     "response_bytes": 76976,
     "response_sha256": "c489169cb68d6d6f87b13cc834acd91d44beb971597d8b504f5f65968879d999",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USLAH.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USLAH.html"
   },
   {
     "kind": "fred",
@@ -8713,7 +8713,7 @@
     "response_bytes": 76801,
     "response_sha256": "2e9067a71cd858c3ef8e0162c73c8c3012fe248a14d5a01f84bffde6437459b7",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USSERV.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USSERV.html"
   },
   {
     "kind": "fred",
@@ -8726,7 +8726,7 @@
     "response_bytes": 78976,
     "response_sha256": "7d2205a0b5407766bb0c351f33283a77be0dd8fae8ea3745f13eef9a31d24674",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/USGOVT.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/USGOVT.html"
   },
   {
     "kind": "fred",
@@ -8739,7 +8739,7 @@
     "response_bytes": 94108,
     "response_sha256": "11c6b6aa7ed99c44631bab3d021ea851e53c3938ed2d46c2e172458509f4f04b",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/UNRATE.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/UNRATE.html"
   },
   {
     "kind": "fred",
@@ -8752,7 +8752,7 @@
     "response_bytes": 77199,
     "response_sha256": "d1035034617841c8822855c4734b1a8600ae84ba8afd85d1c3bafbfd934d9815",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/ICSA.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/ICSA.html"
   },
   {
     "kind": "fred",
@@ -8765,7 +8765,7 @@
     "response_bytes": 83494,
     "response_sha256": "00149a28489c218198975ca5828204182ae5acfabfc61e4c0b08e942203763fc",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/CPIAUCNS.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/CPIAUCNS.html"
   },
   {
     "kind": "fred",
@@ -8778,7 +8778,7 @@
     "response_bytes": 77580,
     "response_sha256": "a901072a5a672af86cea2548b93b716f909b5a80226c2193fc66fc2bd0202d23",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/DFEDTARL.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/DFEDTARL.html"
   },
   {
     "kind": "fred",
@@ -8791,7 +8791,7 @@
     "response_bytes": 77673,
     "response_sha256": "70cc6d3a7d7cfad3407fd645d8b304c97c1cd4c6a6995cb984d8fd6f2d513d80",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fred/DFEDTARU.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fred/DFEDTARU.html"
   },
   {
     "kind": "minutes",
@@ -8924,7 +8924,7 @@
     "response_bytes": 82745,
     "response_sha256": "53dd84bbb21029d5612f291a57f2239d49e52861129a0475ce28460287c6666f",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fed_extra/20200331.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fed_extra/20200331.html"
   },
   {
     "kind": "fed_extra",
@@ -8937,7 +8937,7 @@
     "response_bytes": 86106,
     "response_sha256": "9b488290448f0fb0654acfc356f565d814c3a9603dbdf134d55bab75375c3d98",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fed_extra/20200827.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fed_extra/20200827.html"
   },
   {
     "kind": "fed_extra",
@@ -8950,6 +8950,6 @@
     "response_bytes": 83013,
     "response_sha256": "0d6b2509e8365b0e1b0cd2536474d702346a0ec3e6997821372d49fd0ef0ff58",
     "status": "DOWNLOADED",
-    "saved_path": "/Users/bookshelf/Documents/GitHub/nonfarm-data-verification-work/project/data/release_records/verification_2026-11-23/fed_extra/20250822.html"
+    "saved_path": "data/release_records/verification_2026-11-23/fed_extra/20250822.html"
   }
 ]
