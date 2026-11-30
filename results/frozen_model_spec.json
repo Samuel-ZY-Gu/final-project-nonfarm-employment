@@ -1,0 +1,95 @@
+{
+  "actual_units": "thousands of persons",
+  "candidate_p": [
+    1,
+    2,
+    3
+  ],
+  "code_sha256": "12f52a7e5ed08708d4b1e3e958e50640fc456efbf0409bd8608ebd5e8cd9bea2",
+  "created_at_utc": "2026-11-29T02:43:59.661781+00:00",
+  "dense_rank_cutoff": "max(n_training_rows, n_features) * float64 machine epsilon; scikit-learn 1.6.1 behavior",
+  "environment": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "error_definition": "prediction minus actual",
+  "estimator": "sklearn.linear_model.LinearRegression",
+  "feature_policy": "Original-origin values; all six features finite; no deletion, filling or revised snapshots",
+  "feature_units": {
+    "claims_reference_change": "persons",
+    "cpi_yoy": "percent",
+    "payroll_change_lag0": "thousands of persons",
+    "payroll_change_lag1": "thousands of persons",
+    "payroll_change_lag2": "thousands of persons",
+    "unrate_monthly_change": "percentage points per month"
+  },
+  "fit_intercept": true,
+  "future_forecasts": "Not generated here; require the linked COMPLETE run manifest",
+  "horizons": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "inputs_sha256": {
+    "data/processed/employment_forecast_panel.csv": "0e9c1785248201c6663055372cff3c7b928d422ddd957effb7a2e32327736474",
+    "data/processed/first_release_targets.csv": "43dc95ab1a60783375d8ed2dd359322dc924cc3a5a2046f8117e09b2dd464573"
+  },
+  "mean_mae_by_p": {
+    "1": 86.49135901252313,
+    "2": 82.04494532808226,
+    "3": 77.37590836543932
+  },
+  "model_variables": {
+    "employment_only": [
+      "payroll_change_lag0",
+      "payroll_change_lag1",
+      "payroll_change_lag2"
+    ],
+    "full": [
+      "payroll_change_lag0",
+      "payroll_change_lag1",
+      "payroll_change_lag2",
+      "unrate_monthly_change",
+      "claims_reference_change",
+      "cpi_yoy"
+    ],
+    "naive": [
+      "payroll_change_lag0"
+    ]
+  },
+  "pandemic_end_by_rule": {
+    "no_exclusion": null,
+    "primary": "2021-12",
+    "shorter_exclusion": "2021-06"
+  },
+  "pandemic_exclusion": "Exclude if either anchor or target month is inside the inclusive interval",
+  "pandemic_start": "2020-03",
+  "prediction_method": "Separate direct regression for each horizon",
+  "primary_pandemic_rule": "primary",
+  "revised_actual_scoring": "Deferred to validate_results.py; predictions are not refitted",
+  "schema_version": 1,
+  "selected_p": 3,
+  "selection_criterion": "Equal-weight mean of four unrounded employment-only horizon MAEs",
+  "selection_cutoff_datetime_et": "2024-10-04T09:00:00-04:00",
+  "sensitivity_policy": "Same selected p and test rows; only employment_only and full regressions",
+  "status": "FROZEN",
+  "test_target_range": [
+    "2025-01",
+    "2026-10"
+  ],
+  "tie_break": "Smaller p",
+  "train_anchor_start": "2015-01",
+  "training_availability": "Target first-release timestamp < fit cutoff; original origin cutoff < fit cutoff",
+  "validation_artifacts_sha256": {
+    "validation_predictions.csv": "14002e52b93c57672113efef5be97fce35c5cbe473ede65e98f14e1bffc8153b",
+    "validation_scores.csv": "2829b8265221fef98955eb6de509c186a77eb2c760fd671bdff0497f2b983f21"
+  },
+  "validation_target_range": [
+    "2022-01",
+    "2024-09"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "artifacts_sha256": {
+    "frozen_model_spec.json": "e6e3bc3fe7122214da34b3c361062fe2296dfd28791705c2199e82ee1557bcf3",
+    "test_metrics.csv": "1f82d0e06d91828fd81ee296f8c5f874f79c331ebc00fe9d8f9127547699c59f",
+    "test_predictions.csv": "92ea59446ade3ec36a593d7fdbba1f6d3f80c7667c677b1ad1bac620f9062626",
+    "training_audit.csv": "d619cef9ce883fae5593ef00164cfca67838dd05b223e90eb3b7bab0fe637300",
+    "training_sensitivity_metrics.csv": "e417aaf9839db445a14e4204b1558608e5453f6a0e7ee5eb378828d20651520f",
+    "training_sensitivity_predictions.csv": "6d049aa5f7abff54103b1b5e66a63b33249d8b84543bec4a03934e1738c03894",
+    "validation_predictions.csv": "14002e52b93c57672113efef5be97fce35c5cbe473ede65e98f14e1bffc8153b",
+    "validation_scores.csv": "2829b8265221fef98955eb6de509c186a77eb2c760fd671bdff0497f2b983f21"
+  },
+  "automated_checks": {
+    "feature_rows_removed": 0,
+    "first_test_h1_n_train": 93,
+    "first_test_h4_n_train": 87,
+    "same_day_0830_target_in_0900_training": true
+  },
+  "code_sha256": "12f52a7e5ed08708d4b1e3e958e50640fc456efbf0409bd8608ebd5e8cd9bea2",
+  "content_sha256": "49b4817f3adc43e2fd6686e165d761cf46d7ca9f9473ced092435c3a59bf13bd",
+  "created_at_utc": "2026-11-29T02:44:00.386762+00:00",
+  "environment": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "input_panel_count": 564,
+  "input_target_count": 142,
+  "inputs_sha256": {
+    "data/processed/employment_forecast_panel.csv": "0e9c1785248201c6663055372cff3c7b928d422ddd957effb7a2e32327736474",
+    "data/processed/first_release_targets.csv": "43dc95ab1a60783375d8ed2dd359322dc924cc3a5a2046f8117e09b2dd464573"
+  },
+  "row_counts": {
+    "test_metrics.csv": 12,
+    "test_predictions.csv": 252,
+    "training_audit.csv": 374,
+    "training_sensitivity_metrics.csv": 16,
+    "training_sensitivity_predictions.csv": 336,
+    "validation_predictions.csv": 366,
+    "validation_scores.csv": 12
+  },
+  "schema_version": 1,
+  "selected_p": 3,
+  "status": "COMPLETE"
+}
