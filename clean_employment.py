@@ -68,6 +68,26 @@ def clean_series(path, series_id, expected_dates):
     return data, quality
 
 
+def _verify_frozen(csv_outputs, metadata_name, provenance):
+    """Verify the complete owned bundle without refreshing any file."""
+    paths = [OUTPUT_DIR / name for name in (*csv_outputs, metadata_name)]
+    present = [path.exists() or path.is_symlink() for path in paths]
+    if not any(present):
+        return False
+    if not all(present):
+        raise FileExistsError("Partial cleaning outputs exist; no files will be overwritten.")
+    saved = json.loads((OUTPUT_DIR / metadata_name).read_text(encoding="utf-8"))
+    volatile = {"created_at_utc", "pandas_version", "numpy_version"}
+    if set(saved) != set(provenance) or {
+        key: value for key, value in saved.items() if key not in volatile
+    } != {key: value for key, value in provenance.items() if key not in volatile}:
+        raise ValueError("Frozen cleaning metadata or source hashes differ; no files will be overwritten.")
+    for name, content in csv_outputs.items():
+        if (OUTPUT_DIR / name).read_bytes() != content:
+            raise ValueError(f"Frozen output differs from recomputed CSV: {name}.")
+    return True
+
+
 def main():
     expected_dates = pd.date_range(START_DATE, END_DATE, freq="MS")
     metadata = pd.read_csv(METADATA_PATH, encoding="utf-8-sig")
@@ -104,13 +124,11 @@ def main():
             f"Sector totals do not match PAYEMS. Maximum difference: {max_difference} thousand."
         )
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     monthly_table = employment.reset_index()
-    output_path = OUTPUT_DIR / "employment_monthly.csv"
-    monthly_table.to_csv(output_path, index=False, date_format="%Y-%m-%d")
-    pd.DataFrame(quality_records).to_csv(
-        OUTPUT_DIR / "employment_quality.csv", index=False
-    )
+    csv_outputs = {
+        "employment_monthly.csv": monthly_table.to_csv(index=False, date_format="%Y-%m-%d").encode("utf-8"),
+        "employment_quality.csv": pd.DataFrame(quality_records).to_csv(index=False).encode("utf-8"),
+    }
 
     provenance = {
         "dataset_role": "descriptive_snapshot",
@@ -124,15 +142,22 @@ def main():
         "source_directory": str(RAW_DIR.relative_to(PROJECT_DIR)),
         "source_files": {r["series_id"]: r["source_sha256"] for r in quality_records},
         "metadata_source_sha256": hashlib.sha256(METADATA_PATH.read_bytes()).hexdigest(),
-        "output_sha256": hashlib.sha256(output_path.read_bytes()).hexdigest(),
+        "output_sha256": hashlib.sha256(csv_outputs["employment_monthly.csv"]).hexdigest(),
         "max_sector_difference_thousands": max_difference,
         "pandas_version": pd.__version__,
         "numpy_version": np.__version__,
         "notes": "Revised snapshots; not historical forecasting or FOMC predictors.",
     }
-    (OUTPUT_DIR / "employment_monthly.metadata.json").write_text(
-        json.dumps(provenance, indent=2) + "\n", encoding="utf-8"
-    )
+    metadata_name = "employment_monthly.metadata.json"
+    if _verify_frozen(csv_outputs, metadata_name, provenance):
+        print("Employment cleaning outputs verified; no files changed.")
+        return
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    for name, content in csv_outputs.items():
+        with (OUTPUT_DIR / name).open("xb") as stream:
+            stream.write(content)
+    with (OUTPUT_DIR / metadata_name).open("x", encoding="utf-8") as stream:
+        stream.write(json.dumps(provenance, indent=2) + "\n")
 
     print("Employment cleaning completed.")
     print("Series:", len(SERIES_IDS))
