@@ -1,0 +1,98 @@
+{
+  "content_sha256": "c2646d29c2024f79ddfd54a83413905a33ad08384a7b4fbd8fedc21b0cda718d",
+  "created_at_utc": "2026-12-01T15:30:31.211749+00:00",
+  "diagnostic_note": "Revised-snapshot diagnostic, not a real-time backtest; no real-time metrics were read or combined.",
+  "environment": {
+    "Pillow": "11.3.0",
+    "matplotlib": "3.9.4",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "python": "3.9.6"
+  },
+  "figure_table_sources": {
+    "figures/employment_analysis_sector_recovery.png": "results/employment_analysis_sector_summary.csv"
+  },
+  "image_hash_role": "Recorded at creation only; existing image hashes are intentionally not compared.",
+  "input_processed_created_at_utc": "2026-11-24T07:59:07.733864+00:00",
+  "input_sha256": {
+    "data/processed/employment_monthly.csv": "f081acad89510e478f74098439ac0a009d0a0ee0bd110cac8e52ac21bce9695d",
+    "data/processed/employment_monthly.metadata.json": "735e497fcb34f7f97394b061042df87a81752ab2cc81cdcc9c12ea631f67adb2",
+    "data/processed/employment_quality.csv": "182d970b2f7aa91d435f24a0ff2107ef173935d70a9dd80099330e268dcdbc4a"
+  },
+  "output_sha256": {
+    "figures/employment_analysis_figure1.png": "b12d4aa6400f8a92b2f9a5ed19acb95ba17d212969fc760ca9cbb985a7f83f64",
+    "figures/employment_analysis_monthly_change.png": "eae78479dd7711c9e0e2ff74fbcb790a531743843df9b22121fcd8d3f066f1cb",
+    "figures/employment_analysis_sector_indices.png": "ce287e731dcc9fb9ee10e9157cdf3316349d647f18fc18d43148585d4aae9c12",
+    "figures/employment_analysis_sector_recovery.png": "de6522a7e26cb1dd46354caaa31b36adf2f22cc8be3d2c21e3ce044e9ba1d581",
+    "results/employment_analysis_descriptive.csv": "d4a156b6bc09b6ecc4d09ca02d7096a5730f0060ee091038b14871251c918e50",
+    "results/employment_analysis_naive_check.csv": "ef36f93208103c8e7dc451c58dc5f028f3185701e1cdedb6401aa6e2989a5db4",
+    "results/employment_analysis_naive_metrics.csv": "e29e5faa9eee19635d59c033294a415d7c71eebe7c181dffd2294ac939f41903",
+    "results/employment_analysis_sector_summary.csv": "9588ac60db6725426b4ab2856430af3fead7f74e938e7c178c9fcf6b0595757f",
+    "results/employment_analysis_total_summary.csv": "3bcb4527d31c6012988876666e9c1bb5fe7b1bf4c77025aa520814bad5e40e86"
+  },
+  "row_counts": {
+    "results/employment_analysis_descriptive.csv": 6,
+    "results/employment_analysis_naive_check.csv": 22,
+    "results/employment_analysis_naive_metrics.csv": 1,
+    "results/employment_analysis_sector_summary.csv": 11,
+    "results/employment_analysis_total_summary.csv": 1
+  },
+  "schema_version": 1,
+  "script_sha256": "601bfb502296d633691391c9e147200a9e30aebc1ef2195469886e3dc680be51",
+  "snapshot_date_basis": "Proposal reference date; separate from input processing and analysis generation times.",
+  "specification": {
+    "baseline_month": "2020-02-01",
+    "csv_float_format": "%.17g",
+    "dataset_role": "descriptive_revised_snapshot",
+    "descriptive_std_ddof": 1,
+    "diagnostic_basis": "revised_snapshot_diagnostic",
+    "diagnostic_error": "actual - prediction",
+    "diagnostic_targets": [
+      "2025-01",
+      "2026-10"
+    ],
+    "difference_policy": "full history before sample selection",
+    "figure_dpi": 300,
+    "figure_sizes_inches": {
+      "figures/employment_analysis_figure1.png": [
+        8.0,
+        5.0
+      ],
+      "figures/employment_analysis_monthly_change.png": [
+        8.0,
+        6.6
+      ],
+      "figures/employment_analysis_sector_indices.png": [
+        8.5,
+        9.7
+      ],
+      "figures/employment_analysis_sector_recovery.png": [
+        8.5,
+        7.8
+      ]
+    },
+    "font_family": "DejaVu Sans",
+    "monthly_zoom": [
+      -1000,
+      1000
+    ],
+    "png_software_metadata": "omitted",
+    "png_verification": "existence and nonempty only; creation hashes are provenance, not verification gates",
+    "quantile_method": "linear",
+    "recovery_months_from": "2020-02",
+    "recovery_search": "strictly after trough, through 2026-10",
+    "sector_plot_order": "decline_pct descending, sector_code ascending",
+    "sector_recovery_comparison": ">=",
+    "snapshot_reference_date": "2026-11-21",
+    "study_end": "2026-10-01",
+    "study_start": "2015-01-01",
+    "total_recovery_comparison": ">",
+    "trough_ties": "earliest month",
+    "trough_window": [
+      "2020-03-01",
+      "2021-12-01"
+    ],
+    "unrecovered_values": "blank month/count; recovered=False"
+  },
+  "status": "COMPLETE"
+}

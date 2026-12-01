@@ -1,0 +1,2 @@
+series_id,baseline_month,baseline_level,trough_month,trough_level,decline_thousands,decline_pct,boundary_trough,recovery_month,recovery_level,recovery_months,recovered,recovery_comparison,endpoint_month,endpoint_level
+PAYEMS,2020-02,152293,2020-04,130426,21867,14.358506300355236,False,2022-06,152358,28,True,>,2026-10,159293

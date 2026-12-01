@@ -1,0 +1,12 @@
+sector_code,sector_name,baseline_month,baseline_level,trough_month,trough_level,decline_thousands,decline_pct,boundary_trough,recovery_month,recovery_level,recovery_months,recovered
+USMINE,Mining and logging,2020-02,684,2021-02,539,145,21.198830409356724,False,,,,False
+USCONS,Construction,2020-02,7610,2020-04,6522,1088,14.296977660972404,False,2022-02,7651,24,True
+MANEMP,Manufacturing,2020-02,12743,2020-04,11382,1361,10.680373538413246,False,2022-06,12767,28,True
+USTPU,"Trade, transportation, and utilities",2020-02,27738,2020-04,24564,3174,11.442786069651742,False,2021-09,27832,19,True
+USINFO,Information,2020-02,2910,2020-05,2609,301,10.343642611683849,False,2021-09,2917,19,True
+USFIRE,Financial activities,2020-02,8872,2020-04,8592,280,3.1559963931469794,False,2021-10,8879,20,True
+USPBS,Professional and business services,2020-02,21483,2020-04,19223,2260,10.519946003816971,False,2021-08,21535,18,True
+USEHS,Private education and health services,2020-02,24573,2020-04,21742,2831,11.520774834167582,False,2022-10,24642,32,True
+USLAH,Leisure and hospitality,2020-02,16889,2020-04,8719,8170,48.374681745514835,False,2025-09,16907,67,True
+USSERV,Other services,2020-02,5934,2020-04,4511,1423,23.980451634647793,False,2024-03,5943,49,True
+USGOVT,Government,2020-02,22857,2020-05,21393,1464,6.4050400315001967,False,2023-08,22907,42,True

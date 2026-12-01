@@ -1,0 +1,2 @@
+evaluation_basis,method,target_start,target_end,n_predictions,mae,rmse,error_definition,snapshot_reference_date,units
+revised_snapshot_diagnostic,naive_previous_month_change,2025-01,2026-10,22,131.90909090909091,162.16461894125868,actual - prediction,2026-11-21,thousands of persons
