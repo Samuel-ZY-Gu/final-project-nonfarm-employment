@@ -1,0 +1,169 @@
+{
+  "completed_at_utc": "2026-12-02T07:51:41.329687+00:00",
+  "environment": {
+    "matplotlib": "3.9.4",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "generation_started_at_utc": "2026-12-02T07:51:32.740967+00:00",
+  "input_sha256": {
+    "data/processed/fomc_information_panel.csv": "c2520d2e9f7da5168dd2374326289927247d6b26cf1e3a6baed69d6944512e91",
+    "results/fomc_baseline_predictions.csv": "5623207d9de5a7f435bf80845b403f41c545373ff298947bbb041d4acdcb6d71"
+  },
+  "metadata_payload_sha256": "50e7f96817195fa28576d73c1ef383a4fe6e58fac531af2dd93a43798e35492c",
+  "outputs": {
+    "figures/fomc_extension_taylor_rules.png": {
+      "rows": null,
+      "sha256": "c1a1b1d36cdd0e7c165c4a8b60844c0be361785a3c42754f88940fe8615d6dc5",
+      "verification": "existence_only"
+    },
+    "figures/fomc_extension_turning_points.png": {
+      "rows": null,
+      "sha256": "24b1a9ca18b544c7c6d7ba0adc51fe2c7e2ef60ca19165144d2266497649a67d",
+      "verification": "existence_only"
+    },
+    "results/fomc_extension_comparison.csv": {
+      "rows": 14,
+      "sha256": "b0dfbff66d67a647286394ef25eab0d37a86d48a95ce6f6fefc1f2f0a748748a",
+      "verification": "numeric_tolerance; SHA256 is a generation record"
+    },
+    "results/fomc_extension_confusion_matrices.csv": {
+      "rows": 126,
+      "sha256": "ef93b16f828d54f03d83ff17c0a7be46ad3b8d9f880859b941789b5a4f849b37",
+      "verification": "numeric_tolerance; SHA256 is a generation record"
+    },
+    "results/fomc_extension_mcnemar.csv": {
+      "rows": 12,
+      "sha256": "c203c0d653b5f8d94a05eaffdede2f0ee93207fbc5979c54185e6f56419a1653",
+      "verification": "numeric_tolerance; SHA256 is a generation record"
+    },
+    "results/fomc_extension_predictions.csv": {
+      "rows": 480,
+      "sha256": "ba2f11462239a059fbf45360192f14aab126ee673d1ca0817176c8bbed72f4c5",
+      "verification": "generation_sha256_and_numeric"
+    },
+    "results/fomc_extension_taylor_rules.csv": {
+      "rows": 192,
+      "sha256": "c4ab5699600c4d00f7831143c6fc183a799dcbcbcb2805b914600bfa333da745",
+      "verification": "numeric_tolerance; SHA256 is a generation record"
+    },
+    "results/fomc_extension_training_audit.csv": {
+      "rows": 224,
+      "sha256": "44f7e0e12ec0c5b1315c284aff1e9dd3e5e59fbcb0f7f1606921c13028bc4acf",
+      "verification": "generation_sha256_and_numeric"
+    },
+    "results/fomc_extension_turning_points.csv": {
+      "rows": 15,
+      "sha256": "ad4eaf5997c277ee5e3b10e74b0463d17512578c75b1064323b04b05dafdc9e1",
+      "verification": "numeric_tolerance; SHA256 is a generation record"
+    }
+  },
+  "schema_version": 1,
+  "script": "analyze_fomc_extension.py",
+  "script_sha256": "c764d6d98367831740a8a8fbef14b9117ce9b4c63a51c8ae8a664f7c4c38a45d",
+  "settings_locked_at_utc": "2026-12-02T07:38:03.250625+00:00",
+  "specification": {
+    "evaluation": {
+      "auxiliary": "ordinary unweighted accuracy",
+      "baselines": "imported unchanged; majority ties prefer Hold, then Cut, then Hike",
+      "classes_and_matrix_order": [
+        "Hike",
+        "Cut",
+        "Hold"
+      ],
+      "emergencies": "both March 2020 cuts retained in both groups",
+      "groups": {
+        "all": 64,
+        "exclude_elb": 48
+      },
+      "primary": "balanced accuracy: mean recall over present true classes only"
+    },
+    "features": {
+      "claims_reference_change": "persons",
+      "cpi_yoy": "percent",
+      "payroll_change_lag0": "thousands of persons",
+      "unrate_monthly_change": "percentage points per month"
+    },
+    "figures": {
+      "dpi": 300,
+      "font": "bundled DejaVu Sans",
+      "payroll_detail_ylim": [
+        -500,
+        700
+      ],
+      "software_metadata": "omitted",
+      "units": "thousands of persons"
+    },
+    "interpretation": "Statistical associations and descriptive comparisons only; no causal claims.",
+    "logit": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "fit_intercept": true,
+      "max_iter": 5000,
+      "multi_class": "multinomial",
+      "penalty": "l2",
+      "probability_ties": "sklearn predict order, not reordered probability argmax",
+      "solver": "lbfgs",
+      "tol": 1e-08,
+      "warm_start": false
+    },
+    "paired_tests": {
+      "adjustment": "Holm across all 12 tests together",
+      "alpha": 0.05,
+      "cells": {
+        "a": "both correct",
+        "b": "model correct, reference wrong",
+        "c": "model wrong, reference correct",
+        "d": "both wrong"
+      },
+      "family_size": 12,
+      "limitations": "Tests compare ordinary correctness, not balanced accuracy. Small samples limit power; serial dependence may violate the conditional binomial assumptions. Nonsignificance does not establish equivalence.",
+      "reference": "previous_decision",
+      "test": "scipy.stats.binomtest(b, b+c, p=0.5, alternative=two-sided)",
+      "zero_discordant": "p=1"
+    },
+    "status": "Retrospective exploratory extension, not preregistered.",
+    "taylor": {
+      "action_gap_threshold_pp": 0.25,
+      "elb_action": "raw Cut becomes Hold",
+      "formula": "r_star + pi + 0.5*(pi-2) + 0.5*2*(4-u)",
+      "inflation_target": 2.0,
+      "limitations": "CPI proxies for the PCE objective. The gap-to-action mapping omits interest-rate smoothing and may repeatedly predict Hike or Cut while a gap persists. Parameters are illustrative.",
+      "r_star_main": 1.0,
+      "r_star_sensitivity": 2.0,
+      "raw_rate": "not floored or bounded",
+      "threshold_equality": "Hold",
+      "u_star": 4.0
+    },
+    "timing_note": "Settings were chosen after seeing baseline results and a score-free fitting preflight, before formal extension evaluation. No settings are selected using extension accuracy or significance.",
+    "training": {
+      "cutoff": "strictly earlier statement timestamps; expanding history from 2015",
+      "dummies": [
+        "Hike",
+        "Cut",
+        "Hold"
+      ],
+      "dummy_scaling": "none; all three retained",
+      "first_row": "excluded from M1 and M2 because its predecessor is unknown",
+      "missing_class": "cannot be predicted; probability zero; actual remains scored",
+      "missing_features_or_failed_fit": "error, never silently skip",
+      "noelb": "filter both training and evaluation by the pre-statement ELB flag",
+      "previous_decision": "shift on all 96 meetings before any filtering",
+      "scaling": "training-only StandardScaler on four continuous features; ddof=0"
+    },
+    "turning_points": "evaluation-period actual class changes, including pauses; prior three full meetings",
+    "verification": {
+      "derived_csv": "exact structure/text/Boolean; numeric rtol=1e-12, atol=1e-12",
+      "fitted_artifacts": "strict generation SHA256 for predictions and training audit",
+      "metadata": "canonical bytes and payload SHA256",
+      "png": "existence only; generation hashes are provenance, not verification gates",
+      "runtime": "version differences warn; no sklearn or matplotlib import or refit",
+      "writes": "exclusive creation only; no overwrite or partial-bundle repair"
+    },
+    "warning_policy": "Only sklearn.linear_model._logistic FutureWarning for multi_class deprecation in 1.6.1 is suppressed. Explicit multinomial preserves multinomial two-class fitting. Other warnings remain visible; ConvergenceWarning aborts generation."
+  },
+  "status": "COMPLETE"
+}
