@@ -2,11 +2,13 @@
 
 import argparse
 from importlib.metadata import version
+import inspect
 import json
 import os
 from pathlib import Path
 import platform
 import uuid
+import warnings
 
 import numpy as np
 import pandas as pd
@@ -22,6 +24,8 @@ PROJECT_DIR = Path(__file__).resolve().parent
 STATEMENT_TIME = imports.STATEMENT_TIME
 REPLAY_TIME = pd.Timestamp('2026-10-28T14:00:00-04:00')
 TABLE_NAMES = ('information', 'predictions', 'training_audit', 'sources', 'cpi_selection', 'checks')
+GENERATION_ENVIRONMENT = {'python': '3.9.6', 'numpy': '2.0.2', 'pandas': '2.3.3',
+                          'scipy': '1.13.1', 'scikit-learn': '1.6.1'}
 FROZEN_FILES = (
     'data/processed/fomc_information_panel.csv', 'data/processed/vintages_long.csv',
     'data/processed/vintages_long.metadata.json', 'data/processed/realtime_data.metadata.json',
@@ -50,9 +54,8 @@ def _environment():
             ('numpy', 'pandas', 'scipy', 'scikit-learn')}}
 
 
-def _new_generation_runtime():
-    _require(_environment() == {'python': '3.9.6', 'numpy': '2.0.2', 'pandas': '2.3.3',
-                               'scipy': '1.13.1', 'scikit-learn': '1.6.1'},
+def _new_generation_runtime(mode):
+    _require(mode == 'REPLAY' or _environment() == GENERATION_ENVIRONMENT,
              'Generate with the fixed project virtual environment; verification supports other versions.')
 
 
@@ -180,8 +183,48 @@ def build_information_row(snapshot, context):
     return row, pd.DataFrame(evidence), attempts
 
 
-def predict_decisions(history, information):
+def _fit_replay_logit(training, current, *, use_previous):
+    """Keep the frozen fit unless a new sklearn API removed multi_class entirely."""
+    from sklearn.exceptions import ConvergenceWarning
+    from sklearn.linear_model import LogisticRegression
+    if 'multi_class' in inspect.signature(LogisticRegression).parameters:
+        fitted, audit = extension._fit_one_logit(training, current, use_previous=use_previous)
+        return fitted, {**audit, 'replay_fit_path': 'explicit_multi_class'}
+    _require(set(training['target_decision']) == set(baselines.CLASSES),
+             'Replay compatibility requires all three training classes; no alternative model is permitted.')
+    x, test_x, scaler = extension._design_matrices(training, current, use_previous=use_previous)
+    parameters = {key: value for key, value in extension._specification()['logit'].items()
+                  if key not in ('multi_class', 'probability_ties')}
+    estimator = LogisticRegression(**parameters)
+    with warnings.catch_warnings():
+        warnings.simplefilter('error', ConvergenceWarning)
+        estimator.fit(x, training['target_decision'].to_numpy())
+    _require(int(estimator.n_iter_.max()) < estimator.max_iter, 'The replay logit fit did not converge.')
+    probability = dict(zip(estimator.classes_, estimator.predict_proba(test_x)[0]))
+    predicted = str(estimator.predict(test_x)[0])
+    _require(predicted in probability and np.isfinite(list(probability.values())).all()
+             and np.isclose(sum(probability.values()), 1., rtol=0, atol=1e-12), 'Invalid replay probabilities.')
+    fitted = {'predicted_decision': predicted,
+              **{'probability_' + label.lower(): float(probability[label]) for label in baselines.CLASSES}}
+    audit = {'n_training': len(training), 'training_class_n': len(estimator.classes_),
+             'training_classes': '|'.join(baselines.CLASSES), 'absent_training_classes': '',
+             'fitted_class_order': '|'.join(estimator.classes_),
+             'training_first_date': training.iloc[0]['decision_date'], 'training_last_date': training.iloc[-1]['decision_date'],
+             'training_first_cutoff_et': training.iloc[0]['cutoff_datetime_et'],
+             'training_last_cutoff_et': training.iloc[-1]['cutoff_datetime_et'],
+             'n_features': x.shape[1], 'iterations': int(estimator.n_iter_.max()), 'converged': True,
+             'replay_fit_path': 'default_multinomial_three_classes'}
+    for label in baselines.CLASSES:
+        audit['training_' + label.lower() + '_n'] = int(training['target_decision'].eq(label).sum())
+    for index, feature in enumerate(extension.FEATURES):
+        audit[feature + '_training_mean'] = float(scaler.mean_[index])
+        audit[feature + '_training_scale'] = float(scaler.scale_[index])
+    return fitted, audit
+
+
+def predict_decisions(history, information, *, replay=False):
     """Use only previous outcomes; keep the unknown current outcome out of every fit."""
+    _require(not replay or information['mode'] == 'REPLAY', 'Replay compatibility is restricted to REPLAY information.')
     cutoff = pd.Timestamp(information['cutoff_datetime_et'])
     prior = history.loc[history['_statement_utc'] < cutoff]
     _require(len(prior) and not information['effective_lower_bound_flag'],
@@ -206,7 +249,8 @@ def predict_decisions(history, information):
         elif method in extension.LOGIT_METHODS:
             noelb = method.endswith('_noelb')
             train = extension.select_training_rows(history, current, noelb=noelb)
-            fitted, audit = extension._fit_one_logit(train, current, use_previous=method.startswith('logit_m2'))
+            fitter = _fit_replay_logit if replay else extension._fit_one_logit
+            fitted, audit = fitter(train, current, use_previous=method.startswith('logit_m2'))
             record.update(fitted, n_training=len(train))
             audits.append({'decision_date': information['decision_date'], 'method': method,
                            'cutoff_datetime_et': cutoff.isoformat(),
@@ -225,12 +269,16 @@ def predict_decisions(history, information):
     return pd.DataFrame(records.values()), pd.DataFrame(audits)
 
 
-def _comparison(group, field, actual, expected, method=''):
+def _comparison(group, field, actual, expected, method='', *, portable_replay=False):
     missing_actual, missing_expected = bool(pd.isna(actual)), bool(pd.isna(expected))
     if missing_actual or missing_expected:
         passed = (missing_actual or actual == '') and (missing_expected or expected == '')
     elif isinstance(expected, (float, np.floating)):
-        passed = np.isclose(float(actual), float(expected), rtol=1e-12, atol=1e-12)
+        if portable_replay:
+            passed = (np.isclose(float(actual), float(expected), rtol=0, atol=1e-6)
+                      if group in ('probability', 'training_audit') else actual == expected)
+        else:
+            passed = np.isclose(float(actual), float(expected), rtol=1e-12, atol=1e-12)
     else:
         passed = actual == expected
     return {'group': group, 'method': method, 'field': field, 'expected': '' if missing_expected else str(expected),
@@ -240,6 +288,11 @@ def _comparison(group, field, actual, expected, method=''):
 def replay_october_2026(manifest_path=None):
     """Rebuild October information and eight forecasts before joining its known truth."""
     history, provenance = load_frozen_context()
+    portable = provenance['environment'] != GENERATION_ENVIRONMENT
+    if portable:
+        print('Warning: replay environment differs from the frozen environment; '
+              'probabilities and floating fit-audit fields use atol=1e-6, rtol=0. '
+              'Information, decisions and training counts must match exactly.')
     if manifest_path is None:
         vintages = load_vintages(PROJECT_DIR/'data/processed/vintages_long.csv',
                                  PROJECT_DIR/'data/processed/vintages_long.metadata.json')
@@ -253,10 +306,11 @@ def replay_october_2026(manifest_path=None):
     context = {name: expected[name] for name in fields}
     context.update(mode='REPLAY', target_decision='')
     row, sources, cpi = build_information_row(snapshot, context)
-    predictions, audit = predict_decisions(history, row)
+    predictions, audit = predict_decisions(history, row, replay=True)
     row['target_decision'] = expected['target_decision']
     original_columns = pd.read_csv(PROJECT_DIR/'data/processed/fomc_information_panel.csv', nrows=0).columns
-    checks = [_comparison('information', name, row[name], expected[name]) for name in original_columns]
+    checks = [_comparison('information', name, row[name], expected[name], portable_replay=portable)
+              for name in original_columns]
     original_predictions = pd.read_csv(PROJECT_DIR/'results/fomc_extension_predictions.csv', float_precision='round_trip')
     original_predictions = original_predictions.loc[original_predictions['decision_date'].eq('2026-10-28')].set_index('method')
     original_audit = pd.read_csv(PROJECT_DIR/'results/fomc_extension_training_audit.csv', float_precision='round_trip')
@@ -266,12 +320,16 @@ def replay_october_2026(manifest_path=None):
         checks.append(_comparison('prediction', 'predicted_decision', record['predicted_decision'], original_predictions.loc[method, 'predicted_decision'], method))
         if method in extension.LOGIT_METHODS:
             for name in ('probability_hike', 'probability_cut', 'probability_hold'):
-                checks.append(_comparison('probability', name, record[name], original_predictions.loc[method, name], method))
+                checks.append(_comparison('probability', name, record[name], original_predictions.loc[method, name], method,
+                                          portable_replay=portable))
     for record in audit.to_dict('records'):
         for name in original_audit.columns:
             if name in record:
-                checks.append(_comparison('training_audit', name, record[name], original_audit.loc[record['method'], name], record['method']))
+                checks.append(_comparison('training_audit', name, record[name], original_audit.loc[record['method'], name],
+                                          record['method'], portable_replay=portable))
     checks = pd.DataFrame(checks)
+    checks['replay_logit_path'] = '|'.join(sorted(audit['replay_fit_path'].unique()))
+    checks['replay_sklearn_version'] = version('scikit-learn')
     _require(checks['passed'].all(), 'October replay differs: ' + checks.loc[~checks['passed']].to_string(index=False))
     tables = {'information': pd.DataFrame([row]), 'predictions': predictions, 'training_audit': audit,
               'sources': sources, 'cpi_selection': cpi, 'checks': checks}
@@ -289,7 +347,7 @@ def _output_paths(mode):
         paths = {name: imports._path('results/fomc_december_2026_' + name + '.csv') for name in TABLE_NAMES}
         paths['metadata'] = imports._path('results/fomc_december_2026.metadata.json')
     else:
-        parent = imports.TEST_DIRECTORY + '/' + mode
+        parent = imports.TEST_DIRECTORY + '/forecast_' + imports._sha(Path(__file__).read_bytes())[:12] + '/' + mode
         paths = {name: imports._path(parent + '/' + name + '.csv') for name in TABLE_NAMES}
         paths['metadata'] = imports._path(parent + '/forecast.metadata.json')
     return paths
@@ -309,7 +367,11 @@ def _specification():
             'time_policy': 'ALFRED export time, import time and release time are distinct. LIVE export/import/generation must precede statement.',
             'unknown_dates': 'Select visible historical vintages, inclusive=False. New versions retain date-only release evidence; unknown same-day times cause an error.',
             'exercise_policy': 'REPLAY and DRYRUN are never valid prospective forecasts; files are confined to the existing ignored test subtree.',
-            'environment_policy': 'Fixed generation versions; existing results verified by hashes without refitting, even after the deadline.',
+            'environment_policy': 'Fixed generation versions for DRYRUN/LIVE; REPLAY supports other installed environments. Existing outputs verify without refitting.',
+            'replay_comparison': {'matching_environment': {'rtol': 1e-12, 'atol': 1e-12},
+                                 'other_environment': {'information_decisions_counts': 'exact',
+                                                       'probabilities_and_float_fit_audit': {'rtol': 0, 'atol': 1e-6}}},
+            'replay_api_compatibility': 'Omit multi_class only if unsupported and all three training classes exist; retain frozen parameters and default multinomial objective. Never used in DRYRUN/LIVE.',
             'first_release_scoring': 'Date-only earliest-vintage candidates require separate initial-print verification; BLS PDF content is not parsed.',
             'statement_cutoff_et': STATEMENT_TIME.isoformat()}
 
@@ -492,7 +554,7 @@ def run_forecast(mode, manifest_path=None):
     if mode == 'LIVE':
         _check_live_window(started)
         _require(manifest_path is not None, 'LIVE requires an explicit completed import manifest.')
-    _new_generation_runtime()
+    _new_generation_runtime(mode)
     if mode == 'REPLAY':
         _require(manifest_path is None, 'Replay must use the frozen historical vintages.')
         tables, provenance = replay_october_2026()
