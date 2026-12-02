@@ -1,0 +1,13 @@
+population,group,decision_class,n,group_n,share,n_scheduled,n_emergency
+historical,all,Hike,21,96,0.21875,21,0
+historical,all,Cut,11,96,0.11458333333333333,9,2
+historical,all,Hold,64,96,0.66666666666666663,64,0
+historical,exclude_elb,Hike,19,72,0.2638888888888889,19,0
+historical,exclude_elb,Cut,11,72,0.15277777777777779,9,2
+historical,exclude_elb,Hold,42,72,0.58333333333333337,42,0
+evaluation,all,Hike,12,64,0.1875,12,0
+evaluation,all,Cut,11,64,0.171875,9,2
+evaluation,all,Hold,41,64,0.640625,41,0
+evaluation,exclude_elb,Hike,11,48,0.22916666666666666,11,0
+evaluation,exclude_elb,Cut,11,48,0.22916666666666666,9,2
+evaluation,exclude_elb,Hold,26,48,0.54166666666666663,26,0

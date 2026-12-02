@@ -1,0 +1,5 @@
+method,group,n,n_hike,n_cut,n_hold,n_emergency,n_classes_present,balanced_accuracy,accuracy,primary_metric,accuracy_role
+expanding_majority,all,64,12,11,41,2,3,0.33333333333333331,0.640625,balanced_accuracy,auxiliary
+expanding_majority,exclude_elb,48,11,11,26,2,3,0.33333333333333331,0.54166666666666663,balanced_accuracy,auxiliary
+previous_decision,all,64,12,11,41,2,3,0.73041389504804144,0.765625,balanced_accuracy,auxiliary
+previous_decision,exclude_elb,48,11,11,26,2,3,0.72843822843822847,0.72916666666666663,balanced_accuracy,auxiliary

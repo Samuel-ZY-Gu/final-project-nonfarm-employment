@@ -1,0 +1,106 @@
+{
+  "content_sha256": "0525704a2af1748db3404b345365152b53613d6b110d9da3309702e1f540b3a9",
+  "created_at_utc": "2026-12-02T04:50:13.833864+00:00",
+  "csv_hash_role": "Generation provenance only; verification compares exact structure/text and numeric values within the recorded tolerance.",
+  "environment": {
+    "matplotlib": "3.9.4",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1"
+  },
+  "image_hash_role": "Creation provenance only; verification checks file existence, not image bytes.",
+  "input_sha256": {
+    "data/processed/fomc_information_panel.csv": "c2520d2e9f7da5168dd2374326289927247d6b26cf1e3a6baed69d6944512e91"
+  },
+  "interpretation": "Statistical associations only; no causal interpretation.",
+  "output_sha256": {
+    "figures/fomc_policy_timeline.png": "6b144a62adb221699ffa5f371d8480ef433806bb865ce486a61b9c0f1ab79585",
+    "results/fomc_baseline_metrics.csv": "f8306aa29d9c65f0bd4c098e2aef5fdee0724c80c658ea26793a6e337e7381f7",
+    "results/fomc_baseline_predictions.csv": "5623207d9de5a7f435bf80845b403f41c545373ff298947bbb041d4acdcb6d71",
+    "results/fomc_confusion_matrices.csv": "6e3f032c0d689da2fba976765b182f0a55fddcd56967865be61a5236d7b79fa6",
+    "results/fomc_feature_summary.csv": "af586bc90da3223f5092763a1d29143fe5ba943e0525260de42671b6cc751d66",
+    "results/fomc_group_counts.csv": "ba58c20b6112924c5584ff4b151920ae946d44b17a4e99422ebe5b114f4507b2",
+    "results/fomc_information_age.csv": "38b7f2121ba8d48f8bfd7660a5d859507a447935dffaba7abe0dbb8b1db6b8f7"
+  },
+  "row_counts": {
+    "results/fomc_baseline_metrics.csv": 4,
+    "results/fomc_baseline_predictions.csv": 128,
+    "results/fomc_confusion_matrices.csv": 36,
+    "results/fomc_feature_summary.csv": 24,
+    "results/fomc_group_counts.csv": 12,
+    "results/fomc_information_age.csv": 96
+  },
+  "schema_version": 1,
+  "script_sha256": "8808da3177b28618c2bdbd65d085bae0e1f35f7378303bc45297b3237f09552c",
+  "specification": {
+    "absent_true_class_recall": "undefined; omit from balanced-accuracy mean, preserve matrix zero row",
+    "age_flag_comparisons": [
+      "month age >= 3",
+      "release age > 35 days"
+    ],
+    "age_flag_thresholds": {
+      "observation_months": 3,
+      "release_days": 35
+    },
+    "auxiliary_metric": "accuracy",
+    "class_order": [
+      "Hike",
+      "Cut",
+      "Hold"
+    ],
+    "confusion_orientation": "actual rows, predicted columns; fixed Hike, Cut, Hold order",
+    "csv_float_format": "%.17g",
+    "csv_verification": {
+      "atol": 1e-12,
+      "numeric_missing_values": "same positions",
+      "rtol": 1e-12,
+      "structure": "exact row/column order, headers and cell counts",
+      "text_and_boolean_values": "exact"
+    },
+    "descriptive_std_ddof": 1,
+    "elb_before_range_percent": [
+      0,
+      0.25
+    ],
+    "emergencies": [
+      "2020-03-03",
+      "2020-03-15"
+    ],
+    "evaluation_meetings": 64,
+    "evaluation_non_elb_meetings": 48,
+    "evaluation_start": "2019-01-30",
+    "feature_units": {
+      "claims_reference_change": "persons",
+      "cpi_yoy": "percent",
+      "payroll_change_lag0": "thousands of persons",
+      "unrate_monthly_change": "percentage points per month"
+    },
+    "figure_dpi": 300,
+    "figure_size_inches": [
+      8.5,
+      6.2
+    ],
+    "font_family": "DejaVu Sans",
+    "group_policy": "Generate one prediction set, then filter scores by the BEFORE-decision ELB flag.",
+    "historical_end": "2026-10-28",
+    "historical_meetings": 96,
+    "historical_start": "2015-01-28",
+    "history_policy": "All earlier meetings from 2015, including ELB and emergency decisions; strict statement-time ordering.",
+    "interpretation": "Statistical associations only; no causal interpretation.",
+    "majority_tie_priority": [
+      "Hold",
+      "Cut",
+      "Hike"
+    ],
+    "png_software_metadata": "omitted",
+    "png_verification": "file existence only; creation hash is provenance",
+    "primary_metric": "balanced_accuracy",
+    "quantile_method": "linear",
+    "threshold_effect_on_scores": "none",
+    "threshold_selection_note": "Thresholds were set after inspecting the panel; they are descriptive flags only and do not affect predictions, scoring or sample selection.",
+    "thresholds_chosen_after_inspection": true
+  },
+  "status": "COMPLETE",
+  "threshold_selection_note": "Thresholds were set after inspecting the panel; they are descriptive flags only and do not affect predictions, scoring or sample selection."
+}
