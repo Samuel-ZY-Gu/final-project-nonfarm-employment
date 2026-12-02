@@ -14,12 +14,12 @@ import pandas as pd
 import analyze_fomc as baselines
 import analyze_fomc_extension as extension
 from build_realtime_data import extract_features
-import download_post_cutoff_data as capture
+import download_post_cutoff_data as imports
 from realtime_utils import latest_nonmissing, load_vintages, select_visible_vintages
 
 
 PROJECT_DIR = Path(__file__).resolve().parent
-STATEMENT_TIME = capture.STATEMENT_TIME
+STATEMENT_TIME = imports.STATEMENT_TIME
 REPLAY_TIME = pd.Timestamp('2026-10-28T14:00:00-04:00')
 TABLE_NAMES = ('information', 'predictions', 'training_audit', 'sources', 'cpi_selection', 'checks')
 FROZEN_FILES = (
@@ -29,20 +29,20 @@ FROZEN_FILES = (
     'results/fomc_extension_predictions.csv', 'results/fomc_extension_training_audit.csv',
     'results/fomc_extension.metadata.json', 'analyze_fomc.py', 'analyze_fomc_extension.py',
     'realtime_utils.py', 'build_realtime_data.py', 'download_post_cutoff_data.py',
-    'forecast_fomc_december_2026.py',
+    'forecast_fomc_december_2026.py', 'clean_macro.py', 'data/manifests/release_calendar.csv',
 )
 
 
 def _require(condition, message):
-    capture._require(condition, message)
+    imports._require(condition, message)
 
 
 def _utc_now():
-    return capture._utc_now()
+    return imports._utc_now()
 
 
 def _hashes():
-    return {name: capture._sha(capture._path(name).read_bytes()) for name in FROZEN_FILES}
+    return {name: imports._sha(imports._path(name).read_bytes()) for name in FROZEN_FILES}
 
 
 def _environment():
@@ -57,11 +57,11 @@ def _new_generation_runtime():
 
 
 def _load_metadata(name, digest_key, *, zero_digest=False):
-    raw = capture._path(name).read_bytes()
+    raw = imports._path(name).read_bytes()
     data = json.loads(raw)
     payload = dict(data, **{digest_key: '0' * 64}) if zero_digest else {
         key: value for key, value in data.items() if key != digest_key}
-    _require(raw == capture._json_bytes(data) and data[digest_key] == capture._sha(capture._json_bytes(payload)),
+    _require(raw == imports._json_bytes(data) and data[digest_key] == imports._sha(imports._json_bytes(payload)),
              'Frozen metadata content differs: ' + name)
     return data
 
@@ -72,7 +72,7 @@ def load_frozen_context():
     rt = _load_metadata('data/processed/realtime_data.metadata.json', 'metadata_sha256', zero_digest=True)
     _require(rt['frozen'], 'The real-time panel must be frozen.')
     for name, digest in rt['source_files'].items():
-        _require(capture._sha(capture._path(name).read_bytes()) == digest, 'A frozen real-time source hash differs: ' + name)
+        _require(imports._sha(imports._path(name).read_bytes()) == digest, 'A frozen real-time source hash differs: ' + name)
     _require(rt['output_sha256']['fomc_information_panel.csv'] == before['data/processed/fomc_information_panel.csv'],
              'The historical FOMC panel hash differs.')
     base = _load_metadata('results/fomc_analysis.metadata.json', 'content_sha256')
@@ -90,27 +90,22 @@ def load_frozen_context():
                      'model_specification': spec['specification']}
 
 
-def load_captured_snapshot(manifest_path, *, mode):
-    """Use capture as availability proof, keeping unknown actual release dates null."""
-    frame, manifest = capture.load_bundle(manifest_path)
-    now = capture._timestamp(_utc_now())
-    completed = capture._timestamp(manifest['completed_at_utc'])
-    _require(manifest['mode'] == mode and completed <= now,
-             'Capture mode or time is incompatible with this prediction.')
+def load_imported_snapshot(manifest_path, *, mode):
+    """Use the historical vintage selector, with the same strict cutoff as October replay."""
+    vintages, manifest = imports.load_bundle(manifest_path)
+    completed = imports._timestamp(manifest['completed_at_utc'])
+    _require(manifest['mode'] == mode and completed <= imports._timestamp(_utc_now()),
+             'Import mode or time is incompatible with this prediction.')
     if mode == 'LIVE':
-        _require(completed < STATEMENT_TIME and
-                 pd.to_datetime(frame['captured_at_utc'], utc=True).lt(STATEMENT_TIME).all(),
-                 'Post-statement captures cannot be used for a live forecast.')
+        _require(manifest['valid_prospective_data'] and manifest['forecast_ready']
+                 and completed < STATEMENT_TIME and all(
+                     imports._timestamp(header['file_created_exclusive_upper_bound_utc']) <= STATEMENT_TIME
+                     for header in manifest['series_exports'].values()),
+                 'A pre-statement, ready LIVE vintage import is required; unknown same-day release times need review.')
     else:
-        _require(manifest['source_snapshot_date'] == '2026-11-21'
-                 and not manifest['valid_prospective_data'], 'A clearly labelled historical exercise is required.')
-    known = frame['release_datetime_et'].dropna()
-    _require(known.lt(STATEMENT_TIME).all(), 'A value was released at or after the statement.')
-    frame['cutoff_datetime_et'] = STATEMENT_TIME
-    frame['cutoff_inclusive'] = False
-    frame.attrs.update(dataset_role='realtime_snapshot', cutoff_datetime_et=STATEMENT_TIME.isoformat(),
-                       cutoff_inclusive=False)
-    return frame, manifest
+        _require(mode == 'DRYRUN' and not manifest['valid_prospective_data'],
+                 'A clearly labelled historical exercise is required.')
+    return select_visible_vintages(vintages, STATEMENT_TIME, inclusive=False), manifest
 
 
 def december_context(history, manifest):
@@ -127,8 +122,7 @@ def december_context(history, manifest):
             'is_policy_evaluation': False, 'target_decision': '', 'mode': manifest['mode'],
             'previous_decision': last['target_decision'], 'previous_decision_date': last['decision_date'],
             'decision_source_url': 'https://www.federalreserve.gov/newsevents/2026-december.htm',
-            'payroll_initial_report_datetime_et': facts['payroll_report_release_datetime_et'],
-            'information_captured_at_utc': manifest['completed_at_utc'],
+            'information_imported_at_utc': manifest['completed_at_utc'],
             'source_snapshot_date': manifest['source_snapshot_date'] or ''}
 
 
@@ -170,13 +164,6 @@ def build_information_row(snapshot, context):
     selected.attrs = dict(snapshot.attrs)
     anchor = latest_nonmissing(snapshot, 'PAYEMS').iloc[0]['observation_date'].strftime('%Y-%m')
     features, evidence = extract_features(selected, anchor)
-    # A report's initial publication time is distinct from an unknown captured value's revision time.
-    report = context.get('payroll_initial_report_datetime_et')
-    if report:
-        timestamp = capture._timestamp(report)
-        _require(timestamp < pd.Timestamp(context['cutoff_datetime_et']), 'Payroll report is not pre-statement.')
-        features['payroll_report_release_datetime_et'] = pd.Timestamp(report).isoformat()
-        features['payroll_report_age_days'] = (pd.Timestamp(context['cutoff_datetime_et']) - timestamp).total_seconds() / 86400
     gap = pd.Period(latest_cpi['observation_date'], 'M').ordinal - pd.Period(cpi['observation_date'], 'M').ordinal
     row = {**features, **context, 'cpi_latest_available_month': latest_cpi['observation_date'].strftime('%Y-%m'),
            'cpi_latest_available_level': float(latest_cpi['value']), 'cpi_used_month': cpi['observation_date'].strftime('%Y-%m'),
@@ -184,11 +171,12 @@ def build_information_row(snapshot, context):
            'cpi_fallback_reason': attempts.iloc[0]['reason'] if gap else ''}
     _require(np.isfinite([row[name] for name in extension.FEATURES]).all(), 'All four model features must be finite.')
     for source in evidence:
-        matched = snapshot.loc[snapshot['series_id'].eq(source['series_id']) &
-                               snapshot['observation_date'].eq(pd.Timestamp(source['observation_date']))].iloc[0]
+        header = snapshot.attrs.get('series_exports', {}).get(source['series_id'], {})
         source.update(mode=context['mode'], availability_proof=source['availability_basis'],
-                      captured_at_utc=matched.get('captured_at_utc', ''),
-                      batch_completed_at_utc=snapshot.attrs.get('captured_completed_at_utc', ''))
+                      export_created_at_utc=header.get('file_created_utc', ''),
+                      export_created_before_utc=header.get('file_created_exclusive_upper_bound_utc', ''),
+                      export_time_precision=header.get('precision', ''),
+                      batch_imported_at_utc=snapshot.attrs.get('imported_completed_at_utc', ''))
     return row, pd.DataFrame(evidence), attempts
 
 
@@ -249,11 +237,15 @@ def _comparison(group, field, actual, expected, method=''):
             'actual': '' if missing_actual else str(actual), 'passed': bool(passed)}
 
 
-def replay_october_2026():
+def replay_october_2026(manifest_path=None):
     """Rebuild October information and eight forecasts before joining its known truth."""
     history, provenance = load_frozen_context()
-    vintages = load_vintages(PROJECT_DIR/'data/processed/vintages_long.csv',
-                             PROJECT_DIR/'data/processed/vintages_long.metadata.json')
+    if manifest_path is None:
+        vintages = load_vintages(PROJECT_DIR/'data/processed/vintages_long.csv',
+                                 PROJECT_DIR/'data/processed/vintages_long.metadata.json')
+    else:
+        vintages, manifest = imports.load_bundle(manifest_path)
+        _require(manifest['mode'] == 'DRYRUN', 'Imported replay requires an exercise batch.')
     snapshot = select_visible_vintages(vintages, REPLAY_TIME, inclusive=False)
     expected = history.loc[history['decision_date'].eq('2026-10-28')].iloc[0]
     fields = ('decision_date', 'cutoff_datetime_et', 'scheduled_or_emergency', 'previous_target_lower',
@@ -287,19 +279,19 @@ def replay_october_2026():
 
 
 def _check_live_window(now):
-    timestamp = capture.check_download_window(now)
+    timestamp = imports.check_import_window(now)
     _require(timestamp < STATEMENT_TIME, 'The 2026-12-09 14:00 ET generation deadline has passed.')
 
 
 def _output_paths(mode):
     _require(mode in ('REPLAY', 'DRYRUN', 'LIVE'), 'Unknown prediction mode.')
     if mode == 'LIVE':
-        paths = {name: capture._path('results/fomc_december_2026_' + name + '.csv') for name in TABLE_NAMES}
-        paths['metadata'] = capture._path('results/fomc_december_2026.metadata.json')
+        paths = {name: imports._path('results/fomc_december_2026_' + name + '.csv') for name in TABLE_NAMES}
+        paths['metadata'] = imports._path('results/fomc_december_2026.metadata.json')
     else:
-        parent = capture.TEST_DIRECTORY + '/' + mode
-        paths = {name: capture._path(parent + '/' + name + '.csv') for name in TABLE_NAMES}
-        paths['metadata'] = capture._path(parent + '/forecast.metadata.json')
+        parent = imports.TEST_DIRECTORY + '/' + mode
+        paths = {name: imports._path(parent + '/' + name + '.csv') for name in TABLE_NAMES}
+        paths['metadata'] = imports._path(parent + '/forecast.metadata.json')
     return paths
 
 
@@ -314,29 +306,29 @@ def _specification():
     return {'model_settings': extension._specification(),
             'cpi_policy': 'Newest visible CPI month with a finite positive same-month year-earlier pair; no imputation. November CPI is post-statement; latest permitted month is October 2026.',
             'training': 'Frozen historical features; full-sequence previous decision; first predecessor-less row excluded from all logits.',
-            'time_policy': 'Capture time and report publication time are distinct; all actual live captures and generation finish precede statement.',
-            'unknown_dates': 'Captured values retain null actual revision/vintage dates; the separately evidenced initial report time supplies report age.',
+            'time_policy': 'ALFRED export time, import time and release time are distinct. LIVE export/import/generation must precede statement.',
+            'unknown_dates': 'Select visible historical vintages, inclusive=False. New versions retain date-only release evidence; unknown same-day times cause an error.',
             'exercise_policy': 'REPLAY and DRYRUN are never valid prospective forecasts; files are confined to the existing ignored test subtree.',
             'environment_policy': 'Fixed generation versions; existing results verified by hashes without refitting, even after the deadline.',
-            'first_release_scoring': 'Separate readiness flag; current captures alone are not first-release evidence.',
+            'first_release_scoring': 'Date-only earliest-vintage candidates require separate initial-print verification; BLS PDF content is not parsed.',
             'statement_cutoff_et': STATEMENT_TIME.isoformat()}
 
 
 def _bind_tables(tables, provenance, mode, manifest_path=None, manifest_sha=None):
-    """Bind producer mode, table bytes and capture identity before publication."""
+    """Bind producer mode, table bytes and import identity before publication."""
     for frame in tables.values():
         if 'mode' in frame:
             _require(frame['mode'].eq(mode).all(), 'Mixed producer modes are not allowed.')
         frame['mode'] = mode
     return tables, {**provenance, 'mode': mode,
-                    'bundle_manifest': capture._relative(manifest_path) if manifest_path else None,
+                    'bundle_manifest': imports._relative(manifest_path) if manifest_path else None,
                     'bundle_manifest_sha256': manifest_sha,
-                    'table_sha256': {name: capture._sha(capture._csv_bytes(frame)) for name, frame in tables.items()}}
+                    'table_sha256': {name: imports._sha(imports._csv_bytes(frame)) for name, frame in tables.items()}}
 
 
 def _forecast_tables(manifest_path, mode):
     history, provenance = load_frozen_context()
-    snapshot, manifest = load_captured_snapshot(manifest_path, mode=mode)
+    snapshot, manifest = load_imported_snapshot(manifest_path, mode=mode)
     context = december_context(history, manifest)
     row, sources, cpi = build_information_row(snapshot, context)
     predictions, audit = predict_decisions(history, row)
@@ -362,7 +354,7 @@ def _write_completion_marker(path, metadata, *, deadline=None):
     linked = False
     try:
         with temporary.open('xb') as handle:
-            handle.write(capture._signed_bytes(metadata))
+            handle.write(imports._signed_bytes(metadata))
             handle.flush()
             os.fsync(handle.fileno())
         if deadline is not None:
@@ -389,7 +381,7 @@ def save_outputs(mode, tables, provenance, *, started_at, manifest_path=None):
         _check_live_window(started_at)
         _check_live_window(_utc_now())
     _require(mode == 'REPLAY' or manifest_path is not None,
-             'A capture manifest is mandatory for LIVE and DRYRUN output.')
+             'A import manifest is mandatory for LIVE and DRYRUN output.')
     _require(provenance.get('mode') == mode, 'Producer mode/provenance differs from output mode.')
     paths = _output_paths(mode)
     _require(_output_state(paths) == 'generate', 'Prediction outputs already exist.')
@@ -397,35 +389,33 @@ def save_outputs(mode, tables, provenance, *, started_at, manifest_path=None):
     _require(all('mode' in frame and frame['mode'].eq(mode).all() for frame in tables.values()),
              'Input table mode differs; exercise tables cannot be relabelled.')
     _require(provenance.get('table_sha256') ==
-             {name: capture._sha(capture._csv_bytes(frame)) for name, frame in tables.items()},
+             {name: imports._sha(imports._csv_bytes(frame)) for name, frame in tables.items()},
              'Input table bytes differ from the producer provenance.')
     _require(tables['checks']['passed'].all(), 'Not every check passed.')
     _require(provenance['input_sha256'] == _hashes(), 'An input or code hash changed before publication.')
     bundle, bundle_sha = None, None
     if manifest_path is not None:
-        _, bundle = capture.load_bundle(manifest_path)
-        _require(bundle['mode'] == mode, 'The captured bundle mode differs.')
-        bundle_sha = capture._sha(Path(manifest_path).read_bytes())
-        _require(provenance['bundle_manifest'] == capture._relative(manifest_path)
-                 and provenance['bundle_manifest_sha256'] == bundle_sha, 'The capture manifest differs from producer provenance.')
-    _require(capture._timestamp(started_at) <= _utc_now(), 'Generation timestamps are reversed.')
-    content = {name: capture._csv_bytes(frame) for name, frame in tables.items()}
+        _, bundle = imports.load_bundle(manifest_path)
+        _require(bundle['mode'] == mode, 'The imported bundle mode differs.')
+        bundle_sha = imports._sha(Path(manifest_path).read_bytes())
+        _require(provenance['bundle_manifest'] == imports._relative(manifest_path)
+                 and provenance['bundle_manifest_sha256'] == bundle_sha, 'The import manifest differs from producer provenance.')
+    _require(imports._timestamp(started_at) <= _utc_now(), 'Generation timestamps are reversed.')
+    content = {name: imports._csv_bytes(frame) for name, frame in tables.items()}
     metadata = {'status': 'COMPLETE', 'mode': mode, 'valid_prospective_forecast': mode == 'LIVE',
-                'generation_started_at_utc': capture._timestamp(started_at).isoformat(),
+                'generation_started_at_utc': imports._timestamp(started_at).isoformat(),
                 'statement_cutoff_et': REPLAY_TIME.isoformat() if mode == 'REPLAY' else STATEMENT_TIME.isoformat(),
                 'input_sha256': provenance['input_sha256'], 'environment': provenance['environment'],
                 'specification': _specification(),
-                'bundle_manifest': capture._relative(manifest_path) if manifest_path else None,
+                'bundle_manifest': imports._relative(manifest_path) if manifest_path else None,
                 'bundle_manifest_sha256': bundle_sha,
-                'capture_release_facts': bundle['release_facts'] if bundle else {},
-                'information_as_of_date': bundle['source_snapshot_date'] if mode == 'DRYRUN'
-                else (capture._timestamp(bundle['completed_at_utc']).tz_convert('America/New_York').strftime('%Y-%m-%d')
-                      if bundle else REPLAY_TIME.strftime('%Y-%m-%d')),
-                'information_as_of_utc': None if mode == 'DRYRUN' else
-                (bundle['completed_at_utc'] if bundle else REPLAY_TIME.tz_convert('UTC').isoformat()),
-                'capture_completed_at_utc': bundle['completed_at_utc'] if bundle else None,
+                'import_release_facts': bundle['release_facts'] if bundle else {},
+                'information_as_of_date': bundle['source_snapshot_date'] if bundle else REPLAY_TIME.strftime('%Y-%m-%d'),
+                'information_as_of_utc': None if bundle else REPLAY_TIME.tz_convert('UTC').isoformat(),
+                'series_exports': bundle['series_exports'] if bundle else {},
+                'import_completed_at_utc': bundle['completed_at_utc'] if bundle else None,
                 'source_snapshot_date': bundle['source_snapshot_date'] if bundle else None,
-                'output_sha256': {capture._relative(paths[name]): capture._sha(value) for name, value in content.items()},
+                'output_sha256': {imports._relative(paths[name]): imports._sha(value) for name, value in content.items()},
                 'row_counts': {name: len(frame) for name, frame in tables.items()}}
     for name, value in content.items():
         paths[name].parent.mkdir(parents=True, exist_ok=True)
@@ -433,8 +423,8 @@ def save_outputs(mode, tables, provenance, *, started_at, manifest_path=None):
             handle.write(value)
     _require(provenance['input_sha256'] == _hashes(), 'An input or code changed during publication.')
     if manifest_path:
-        capture.load_bundle(manifest_path)
-        _require(bundle_sha == capture._sha(Path(manifest_path).read_bytes()), 'The capture manifest changed during publication.')
+        imports.load_bundle(manifest_path)
+        _require(bundle_sha == imports._sha(Path(manifest_path).read_bytes()), 'The import manifest changed during publication.')
     if mode == 'LIVE':
         _check_live_window(_utc_now())
     metadata = _write_completion_marker(paths['metadata'], metadata,
@@ -448,36 +438,37 @@ def verify_existing_outputs(mode, manifest_path=None):
     """Verify frozen bytes and inputs without model or plotting imports or file writes."""
     paths = _output_paths(mode)
     _require(_output_state(paths) == 'verify', 'No completed prediction bundle exists.')
-    metadata = capture._read_signed(paths['metadata'])
+    metadata = imports._read_signed(paths['metadata'])
     _require(metadata['status'] == 'COMPLETE' and metadata['mode'] == mode
              and metadata['valid_prospective_forecast'] == (mode == 'LIVE')
              and metadata['specification'] == _specification()
              and metadata['input_sha256'] == _hashes(), 'Frozen forecast settings, input or code hash differs.')
     _require(mode == 'REPLAY' or bool(metadata['bundle_manifest']),
-             'A capture manifest is mandatory for frozen LIVE and DRYRUN output.')
+             'A import manifest is mandatory for frozen LIVE and DRYRUN output.')
     _, provenance = load_frozen_context()
     _require(provenance['input_sha256'] == metadata['input_sha256'], 'Historical source integrity failed.')
-    start, end = capture._timestamp(metadata['generation_started_at_utc']), capture._timestamp(metadata['completed_at_utc'])
+    start, end = imports._timestamp(metadata['generation_started_at_utc']), imports._timestamp(metadata['completed_at_utc'])
     _require(start <= end, 'Invalid generation timestamps.')
     if mode == 'LIVE':
         _check_live_window(start)
         _check_live_window(end)
     if metadata['bundle_manifest']:
-        recorded_path = capture._path(metadata['bundle_manifest'])
+        recorded_path = imports._path(metadata['bundle_manifest'])
         if manifest_path:
-            _require(capture._relative(manifest_path) == metadata['bundle_manifest'], 'A different capture was requested; no overwrite is allowed.')
-        _, bundle = capture.load_bundle(recorded_path)
+            _require(imports._relative(manifest_path) == metadata['bundle_manifest'], 'A different capture was requested; no overwrite is allowed.')
+        _, bundle = imports.load_bundle(recorded_path)
         _require(bundle['mode'] == mode
-                 and capture._sha(recorded_path.read_bytes()) == metadata['bundle_manifest_sha256']
-                 and capture._timestamp(bundle['completed_at_utc']) <= start, 'Frozen capture provenance differs.')
-        _require(metadata['capture_completed_at_utc'] == bundle['completed_at_utc'], 'The actual capture completion differs.')
-        if mode == 'DRYRUN':
-            _require(metadata['information_as_of_date'] == bundle['source_snapshot_date'] == '2026-11-21'
-                     and metadata['information_as_of_utc'] is None, 'The exercise source date was replaced by a copying timestamp.')
+                 and imports._sha(recorded_path.read_bytes()) == metadata['bundle_manifest_sha256']
+                 and imports._timestamp(bundle['completed_at_utc']) <= start, 'Frozen import provenance differs.')
+        _require(metadata['import_completed_at_utc'] == bundle['completed_at_utc'], 'The actual import completion differs.')
+        _require(metadata['information_as_of_date'] == bundle['source_snapshot_date']
+                 and metadata['information_as_of_utc'] is None
+                 and metadata['series_exports'] == bundle['series_exports'],
+                 'Export provenance was replaced by an import timestamp.')
     tables = {}
     for name in TABLE_NAMES:
         raw = paths[name].read_bytes()
-        _require(capture._sha(raw) == metadata['output_sha256'][capture._relative(paths[name])],
+        _require(imports._sha(raw) == metadata['output_sha256'][imports._relative(paths[name])],
                  'A frozen prediction output hash differs: ' + name)
         table = pd.read_csv(paths[name], float_precision='round_trip')
         _require(len(table) == metadata['row_counts'][name] and table['mode'].eq(mode).all(),
@@ -500,15 +491,15 @@ def run_forecast(mode, manifest_path=None):
     started = _utc_now()
     if mode == 'LIVE':
         _check_live_window(started)
-        _require(manifest_path is not None, 'LIVE requires an explicit completed capture manifest.')
+        _require(manifest_path is not None, 'LIVE requires an explicit completed import manifest.')
     _new_generation_runtime()
     if mode == 'REPLAY':
         _require(manifest_path is None, 'Replay must use the frozen historical vintages.')
         tables, provenance = replay_october_2026()
     else:
         if mode == 'DRYRUN' and manifest_path is None:
-            manifest_path = capture.create_dryrun_bundle()
-        # The actual generation begins after acquisition, with both times preserved.
+            manifest_path = imports.create_dryrun_bundle()
+        # The actual generation begins after import, with both times preserved.
         started = _utc_now()
         tables, provenance = _forecast_tables(manifest_path, mode)
     return save_outputs(mode, tables, provenance, started_at=started, manifest_path=manifest_path)
@@ -524,7 +515,7 @@ def main():
         manifest = args.manifest if args.manifest.is_absolute() else PROJECT_DIR / args.manifest
     result = run_forecast(args.mode.upper(), manifest)
     print(result['tables']['predictions'][['mode', 'method', 'predicted_decision', 'n_training']].to_string(index=False))
-    print('Metadata:', capture._relative(result['paths']['metadata']))
+    print('Metadata:', imports._relative(result['paths']['metadata']))
 
 
 if __name__ == '__main__':
