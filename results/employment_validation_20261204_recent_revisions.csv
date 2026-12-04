@@ -1,0 +1,3 @@
+mode,target_month,as_of_vintage_date,current_payems_level,previous_payems_level_same_vintage,current_vintage_start,previous_vintage_start,revised_change_thousands,target_first_release_change_thousands,target_first_release_datetime_et,status,revision_thousands
+LIVE,2026-09,2026-12-04,159071,159068,2026-12-04,2026-11-06,3,29,2026-10-02T08:30:00-04:00,AVAILABLE,-26
+LIVE,2026-10,2026-12-04,159215,159071,2026-12-04,2026-12-04,144,165,2026-11-06T08:30:00-05:00,AVAILABLE,-21

@@ -1,0 +1,9 @@
+mode,decision_date,cutoff_datetime_et,method,predicted_decision,actual_decision,n_history,n_training,probability_hike,probability_cut,probability_hold,rule_rate,pre_target_midpoint,rate_gap,raw_rule_decision,elb_override
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,expanding_majority,Hold,,96,96,,,,,,,,False
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,previous_decision,Hold,,96,96,,,,,,,,False
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,logit_m1,Cut,,96,95,0.36145604194251102,0.36915700353768832,0.2693869545198006,,,,,False
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,logit_m2,Hike,,96,95,0.46679298672615294,0.20667788765187503,0.32652912562197212,,,,,False
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,taylor_r1,Hike,,96,0,,,,5.6065270935960587,3.875,1.7315270935960587,Hike,False
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,taylor_r2,Hike,,96,0,,,,6.6065270935960587,3.875,2.7315270935960587,Hike,False
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,logit_m1_noelb,Cut,,96,72,0.14239907846711172,0.59820096423754154,0.25939995729534659,,,,,False
+LIVE,2026-12-09,2026-12-09T14:00:00-05:00,logit_m2_noelb,Hold,,96,72,0.21558451711181073,0.35080803078408446,0.4336074521041049,,,,,False

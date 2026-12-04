@@ -1,0 +1,10 @@
+group,method,field,expected,actual,passed,mode
+invariant,,expected_anchor,2026-11,2026-11,True,LIVE
+invariant,,prediction_count,8,8,True,LIVE
+invariant,,fit_count,4,4,True,LIVE
+invariant,,source_role_count,10,10,True,LIVE
+invariant,,all_four_features_finite,True,True,True,LIVE
+invariant,,logit_m1_training_n,95,95,True,LIVE
+invariant,,logit_m2_training_n,95,95,True,LIVE
+invariant,,logit_m1_noelb_training_n,72,72,True,LIVE
+invariant,,logit_m2_noelb_training_n,72,72,True,LIVE

@@ -1,0 +1,2 @@
+target_month,first_vintage_date,payroll_change_candidate,status,initial_0830_print_verified,note
+2026-11,2026-12-04,-6,ALFRED_DATE_ONLY_CANDIDATE,False,The PDF is not parsed. A vintage date cannot distinguish same-day corrections; verify before scoring.

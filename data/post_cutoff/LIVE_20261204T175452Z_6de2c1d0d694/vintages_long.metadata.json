@@ -1,0 +1,6 @@
+{
+  "dataset_role": "historical_vintages",
+  "output_sha256": "e0e01415e6129fc3ce125464c3c58c8631e83923ecb2593bc37a87463d1ccc48",
+  "release_time_policy": "Retain historical evidence; new dates have no invented intraday times.",
+  "rows": 5638
+}

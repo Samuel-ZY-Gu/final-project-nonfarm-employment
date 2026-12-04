@@ -1,0 +1,3 @@
+candidate_month,year_earlier_month,selected,reason,mode
+2026-10,2025-10,False,YEAR_EARLIER_NOT_PUBLISHED,LIVE
+2026-09,2025-09,True,SELECTED,LIVE

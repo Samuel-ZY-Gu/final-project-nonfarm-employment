@@ -1,0 +1,235 @@
+{
+  "bundle_manifest": "data/post_cutoff/LIVE_20261204T175452Z_6de2c1d0d694/manifest.json",
+  "bundle_manifest_sha256": "94fd44971b954ac7771c19c8ec57c722baa7bc4b41f91ca93c4f490bf9227c69",
+  "completed_at_utc": "2026-12-04T18:01:20.877391+00:00",
+  "content_sha256": "20a0f6852c60c7e36597858a6751da4f4bbc51e4c47955e3fed161a45225836e",
+  "environment": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "generation_started_at_utc": "2026-12-04T18:01:19.908949+00:00",
+  "import_completed_at_utc": "2026-12-04T17:54:52.868779+00:00",
+  "import_release_facts": {
+    "anchor_month": "2026-11",
+    "latest_policy_decision_date": "2026-10-28",
+    "payroll_report_release_datetime_et": null,
+    "policy_basis": "Frozen 96-meeting history; no new policy statement was downloaded.",
+    "pre_target_lower": 3.75,
+    "pre_target_upper": 4.0
+  },
+  "information_as_of_date": "2026-12-04",
+  "information_as_of_utc": null,
+  "input_sha256": {
+    "analyze_fomc.py": "8808da3177b28618c2bdbd65d085bae0e1f35f7378303bc45297b3237f09552c",
+    "analyze_fomc_extension.py": "c764d6d98367831740a8a8fbef14b9117ce9b4c63a51c8ae8a664f7c4c38a45d",
+    "build_realtime_data.py": "ef37d8ef3da8eb09325b0377a4ec2660cc310e2bacebb2625f182832863742d7",
+    "clean_macro.py": "39727311a16fa2d5cc1ec3e0d4552e74aed1cced5c31801a49394cc626bc3d8c",
+    "data/manifests/release_calendar.csv": "d6d84e394d365e39d28df84e9c38654e274a6bb67c76cd311e98eb9594f1b394",
+    "data/processed/fomc_information_panel.csv": "c2520d2e9f7da5168dd2374326289927247d6b26cf1e3a6baed69d6944512e91",
+    "data/processed/realtime_data.metadata.json": "d0613fb593cbd6bb4e4e61c0ee7804981b3667779aafad72c6eec6bcb44ed055",
+    "data/processed/vintages_long.csv": "1a78ff0de5427d05c674961cc00b58e594db4a511c5b4e9c9428e6dea5da996c",
+    "data/processed/vintages_long.metadata.json": "441d713b33871317d7a7644d81e3ccb57c22d7ac95ebf61b7de703474cfedd07",
+    "download_post_cutoff_data.py": "edbaadb595b12ee1fd07a1741dc1e70e6cb0652e1a76f8b5c62bd62466119fbb",
+    "forecast_fomc_december_2026.py": "7dbe7966c180c2d2501eb9424b5a2a972e13c73333506d52d9425d5226229cf2",
+    "realtime_utils.py": "493320bf1926b64e6213c86d0db3abf5ecb98b41087b7f199f322eea07ed3c73",
+    "results/fomc_analysis.metadata.json": "8690d1e548346915a1cf9d66ac489fea6d985a809b972893ad0f1b256118abd2",
+    "results/fomc_baseline_predictions.csv": "5623207d9de5a7f435bf80845b403f41c545373ff298947bbb041d4acdcb6d71",
+    "results/fomc_extension.metadata.json": "6a3a1ce03b1c88aa0f2c577446de5a8bc8245d6f0c712e3f1c467fda5d31afd5",
+    "results/fomc_extension_predictions.csv": "ba2f11462239a059fbf45360192f14aab126ee673d1ca0817176c8bbed72f4c5",
+    "results/fomc_extension_training_audit.csv": "44f7e0e12ec0c5b1315c284aff1e9dd3e5e59fbcb0f7f1606921c13028bc4acf"
+  },
+  "mode": "LIVE",
+  "output_sha256": {
+    "results/fomc_december_2026_checks.csv": "2dcfd100f473171d5d3b11cf75027a394147d39815f90dd9c27c53cf1e61ba6a",
+    "results/fomc_december_2026_cpi_selection.csv": "571a79fe6425016cdfa638a745ccddb51e01032814eb01eaf41d75a19f83ef99",
+    "results/fomc_december_2026_information.csv": "fc137e1718c5796922f0bde241bf0fafb1a7ea0b8d28feeb8580ef744dff41cb",
+    "results/fomc_december_2026_predictions.csv": "9003f58d94a5f462df5b9820a7e80ecdcd281588abd89141f7c7c33422399b3c",
+    "results/fomc_december_2026_sources.csv": "e26e9c1fedd2fcfdd8dc87265e9eae58c959e8cc58d31cb81fab9015abac096f",
+    "results/fomc_december_2026_training_audit.csv": "8f25ed667d265b12dbbaec6b486b3cc409f8a697065ae516fa1843d22b046724"
+  },
+  "row_counts": {
+    "checks": 9,
+    "cpi_selection": 2,
+    "information": 1,
+    "predictions": 8,
+    "sources": 10,
+    "training_audit": 4
+  },
+  "series_exports": {
+    "CPIAUCNS": {
+      "file_created_central": "2026-12-04T11:34:00-06:00",
+      "file_created_et": "2026-12-04T12:34:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:35:00+00:00",
+      "file_created_text": "2026-12-04 11:34 AM CST",
+      "file_created_utc": "2026-12-04T17:34:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "CPIAUCNS",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    },
+    "ICSA": {
+      "file_created_central": "2026-12-04T11:42:00-06:00",
+      "file_created_et": "2026-12-04T12:42:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:43:00+00:00",
+      "file_created_text": "2026-12-04 11:42 AM CST",
+      "file_created_utc": "2026-12-04T17:42:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "ICSA",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    },
+    "PAYEMS": {
+      "file_created_central": "2026-12-04T11:02:00-06:00",
+      "file_created_et": "2026-12-04T12:02:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:03:00+00:00",
+      "file_created_text": "2026-12-04 11:02 AM CST",
+      "file_created_utc": "2026-12-04T17:02:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "PAYEMS",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    },
+    "UNRATE": {
+      "file_created_central": "2026-12-04T11:21:00-06:00",
+      "file_created_et": "2026-12-04T12:21:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:22:00+00:00",
+      "file_created_text": "2026-12-04 11:21 AM CST",
+      "file_created_utc": "2026-12-04T17:21:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "UNRATE",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    }
+  },
+  "source_snapshot_date": "2026-12-04",
+  "specification": {
+    "cpi_policy": "Newest visible CPI month with a finite positive same-month year-earlier pair; no imputation. November CPI is post-statement; latest permitted month is October 2026.",
+    "environment_policy": "Fixed generation versions for DRYRUN/LIVE; REPLAY supports other installed environments. Existing outputs verify without refitting.",
+    "exercise_policy": "REPLAY and DRYRUN are never valid prospective forecasts; files are confined to the existing ignored test subtree.",
+    "first_release_scoring": "Date-only earliest-vintage candidates require separate initial-print verification; BLS PDF content is not parsed.",
+    "model_settings": {
+      "evaluation": {
+        "auxiliary": "ordinary unweighted accuracy",
+        "baselines": "imported unchanged; majority ties prefer Hold, then Cut, then Hike",
+        "classes_and_matrix_order": [
+          "Hike",
+          "Cut",
+          "Hold"
+        ],
+        "emergencies": "both March 2020 cuts retained in both groups",
+        "groups": {
+          "all": 64,
+          "exclude_elb": 48
+        },
+        "primary": "balanced accuracy: mean recall over present true classes only"
+      },
+      "features": {
+        "claims_reference_change": "persons",
+        "cpi_yoy": "percent",
+        "payroll_change_lag0": "thousands of persons",
+        "unrate_monthly_change": "percentage points per month"
+      },
+      "figures": {
+        "dpi": 300,
+        "font": "bundled DejaVu Sans",
+        "payroll_detail_ylim": [
+          -500,
+          700
+        ],
+        "software_metadata": "omitted",
+        "units": "thousands of persons"
+      },
+      "interpretation": "Statistical associations and descriptive comparisons only; no causal claims.",
+      "logit": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "fit_intercept": true,
+        "max_iter": 5000,
+        "multi_class": "multinomial",
+        "penalty": "l2",
+        "probability_ties": "sklearn predict order, not reordered probability argmax",
+        "solver": "lbfgs",
+        "tol": 1e-08,
+        "warm_start": false
+      },
+      "paired_tests": {
+        "adjustment": "Holm across all 12 tests together",
+        "alpha": 0.05,
+        "cells": {
+          "a": "both correct",
+          "b": "model correct, reference wrong",
+          "c": "model wrong, reference correct",
+          "d": "both wrong"
+        },
+        "family_size": 12,
+        "limitations": "Tests compare ordinary correctness, not balanced accuracy. Small samples limit power; serial dependence may violate the conditional binomial assumptions. Nonsignificance does not establish equivalence.",
+        "reference": "previous_decision",
+        "test": "scipy.stats.binomtest(b, b+c, p=0.5, alternative=two-sided)",
+        "zero_discordant": "p=1"
+      },
+      "status": "Retrospective exploratory extension, not preregistered.",
+      "taylor": {
+        "action_gap_threshold_pp": 0.25,
+        "elb_action": "raw Cut becomes Hold",
+        "formula": "r_star + pi + 0.5*(pi-2) + 0.5*2*(4-u)",
+        "inflation_target": 2.0,
+        "limitations": "CPI proxies for the PCE objective. The gap-to-action mapping omits interest-rate smoothing and may repeatedly predict Hike or Cut while a gap persists. Parameters are illustrative.",
+        "r_star_main": 1.0,
+        "r_star_sensitivity": 2.0,
+        "raw_rate": "not floored or bounded",
+        "threshold_equality": "Hold",
+        "u_star": 4.0
+      },
+      "timing_note": "Settings were chosen after seeing baseline results and a score-free fitting preflight, before formal extension evaluation. No settings are selected using extension accuracy or significance.",
+      "training": {
+        "cutoff": "strictly earlier statement timestamps; expanding history from 2015",
+        "dummies": [
+          "Hike",
+          "Cut",
+          "Hold"
+        ],
+        "dummy_scaling": "none; all three retained",
+        "first_row": "excluded from M1 and M2 because its predecessor is unknown",
+        "missing_class": "cannot be predicted; probability zero; actual remains scored",
+        "missing_features_or_failed_fit": "error, never silently skip",
+        "noelb": "filter both training and evaluation by the pre-statement ELB flag",
+        "previous_decision": "shift on all 96 meetings before any filtering",
+        "scaling": "training-only StandardScaler on four continuous features; ddof=0"
+      },
+      "turning_points": "evaluation-period actual class changes, including pauses; prior three full meetings",
+      "verification": {
+        "derived_csv": "exact structure/text/Boolean; numeric rtol=1e-12, atol=1e-12",
+        "fitted_artifacts": "strict generation SHA256 for predictions and training audit",
+        "metadata": "canonical bytes and payload SHA256",
+        "png": "existence only; generation hashes are provenance, not verification gates",
+        "runtime": "version differences warn; no sklearn or matplotlib import or refit",
+        "writes": "exclusive creation only; no overwrite or partial-bundle repair"
+      },
+      "warning_policy": "Only sklearn.linear_model._logistic FutureWarning for multi_class deprecation in 1.6.1 is suppressed. Explicit multinomial preserves multinomial two-class fitting. Other warnings remain visible; ConvergenceWarning aborts generation."
+    },
+    "replay_api_compatibility": "Omit multi_class only if unsupported and all three training classes exist; retain frozen parameters and default multinomial objective. Never used in DRYRUN/LIVE.",
+    "replay_comparison": {
+      "matching_environment": {
+        "atol": 1e-12,
+        "rtol": 1e-12
+      },
+      "other_environment": {
+        "information_decisions_counts": "exact",
+        "probabilities_and_float_fit_audit": {
+          "atol": 1e-06,
+          "rtol": 0
+        }
+      }
+    },
+    "statement_cutoff_et": "2026-12-09T14:00:00-05:00",
+    "time_policy": "ALFRED export time, import time and release time are distinct. LIVE export/import/generation must precede statement.",
+    "training": "Frozen historical features; full-sequence previous decision; first predecessor-less row excluded from all logits.",
+    "unknown_dates": "Select visible historical vintages, inclusive=False. New versions retain date-only release evidence; unknown same-day times cause an error."
+  },
+  "statement_cutoff_et": "2026-12-09T14:00:00-05:00",
+  "status": "COMPLETE",
+  "valid_prospective_forecast": true
+}

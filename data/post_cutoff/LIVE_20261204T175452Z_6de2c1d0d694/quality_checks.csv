@@ -1,0 +1,5 @@
+series_id,rows,observations,open_intervals,duplicate_version_keys,interval_gaps,interval_overlaps,missing_values,not_published_rows,temporary_blank_rows,missing_release_time_rows,verified_calendar_rows,partial_calendar_rows,missing_calendar_rows,source_sha256,validation_status
+PAYEMS,1375,167,167,0,0,0,0,0,0,6,1369,6,0,59658c23905c7185daca30c3f05c409cb36fea39317d9f79ca86f78787e2c574,PASS
+UNRATE,287,167,167,0,0,0,1,1,0,4,283,3,1,0fc4453ab8e9ea6a759a1d53264b9f0bd61d100b12808a9a8443e3d351f1e9d2,PASS
+ICSA,3806,726,726,0,0,0,2,0,2,390,3415,391,0,040f991ae08bf1d45aa3bda3b10f9791fb80a9ca9e6334f5febb17c0a8fa620b,PASS
+CPIAUCNS,170,166,166,0,0,0,1,1,0,2,168,1,1,1d122234f37918f85f92161ad7760363973b503411be94285fe553819f2ede0c,PASS

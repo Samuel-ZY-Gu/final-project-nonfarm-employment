@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "manifest_sha256": "94fd44971b954ac7771c19c8ec57c722baa7bc4b41f91ca93c4f490bf9227c69",
+  "bls_pdf_sha256": "85892784e40097d17ece39acc7b90834141530c9a669b4941c96eca9af325ca6",
+  "target_month": "2026-11",
+  "report_date": "2026-12-04",
+  "initial_payroll_change_thousands": -6,
+  "units": "thousands of persons",
+  "verification_method": "manual_bls_pdf_check",
+  "verified_at_utc": "2026-12-04T17:36:00+00:00"
+}

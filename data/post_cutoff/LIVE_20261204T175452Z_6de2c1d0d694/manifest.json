@@ -1,0 +1,105 @@
+{
+  "acquisition_method": "MANUAL_ALFRED_IMPORT",
+  "base_sources": {
+    "clean_macro.py": "39727311a16fa2d5cc1ec3e0d4552e74aed1cced5c31801a49394cc626bc3d8c",
+    "data/manifests/release_calendar.csv": "d6d84e394d365e39d28df84e9c38654e274a6bb67c76cd311e98eb9594f1b394",
+    "data/processed/fomc_information_panel.csv": "c2520d2e9f7da5168dd2374326289927247d6b26cf1e3a6baed69d6944512e91"
+  },
+  "bls_pdf": {
+    "content_status": "NOT_PARSED",
+    "filename": "BLS_Employment_2026-11.pdf",
+    "imported_at_utc": "2026-12-04T17:54:52.669360+00:00",
+    "saved_time_basis": "Source filesystem mtime; not verified official publication time.",
+    "sha256": "85892784e40097d17ece39acc7b90834141530c9a669b4941c96eca9af325ca6",
+    "source_saved_at_utc": "2026-12-04T17:38:38.812267666+00:00"
+  },
+  "bundle_directory": "data/post_cutoff/LIVE_20261204T175452Z_6de2c1d0d694",
+  "completed_at_utc": "2026-12-04T17:54:52.868779+00:00",
+  "content_sha256": "65f74622ee16ebad8578f71d59dcbad462fce2192a223caa10b58dda5ed2fc85",
+  "dataset_role": "historical_vintages",
+  "employment_schedule_source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+  "expected_anchor": "2026-11",
+  "files": {
+    "evidence/BLS_Employment_2026-11.pdf": "85892784e40097d17ece39acc7b90834141530c9a669b4941c96eca9af325ca6",
+    "first_release_candidate.csv": "0802addb4323858ffab25116dd6269326a683e0edbf78e5c0fc2869057421ce5",
+    "import_log.csv": "a280f0ba6b0c8ce285fc84358584e3508c0d0599fe8292a94a15d2ddea9e0199",
+    "quality_checks.csv": "c613d02f95cdf96de78d02e1df4f7796f2ea38c14f45f5f82379e4c98a4ee755",
+    "raw/CPIAUCNS_README.txt": "42a2df4f1b772d4346949d837ecbad073b77f214d1e49dd8bbc0b1c787eff4f3",
+    "raw/CPIAUCNS_vintages.csv": "1d122234f37918f85f92161ad7760363973b503411be94285fe553819f2ede0c",
+    "raw/ICSA_README.txt": "6eadb3dcd25b91312386220a76060cf3d0ca0b51acea0b074ca0e4df9fe2d997",
+    "raw/ICSA_vintages.csv": "040f991ae08bf1d45aa3bda3b10f9791fb80a9ca9e6334f5febb17c0a8fa620b",
+    "raw/PAYEMS_README.txt": "968e1ec562cf46cab92e35af6b4499542a8d09e5ca978fab9ed178e92e6bb2f5",
+    "raw/PAYEMS_vintages.csv": "59658c23905c7185daca30c3f05c409cb36fea39317d9f79ca86f78787e2c574",
+    "raw/UNRATE_README.txt": "e6a153af5e83ab47e6ac30746d67acfc9df7a384f4f0987b9b5141fa6a9fce4f",
+    "raw/UNRATE_vintages.csv": "0fc4453ab8e9ea6a759a1d53264b9f0bd61d100b12808a9a8443e3d351f1e9d2",
+    "release_calendar.csv": "244aa3906d447dc7a4812a5a0a1bd498d40e61f7d3455aa144bd316f324d2a8d",
+    "vintages_long.csv": "e0e01415e6129fc3ce125464c3c58c8631e83923ecb2593bc37a87463d1ccc48",
+    "vintages_long.metadata.json": "3df1aca3ca36021bf76e029fd6686be730c4ea8b532cf42f949fd6dc02360423"
+  },
+  "first_release_scoring_ready": false,
+  "forecast_ready": true,
+  "mode": "LIVE",
+  "release_facts": {
+    "anchor_month": "2026-11",
+    "latest_policy_decision_date": "2026-10-28",
+    "payroll_report_release_datetime_et": null,
+    "policy_basis": "Frozen 96-meeting history; no new policy statement was downloaded.",
+    "pre_target_lower": 3.75,
+    "pre_target_upper": 4.0
+  },
+  "rows": 5638,
+  "same_day_unknown_release_times": 0,
+  "schema_version": 2,
+  "script_sha256": "edbaadb595b12ee1fd07a1741dc1e70e6cb0652e1a76f8b5c62bd62466119fbb",
+  "series_exports": {
+    "CPIAUCNS": {
+      "file_created_central": "2026-12-04T11:34:00-06:00",
+      "file_created_et": "2026-12-04T12:34:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:35:00+00:00",
+      "file_created_text": "2026-12-04 11:34 AM CST",
+      "file_created_utc": "2026-12-04T17:34:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "CPIAUCNS",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    },
+    "ICSA": {
+      "file_created_central": "2026-12-04T11:42:00-06:00",
+      "file_created_et": "2026-12-04T12:42:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:43:00+00:00",
+      "file_created_text": "2026-12-04 11:42 AM CST",
+      "file_created_utc": "2026-12-04T17:42:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "ICSA",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    },
+    "PAYEMS": {
+      "file_created_central": "2026-12-04T11:02:00-06:00",
+      "file_created_et": "2026-12-04T12:02:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:03:00+00:00",
+      "file_created_text": "2026-12-04 11:02 AM CST",
+      "file_created_utc": "2026-12-04T17:02:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "PAYEMS",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    },
+    "UNRATE": {
+      "file_created_central": "2026-12-04T11:21:00-06:00",
+      "file_created_et": "2026-12-04T12:21:00-05:00",
+      "file_created_exclusive_upper_bound_utc": "2026-12-04T17:22:00+00:00",
+      "file_created_text": "2026-12-04 11:21 AM CST",
+      "file_created_utc": "2026-12-04T17:21:00+00:00",
+      "output_format": "Observations by Real-Time Period",
+      "precision": "minute",
+      "series_id": "UNRATE",
+      "time_interpretation": "US Central export time; not an observation release timestamp."
+    }
+  },
+  "source_snapshot_date": "2026-12-04",
+  "started_at_utc": "2026-12-04T17:54:52.669360+00:00",
+  "status": "COMPLETE",
+  "timestamp_policy": "README export times retain minute precision; PDF mtime is a saved-time proxy only.",
+  "valid_prospective_data": true
+}
