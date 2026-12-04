@@ -1,78 +1,78 @@
-# DATASCI 507 数据整理与核验报告
+# DATASCI 507 Data Collection and Verification Report
 
-完成日期：2026-11-23（America/New_York）。规范：用户提供的 `DATASCI_507_Project_Proposal_Final_Submission.pdf`，SHA-256 `e59728732102474a104e318eb11c2418d8182eab98ef81b3c4cace8e09b29c0c`。
+Completion date: 2026-11-23 (America/New_York). Specification: the user-provided `DATASCI_507_Project_Proposal_Final_Submission.pdf`, SHA-256 `e59728732102474a104e318eb11c2418d8182eab98ef81b3c4cace8e09b29c0c`.
 
-本次只整理数据、核验来源与发布时间、生成清单。没有添加项目代码、特征工程、模型、预测结果或最终图表。原有数据和两个 Python 文件均不覆盖。
+This stage only organized data, verified sources and release times, and generated inventories. It added no project code, feature engineering, models, forecasts, or final figures. Existing data and the two Python files were not overwritten.
 
-## 完成数量
+## Completion counts
 
-| 项目 | 结果 |
+| Item | Result |
 | --- | --- |
-| FRED 系列元数据 | 17/17 核验单位、频率、季调方式 |
-| 行业快照 | 12 条就业序列，各 166 个月；11 个行业逐月加总等于 PAYEMS |
-| 研究期首次公布非农目标 | 142/142 VERIFIED，覆盖 2015-01—2026-10 |
-| 回测期目标 | 22/22 VERIFIED，覆盖 2025-01—2026-10 |
-| 实际 FOMC 利率决策 | 96/96 VERIFIED；Hike 21、Cut 11、Hold 64 |
-| FOMC 紧急决策 | 2020-03-03 10:00 EST、2020-03-15 17:00 EDT，均已核实 |
-| 排除的公告 | 5 条：两条原文件中的技术/资产购买公告、FIMA Repo 公告和两条长期策略声明 |
-| DOL 周报证据 | 651 份发布页记录，649 VERIFIED、2 PARTIAL；包含恢复的 612 个档案链接及补查资料 |
-| 发布与版本日历 | 5,728 条：{'VERIFIED': 5332, 'PARTIAL': 394, 'MISSING': 2} |
-| 历史起点覆盖检查 | 237 个起点（141 个就业、96 个 FOMC），2,370 个所需原始水平值检查全部通过 |
-| 文件清单 | 1,442 条，状态 {'PARTIAL': 304, 'VERIFIED': 1138} |
+| FRED series metadata | 17/17 verified for units, frequency, and seasonal adjustment |
+| Industry snapshots | 12 employment series, each with 166 months; the 11 industries sum to PAYEMS in every month |
+| Study-period first-release nonfarm payroll targets | 142/142 VERIFIED, covering 2015-01—2026-10 |
+| Backtest-period targets | 22/22 VERIFIED, covering 2025-01—2026-10 |
+| Actual FOMC interest-rate decisions | 96/96 VERIFIED; Hike 21, Cut 11, Hold 64 |
+| Emergency FOMC decisions | 2020-03-03 10:00 EST and 2020-03-15 17:00 EDT, both verified |
+| Excluded announcements | 5: two technical/asset-purchase announcements in the original files, the FIMA Repo announcement, and two statements on longer-run strategy |
+| DOL weekly release evidence | 651 release-page records: 649 VERIFIED and 2 PARTIAL; includes 612 recovered archive links and supplementary evidence |
+| Release and vintage calendar | 5,728 records: {'VERIFIED': 5332, 'PARTIAL': 394, 'MISSING': 2} |
+| Historical-origin coverage checks | All 2,370 required raw-level checks passed across 237 origins (141 employment and 96 FOMC) |
+| File inventory | 1,442 records, with statuses {'PARTIAL': 304, 'VERIFIED': 1138} |
 
-文件级状态与记录级状态分别保留。原始文件有些仍为 PARTIAL，是因为原下载时间或完整历史版本的来源链未独立重建，不代表文件丢失。没有将“文件存在”直接升级成全部数值已验证。清单不包含自身，避免自引用校验和。
+File-level and record-level statuses are retained separately. Some original files remain PARTIAL because their original download times or complete historical-vintage provenance have not been independently reconstructed; this does not mean the files are missing. File presence was not treated as verification of all values. The inventory excludes itself to avoid a self-referential checksum.
 
-## 2020 年 4 月更正
+## April 2020 correction
 
-BLS 官方 2020-05-08 归档报告说明，2020-05-11 对 2—4 月的部分 CES 估计进行了更正，4 月总非农月度变化较最初公布低 37,000 人。
+The official BLS archived report dated 2020-05-08 states that some CES estimates for February—April were corrected on 2020-05-11, lowering the April total nonfarm monthly change by 37,000 persons relative to the initial release.
 
-| 版本 | 日期 | 同版本本月水平（千人） | 同版本上月水平（千人） | 月度变化（千人） |
+| Version | Date | Current-month level in the same vintage (thousands) | Prior-month level in the same vintage (thousands) | Monthly change (thousands) |
 | --- | --- | ---: | ---: | ---: |
-| 最初公布 | 2020-05-08 08:30 EDT | 131072 | 151572 | -20500 |
-| 官方更正 | 2020-05-11，具体时间未核实 | 131045 | 151582 | -20537 |
+| Initial release | 2020-05-08 08:30 EDT | 131072 | 151572 | -20500 |
+| Official correction | 2020-05-11, exact time unverified | 131045 | 151582 | -20537 |
 
-严格首次公布目标采用 **-20500**。CES 对应参考行包含更正后的值，不可用它覆盖首次公布目标。两个版本保存在 `data/release_records/bls/bls_payroll_corrections.csv`；更正值与日期已核实，因日内时间未知，该更正记录整体标为 PARTIAL，未伪造时间。
+The strict first-release target is **-20500**. The corresponding CES reference row contains the corrected value and must not overwrite the first-release target. Both versions are saved in `data/release_records/bls/bls_payroll_corrections.csv`. The corrected value and date are verified, but the correction record as a whole is marked PARTIAL because the intraday time is unknown; no time was fabricated.
 
-官方来源：[BLS April 2020 archived release](https://www.bls.gov/news.release/archives/empsit_05082020.htm)。ALFRED 导出没有单独的 5 月 11 日版本，官方更正作为独立补充记录保留。未改写原 ALFRED 文件。
+Official source: [BLS April 2020 archived release](https://www.bls.gov/news.release/archives/empsit_05082020.htm). The ALFRED export has no separate May 11 vintage, so the official correction is retained as an independent supplementary record. The original ALFRED files were not rewritten.
 
-## 2025 年停摆与联合发布
+## 2025 shutdown and joint release
 
-2025-10、2025-11 就业估计首次同在 2025-12-16 08:30 EST 公布。10 月同版本变化为 -105 千人，11 月为 +64 千人，均在官方联合发布表格及本地历史版本中核对。11 月的标题数字不能当作 10 月目标。联合发布完整文本另有保留。
+The 2025-10 and 2025-11 employment estimates were first released together on 2025-12-16 08:30 EST. The within-vintage changes were -105 thousand persons for October and +64 thousand persons for November, checked against both the official joint-release tables and local historical vintages. November's headline figure cannot be used as October's target. A complete text copy of the joint release is retained separately.
 
-两个月目标均保留，但按最终 Proposal 剔除 2025-10 anchor；22 个目标值不代表每个 horizon 有 22 个有效预测。2025-10 UNRATE 与 CPI 空值保留，不插值。
+Both monthly targets are retained, but the 2025-10 anchor is excluded under the final Proposal. Having 22 targets does not imply 22 valid forecasts at every horizon. Missing 2025-10 UNRATE and CPI values are retained without interpolation.
 
-## 2026-11-06 09:00 ET 信息集
+## Information set at 2026-11-06 09:00 ET
 
-| 记录 | 截止点可见观察期 | 数值 | 对应可用时间 |
+| Record | Observation period visible at the cutoff | Value | Corresponding availability time |
 | --- | --- | ---: | --- |
-| PAYEMS | 2026-10 | 159293 千人 | 2026-11-06 08:30 EST |
+| PAYEMS | 2026-10 | 159293 thousand persons | 2026-11-06 08:30 EST |
 | UNRATE | 2026-10 | 4.1% | 2026-11-06 08:30 EST |
-| 最新 ICSA | 截至 2026-10-31 周 | 189000 人 | 2026-11-05 08:30 EST |
-| Proposal 所需 October claims 参考周 | 截至 2026-10-17 周 | 195000 人 | 该版本 2026-10-29 08:30 EDT |
-| 最新 CPIAUCNS | 2026-09 | 336.940 | 2026-10-14 08:30 EDT |
+| Latest ICSA | Week ending 2026-10-31 | 189000 persons | 2026-11-05 08:30 EST |
+| October claims reference week required by the Proposal | Week ending 2026-10-17 | 195000 persons | This vintage: 2026-10-29 08:30 EDT |
+| Latest CPIAUCNS | 2026-09 | 336.940 | 2026-10-14 08:30 EDT |
 
-这五条记录的截止点可用性均已核实，信息集完整。2026-10 CPI 于 11 月 10 日才进入本地 ALFRED，不能用于 11 月 6 日这组预测。该月官方报告的日内时间仍未取得有效原文证据，保留 PARTIAL，但不影响本次统一截止点。
+Availability at the cutoff is verified for all five records, and the information set is complete. The 2026-10 CPI entered the local ALFRED data only on November 10 and cannot be used for the November 6 forecasts. Valid original-source evidence for that month's official report time has not yet been obtained, so it remains PARTIAL; this does not affect the common cutoff used here.
 
-原始水平值长表在 `data/verified/asof_2026-11-06_0900_et.csv`，关键摘要在 `data/manifests/cutoff_information_set.csv`。没有计算模型特征。
+The long-format table of raw levels is in `data/verified/asof_2026-11-06_0900_et.csv`, with the key summary in `data/manifests/cutoff_information_set.csv`. No model features were calculated.
 
-## 尚存问题及其影响
+## Remaining issues and their implications
 
-1. **ICSA 2017-03-18 周。** ALFRED 的 2017-03-23 记录为 258000，官方归档报告为 261000；次周报告也称上周未修订值为 261000。当前证据不足以确定早期数值差异的完整发布时间线，保留双方，不覆盖原值。检查的 237 个起点未选用争议区间。
-2. **ICSA 2018-03-17 周。** DOL 2018-03-22 首次公布 229000；ALFRED 导出从 2018-03-29 的修订值 227000 开始。首次公布点另存 release_calendar；3 月 29 日官方报告明确将 229000 修订为 227000，因此后续起点使用的 227000 已获得核对。未虚构一个新的 ALFRED 连续版本区间。
-3. **部分早期 ICSA 首次发布及非例行修订的准确日内时间未取得。** 这些记录保留 PARTIAL。较早版本日期早于之后起点的情况，可用日级边界确认在之后某日 09:00 前已可见；实际时间仍保持空白。同日 09:00 一律要求官方时间证据。具体依据写在 `eligibility_basis`，没有假填 08:30。
-4. **原始 CES ZIP 未保留。** 原解压文件全部保留，BLS vintage 格式说明已取得；ZIP 缺失不阻碍现有目标值核验。
-5. **部分 BLS URL 返回 HTTP 200 首页而非目标报告。** 已按无效响应记录，未据此宣称原报告下载成功。关键缺口使用正常可访问的官方 PDF 或已有本地 PDF 核对。此前 403 日志保留，没有绕过访问控制。
+1. **ICSA week of 2017-03-18.** ALFRED's 2017-03-23 record is 258000, while the official archived report gives 261000. The following week's report also states that the prior week's unrevised value was 261000. Current evidence is insufficient to establish the complete release timeline behind the early-value discrepancy. Both sources are retained without overwriting the original values. None of the 237 checked origins selected the disputed interval.
+2. **ICSA week of 2018-03-17.** DOL first released 229000 on 2018-03-22; the ALFRED export begins with the revised value of 227000 on 2018-03-29. The first-release observation is stored separately in release_calendar. The official March 29 report explicitly revises 229000 to 227000, verifying the 227000 used at subsequent origins. No new continuous ALFRED vintage interval was fabricated.
+3. **Exact intraday times remain unavailable for some early ICSA first releases and non-routine revisions.** These records remain PARTIAL. When an earlier vintage date precedes a later origin's date, the daily boundary establishes availability before 09:00 on that later date; the actual time remains blank. Same-day 09:00 availability always requires official timing evidence. The reasoning is recorded in `eligibility_basis`; 08:30 was not imputed.
+4. **The original CES ZIP was not retained.** All originally extracted files are retained, and the BLS vintage-format documentation has been obtained. The missing ZIP does not prevent verification of the existing targets.
+5. **Some BLS URLs returned an HTTP 200 homepage rather than the requested report.** These were recorded as invalid responses, not successful report downloads. Key gaps were checked using normally accessible official PDFs or existing local PDFs. Earlier 403 logs are retained; access controls were not bypassed.
 
-完整问题清单见 `data/manifests/missing_data_report.csv`。MISSING 包含两个预期未公布月份，不等于程序应当自动填补它们。
+See `data/manifests/missing_data_report.csv` for the complete issue list. MISSING includes two expected monthly non-releases; it does not mean a program should fill them automatically.
 
-## 是否可以开始自己写代码
+## Readiness to begin writing code
 
-**核心数据已经具备开始编写数据处理与建模代码的条件。** 行业快照、首次公布就业目标、FOMC 标签、统一截止点和所检查历史起点的必要水平值均已准备好。上述结论是数据可用性核验，不是模型已实现或四个 horizon 已完成回测。
+**The core data are ready for writing data-processing and modeling code.** Industry snapshots, first-release employment targets, FOMC labels, and the necessary levels at the common cutoff and checked historical origins are available. This is a data-availability assessment, not a claim that models have been implemented or backtests completed for all four horizons.
 
-仍须在自己的代码中执行：按截止点筛选版本、应用联合发布和缺失规则、遵守训练期排除范围、保持两种回归的共同训练与评价样本，并对实际有效预测数量做检查。暂未计算特征、选择 p、训练模型或计算误差。
+The project code must still select vintages by cutoff, apply the joint-release and missing-data rules, respect the training-period exclusions, maintain common training and evaluation samples for both regressions, and check actual valid forecast counts. Features, p selection, model fitting, and forecast errors have not yet been computed at this stage.
 
-## 证据与复核
+## Evidence and review
 
-新增证据集中存于 `data/release_records/verification_2026-11-23/`。DOL 大多数为第一页文字快照，附完整响应哈希，并非完整 PDF；异常报告及 FOMC 纪要另存完整 PDF。BLS 多为页头与正文节选，联合发布另保留完整文本。FRED 保存元数据原 HTML。
+New evidence is concentrated in `data/release_records/verification_2026-11-23/`. Most DOL files contain first-page text snapshots with the full response hash, rather than complete PDFs. Full PDFs are retained separately for exceptional reports and FOMC minutes. BLS files mostly contain headers and body excerpts, with a complete text copy for the joint release. FRED metadata is saved as original HTML.
 
-所有新文件都有清单或获取记录，原始下载时间不明时明确留空。`source_inventory.csv` 中的官方来源链接与本地 SHA-256 可用于后续复核；原始文件及原项目代码保持不变。临时核验程序留在独立工作目录，不加入项目。
+Every new file has an inventory or retrieval record, with original download times explicitly left blank when unknown. Official source links and local SHA-256 values in `source_inventory.csv` support subsequent review. Original files and existing project code remain unchanged. Temporary verification programs remain in an independent working directory and are not added to the project.

@@ -1,58 +1,58 @@
-# 数据目录说明
+# Data directory guide
 
-本目录只包含数据、来源证据和核验记录。原有 `origanal` 拼写保持不变，没有改动原始文件，也没有添加分析或模型代码。
+This directory contains only data, source evidence, and verification records. The original `origanal` spelling is retained. No original files were changed, and no analysis or modeling code was added.
 
-## 先读哪些文件
+## Where to start
 
-| 目的 | 文件或目录 |
+| Purpose | File or directory |
 | --- | --- |
-| 行业就业历史分析 | `origanal/`：PAYEMS 和 11 个行业，共 12 条月度就业序列 |
-| 原始历史版本 | `vintages/`：PAYEMS、UNRATE、ICSA、CPIAUCNS 的 ALFRED 文件；CES 原解压文件 |
-| 非农首次公布目标值 | `release_records/bls/bls_first_release_verified.csv` |
-| 2020 年 4 月更正记录 | `release_records/bls/bls_payroll_corrections.csv` |
-| 政策决策标签与目标区间 | `release_records/fomc/fomc_decision_verified.csv` |
-| 官方周报日期与数值核对 | `release_records/dol/dol_weekly_release_verified.csv` |
-| ICSA 两处来源差异 | `release_records/dol/icsa_source_exceptions.csv` |
-| 各系列发布、修订和历史版本对应关系 | `manifests/release_calendar.csv` |
-| 统一截止点的原始水平值快照 | `verified/asof_2026-11-06_0900_et.csv` |
-| 截止点最新可用观察值与 claims 参考周 | `manifests/cutoff_information_set.csv` |
-| 历史起点的数据可用性检查 | `manifests/origin_information_coverage.csv` |
-| 单位、频率和季调方式 | `manifests/series_metadata_verified.csv` |
-| 文件来源、大小和 SHA-256 | `manifests/source_inventory.csv` |
-| 未解决问题、预期缺失和获取失败 | `manifests/missing_data_report.csv` |
-| 本次新增的官方证据 | `release_records/verification_2026-11-23/` |
+| Historical industry employment analysis | `origanal/`: PAYEMS and 11 industries, totaling 12 monthly employment series |
+| Original historical vintages | `vintages/`: ALFRED files for PAYEMS, UNRATE, ICSA, and CPIAUCNS; original extracted CES files |
+| First-release nonfarm payroll targets | `release_records/bls/bls_first_release_verified.csv` |
+| April 2020 correction records | `release_records/bls/bls_payroll_corrections.csv` |
+| Policy decision labels and target ranges | `release_records/fomc/fomc_decision_verified.csv` |
+| Official weekly release dates and value checks | `release_records/dol/dol_weekly_release_verified.csv` |
+| Two ICSA source discrepancies | `release_records/dol/icsa_source_exceptions.csv` |
+| Links among releases, revisions, and historical vintages for each series | `manifests/release_calendar.csv` |
+| Snapshot of raw levels at the common cutoff | `verified/asof_2026-11-06_0900_et.csv` |
+| Latest available observations and claims reference week at the cutoff | `manifests/cutoff_information_set.csv` |
+| Data availability checks at historical origins | `manifests/origin_information_coverage.csv` |
+| Units, frequency, and seasonal adjustment | `manifests/series_metadata_verified.csv` |
+| File sources, sizes, and SHA-256 | `manifests/source_inventory.csv` |
+| Unresolved issues, expected missing data, and failed retrievals | `manifests/missing_data_report.csv` |
+| Official evidence added during this collection stage | `release_records/verification_2026-11-23/` |
 
-## 数据口径
+## Data definitions
 
-- PAYEMS 和 11 个行业：月度、季调、千人。UNRATE：月度、季调、百分比。
-- ICSA：截至周六的周度、季调、人数。CPIAUCNS：月度、未季调、1982–1984=100 指数。
-- DFEDTARL、DFEDTARU：日度目标区间，单位为百分比。声明日期与利率生效日期分开保留。
-- 不同频率的数据应按日期和实际公布时间关联，不能按行号合并。
-- `value` 保留原数值口径。没有计算 CPI 同比、ICSA 月度差、就业回归特征或模型结果。
+- PAYEMS and 11 industries: monthly, seasonally adjusted, thousands of persons. UNRATE: monthly, seasonally adjusted, percent.
+- ICSA: weekly, week ending Saturday, seasonally adjusted, persons. CPIAUCNS: monthly, not seasonally adjusted, index 1982–1984=100.
+- DFEDTARL and DFEDTARU: daily target range bounds, in percent. Statement dates and rate effective dates are retained separately.
+- Join data of different frequencies by date and actual release time, not by row number.
+- `value` retains the original measurement definition. CPI year-over-year changes, ICSA monthly differences, employment regression features, and model results have not been calculated.
 
-## 重要异常
+## Important exceptions
 
-1. 2020-04 非农最初公布为 **-20,500 千人**，2020-05-11 官方更正为 **-20,537 千人**。首次公布目标使用前者；后者另存。更正的具体日内时间尚未核实，不补写 08:30。
-2. 2025-10 与 2025-11 就业估计在 2025-12-16 同时首次发布。保留两个目标值，但按最终 Proposal 剔除 2025-10 anchor。22 个目标值不代表每个预测期都有 22 个有效预测。
-3. 2025-10 UNRATE、CPI 未公布，原始空值保留。
-4. ICSA 的 2017-03-18 周存在 ALFRED 早期值与官方归档报告差异；2018-03-17 周的 ALFRED 导出缺少 2018-03-22 首次公布点。两边记录都保留，详见例外表和来源正文。2018-03-29 的修订值 227,000 可由当日 DOL 报告核对。
-5. DOL 的 `/press/2019/010318.pdf` 文件名年份异常，正文实际发布日为 2019-01-03。保留原 URL，不擅自改名或改写来源。
+1. The initial 2020-04 nonfarm payroll release was **-20,500 thousand persons**, officially corrected on 2020-05-11 to **-20,537 thousand persons**. The first-release target uses the former; the latter is stored separately. The exact intraday correction time has not been verified; 08:30 is not imputed.
+2. The 2025-10 and 2025-11 employment estimates were first released together on 2025-12-16. Both targets are retained, but the 2025-10 anchor is excluded under the final Proposal. Having 22 targets does not imply 22 valid forecasts at every horizon.
+3. The 2025-10 UNRATE and CPI figures were not released. Original missing values are retained.
+4. For the ICSA week of 2017-03-18, an early ALFRED value differs from the official archived report. For the week of 2018-03-17, the ALFRED export lacks the 2018-03-22 first-release observation. Both source records are retained; see the exception table and source texts. The revised value of 227,000 on 2018-03-29 can be checked against that day's DOL report.
+5. The year in DOL's filename `/press/2019/010318.pdf` is anomalous; the actual release date in the document is 2019-01-03. The original URL is retained without renaming the file or rewriting the source.
 
-## 时间字段与状态
+## Time fields and statuses
 
-- `observation_date` / `target_month`：经济数据对应的观察期。
-- `release_datetime_et`：已取得证据的发布时间，采用带夏令时偏移的 America/New_York ISO 格式。
-- `vintage_start_date` / `vintage_end_date`：ALFRED 的日级版本区间。原文件空的结束日期表示开放端点。
-- `retrieved_at_utc`：本次取得证据的时间；原文件修改时间不冒充下载时间。
-- `VERIFIED`：该记录所列核验维度已有证据。`PARTIAL`：仍有字段或来源关系待核实。`MISSING`：预期未公布或资料未取得，原因见 notes。`BLOCKED`：被访问限制阻止。
+- `observation_date` / `target_month`: the economic observation period.
+- `release_datetime_et`: a release time supported by evidence, in America/New_York ISO format with the applicable daylight-saving offset.
+- `vintage_start_date` / `vintage_end_date`: ALFRED's daily vintage intervals. A blank end date in the original file denotes an open endpoint.
+- `retrieved_at_utc`: when evidence was retrieved during this collection stage; original file modification times are not presented as download times.
+- `VERIFIED`: evidence supports the verification dimensions listed for the record. `PARTIAL`: fields or source relationships remain to be verified. `MISSING`: an expected non-release or unavailable material; see notes for the reason. `BLOCKED`: retrieval was prevented by access restrictions.
 
-`release_calendar.csv` 的状态涵盖时间与版本记录，不应把“发布日已核实”理解为所有历史修订值均逐个独立复核。
+Statuses in `release_calendar.csv` cover timing and vintage records. A verified release date does not mean every historical revised value has been independently checked.
 
-对于统一截止点和历史起点检查，优先使用官方报告页头。若版本日期早于截止日，可以确定该日级版本早于之后某日 09:00，但其具体发布时间仍保持空白，`eligibility_basis` 明确写出日期边界依据。**同一截止日的版本必须有实际日内证据，不能套用这个规则。**
+For the common cutoff and historical-origin checks, official report headers take priority. If a vintage date precedes the cutoff date, that daily vintage is known to predate 09:00 on the later cutoff date. Its exact release time remains blank, and `eligibility_basis` states the date-boundary reasoning. **Vintages dated on the cutoff day require actual intraday evidence; this rule cannot be applied to them.**
 
-`asof_2026-11-06_0900_et.csv` 是原始水平值的长表快照，并非训练表。历史回测应使用各自起点的版本，不能把这一份快照用于全部历史起点。
+`asof_2026-11-06_0900_et.csv` is a long-format snapshot of raw levels, not a training table. Historical backtests must use each origin's own vintage, rather than this single snapshot for all historical origins.
 
-新证据中的 DOL JSON 多为官方 PDF 第一页的文字快照，记录原响应 SHA-256、URL 和获取时间；它们不是完整原始 PDF。关键异常和会议纪要另保留了完整 PDF。BLS JSON 保留报告页头与正文节选；联合发布异常另保留完整文本。
+Most new DOL JSON evidence files contain text snapshots of the first page of an official PDF, together with the original response's SHA-256, URL, and retrieval time; they are not complete original PDFs. Full PDFs are retained separately for key exceptions and meeting minutes. BLS JSON files retain report headers and body excerpts; the joint-release exception also has a complete text copy.
 
 ## Local-only CES vintage archive
 
