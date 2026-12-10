@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "forecast_manifest_sha256": "07e27cbaaf6e8d23fa2ddaf024740c1bc2039cbc159e4d7809137499483e68e8",
+  "decision_date": "2026-12-09",
+  "actual_decision": "Hike",
+  "new_target_lower": "4.00",
+  "new_target_upper": "4.25",
+  "target_units": "percent",
+  "statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "verified_at_utc": "2026-12-09T19:34:00+00:00",
+  "is_simulated": false,
+  "forecast_commit": "8f336b7"
+}

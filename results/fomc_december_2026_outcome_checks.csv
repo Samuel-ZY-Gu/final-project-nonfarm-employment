@@ -1,0 +1,10 @@
+mode,check,passed
+LIVE,eight_unique_methods,True
+LIVE,predictions_unchanged,True
+LIVE,actual_matches_confirmation,True
+LIVE,correctness_is_exact,True
+LIVE,meeting_date,True
+LIVE,mode_and_simulation_label,True
+LIVE,target_interval_and_change,True
+LIVE,forecast_manifest_binding,True
+LIVE,mode_specific_time_checks,True
