@@ -161,7 +161,39 @@ Review and publish the December FOMC forecast before **2026-12-09 14:00 ET**. Sc
 
 ### December 4 result
 
-**Pending official release and manual verification.** Add the November first-release value, three forecast errors, range checks, September/October revisions, and revised-outcome scores after validation.
+The first-release nonfarm payroll change for **2026-11** was **-6.0 thousand persons**, recorded in the **2026-12-04** vintage. The exact first-release time is not recorded in the specified frozen files (`target_first_release_datetime_et` is blank and `release_facts.payroll_report_release_datetime_et` is null).
+
+LIVE input manifest: `data/post_cutoff/LIVE_20261204T175452Z_6de2c1d0d694/manifest.json`.
+
+Employment changes, forecasts, errors, interval endpoints, MAE, and RMSE are in thousands of persons, displayed to one decimal. Forecast errors in this table are **forecast minus actual**.
+
+| Method | November forecast | Forecast minus actual | ±RMSE interval | Actual inside? | Quantile interval | Actual inside? |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| naive | 165.0 | +171.0 | [42.2, 287.8] | No | [32.0, 301.0] | No |
+| employment-only | 155.6 | +161.6 | [54.1, 257.1] | No | [-22.0, 251.9] | Yes |
+| full | 167.9 | +173.9 | [54.4, 281.4] | No | [-43.5, 239.0] | Yes |
+
+September and October changes in the 2026-12-04 vintage:
+
+| Target month | First release | Revised value |
+| --- | ---: | ---: |
+| 2026-09 | 29.0 | 3.0 |
+| 2026-10 | 165.0 | 144.0 |
+
+Test scores using revised outcomes from the 2026-12-04 vintage (21 forecasts per method and horizon):
+
+| Horizon | naive MAE | naive RMSE | employment-only MAE | employment-only RMSE | full MAE | full RMSE |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 144.1 | 165.9 | 132.4 | 150.3 | 148.0 | 165.7 |
+| 2 | 130.2 | 152.2 | 122.0 | 142.3 | 129.8 | 153.7 |
+| 3 | 127.6 | 146.2 | 126.0 | 144.2 | 132.4 | 150.3 |
+| 4 | 131.8 | 153.1 | 126.6 | 148.5 | 130.9 | 152.0 |
+
+The employment-only model has the lowest MAE and RMSE at all four horizons in these revised-outcome scores.
+
+All 44 recorded validation checks passed.
+
+A single monthly outcome cannot establish interval coverage.
 
 ## Offline exercises
 
@@ -237,7 +269,22 @@ Here `--forecast-manifest` is prediction metadata, distinct from the data-import
 
 ### December 9 result
 
-**Pending official statement and manual confirmation.** Add the actual target range and each method's prediction and correctness after recording.
+On **2026-12-09**, the actual decision was **Hike (+25 basis points)**. The target range moved from **3.75%–4.00%** to **4.00%–4.25%**. [Federal Reserve statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm).
+
+| Method | Forecast | Actual | Correct? |
+| --- | --- | --- | --- |
+| expanding_majority | Hold | Hike | No |
+| previous_decision | Hold | Hike | No |
+| logit_m1 | Cut | Hike | No |
+| logit_m2 | Hike | Hike | Yes |
+| taylor_r1 | Hike | Hike | Yes |
+| taylor_r2 | Hike | Hike | Yes |
+| logit_m1_noelb | Cut | Hike | No |
+| logit_m2_noelb | Hold | Hike | No |
+
+Correct predictions: **3 of 8 methods**.
+
+This single meeting is a case study and does not provide evidence of general classification accuracy.
 
 ## Data sources and documented exceptions
 
@@ -255,6 +302,8 @@ To repeat the original CES source-file audit, obtain the [official archive](http
 
 ## AI use
 
-Most of the code was written and run by Codex under the author's specifications. Claude reviewed the design, independently recomputed key results using separate code, checked numerical claims against official sources, and assisted with drafting the report. The author defined the research question and design rules, made the project decisions, and is responsible for the final submission.
+AI tools were used. OpenAI Codex ran most of the Python code to my specifications, and Anthropic's Claude helped to find the mistake in the methods, check results. 
 
-No real observations, release timestamps, or future outcomes are fabricated. Missing or unverified information is identified explicitly. Simulated confirmations and results are labelled DRYRUN and kept separate from formal results.
+## License
+
+The code is licensed under the [MIT License](LICENSE). The data are public data from FRED/ALFRED, BLS, and the Federal Reserve and remain subject to their respective sources' terms.
